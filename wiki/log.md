@@ -2,6 +2,11 @@
 
 > 最新紀錄在最上面。
 
+## 2026-11-28 — ingest（第二次）
+- Fetch：取 4 篇（Willison：三次 LLM 躍進、GPT-6.2 Astra 歷史案例、GLM-5.4；transformers v5.24.0）。
+- 新增頁面：[[llm-capability-inflection-points]]、[[looped-transformer]]、[[transformers-library]]。
+- 本次可連線：Anthropic News、Simon Willison、transformers releases。未嘗試其餘來源（先前已知多數網域被封鎖）。
+
 ## 2026-11-28 — ingest
 - Fetch：取 4 篇（Anthropic Fable/Mythos 5.2、agent memory、safety evals、vLLM v0.34.0）；其餘評估後略過（詳見 raw/seen.md）。
 - 新增頁面：[[claude-fable-5-2]]、[[agent-memory]]、[[safety-evaluations]]、[[vllm]]。
