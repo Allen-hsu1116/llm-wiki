@@ -67,6 +67,7 @@ score = passed_count / total
 - 2026-11-25，**OS-Omni**（arXiv:2611.34232，投稿 NeurIPS 2026）：跨 Windows、Ubuntu、macOS、iOS、Android、Web 六個平台的「長流程電腦操作」基準。v1 含 300 題（每平台 48 題＝288 題，加 12 題「桌機＋Android 手機」跨平台流程），以最終狀態是否正確（可執行的評分器）判分，涵蓋帳號、購物車、預算、行事曆、訊息等有持久狀態的服務；人類平均需約 67.5 步，OSWorld 參考題僅約 15 步。最強的受測 agent（Claude Opus 5.5）平均成功率 68.5%，人類參考 77.3%；在 Linux 上前沿模型超過人類，但在 iOS 與 macOS 落後超過 25 個百分點。作者結論是現行 agent 離「跨平台穩健的長流程電腦操作」仍遠。（論文自報，取自 arXiv 摘要頁。）→ [[llm-agent]]
 - 2026-11-25，**VBVR-Pro-Bench**（500 題、五類視覺推理、符號化標準答案、規則式評分器）被「Solve Vision with Code」用來比較 coding agent 與影片生成模型：agent 全面領先（見 [[multimodal]]）。
 - 2026-11-23，Import AI 482 介紹兩個新基準：AscendGYM（測 agent 能否優化華為 Ascend NPU 的底層 kernel；受測者中 Claude Opus 5 得分最高）與 LLNL 的 SciResearch-Eval（測 agent 設計實驗並以誠實的 95% 區間回報結果；僅 GPT-6 Astra 與 Claude Fable 5.2 在預設設定下可靠）。（Import AI 轉述，未直接核對原論文。）
+- 2026-11-24，**DRBench Pro**（arXiv:2611.34852，浙大與騰訊）：評測深度研究 agent 的「知識覆蓋」。從 48 個根實體沿 Wikipedia 連結展開三層，建 144 案、44,102 條 rubric（評分準則，每條問報告是否涵蓋兩實體間的關係），由 LLM 評審（[[llm-as-judge]]）判定，並分別算廣度與深度，再取幾何平均。16 個 agent 中 Claude Opus 5 以 57.04% 居首，Grok 4.5 50.98%，最弱 Gemma 4 31B 32.00%；廣度與深度排名交錯。限制：以 Wikipedia 連結結構為標準，建構與評審都靠 LLM。（論文自報，已讀全文前半。）→ [[llm-agent]]
 
 > ⚠️ 待確認：FrontierCode 2.0 與 OSWorld 2.1 的定義。第三方資料顯示 FrontierCode 2.0 來自 Cognition（非 Anthropic；以資深開源維護者訂定「程式碼可否合併」的評分準則），OSWorld 2.1 是 OSWorld 2.0（108 個長流程任務，每題平均約 27 個加權檢查點）的修訂版，並有「部分得分」與「嚴格通過率」等不同算法；各整理站數字互相不一致，Anthropic 自報的 89.3% 究竟是哪種算法無法確認，故保留標註。
 
@@ -84,3 +85,4 @@ score = passed_count / total
 - https://arxiv.org/abs/2502.14425 （資料污染綜述）
 - https://arxiv.org/abs/2406.04244 （Benchmark Data Contamination 綜述）
 - https://epoch.ai/blog/what-does-osworld-tell-us-about-ais-ability-to-use-computers
+- https://arxiv.org/abs/2611.34852

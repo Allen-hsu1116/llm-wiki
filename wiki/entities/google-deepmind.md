@@ -18,6 +18,7 @@ Google DeepMind 是 Google 旗下的 AI 研究與產品團隊。DeepMind 於 201
 - 與 Google Quantum AI 等團隊合作做 AI for science。
 
 ## 時間軸
+- 2026-11-24 — Mass Spec Skills for Google Antigravity：用 agent 工作流程註解質譜「暗物質」，並提供 1 萬名科學家六個月最高用量方案（[[gemini]]、[[llm-agent]]）。
 - 2026-11-18 — Genie 4 於 Project Genie 推出：互動世界模型，首度加入即時原生音訊，限 Google AI Ultra 訂閱者（[[multimodal]]）。
 - 2026-11-10 — AlphaProof Code：以 Lean 驗證 Signal 協定實作（[[formal-verification]]）。
 - 2026-11-23 — 與 Google Quantum AI 發表 agent 團隊改進量子演算法（[[gemini]]、[[formal-verification]]）。
@@ -33,3 +34,4 @@ Google DeepMind 是 Google 旗下的 AI 研究與產品團隊。DeepMind 於 201
 ## 來源
 - https://en.wikipedia.org/wiki/Google_DeepMind
 - https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
+- https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/

@@ -68,6 +68,8 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - 2026-11-23：Google DeepMind 與 Google Quantum AI 以多組 Gemini 4 agent 團隊改進量子演算法：各團隊獨立研究、共用筆記本、每四小時虛擬開會；成果以 Lean（形式化證明工具）驗證，因為量子電路無法在古典電腦上測試。自報成果包含核融合模擬成本降 11.8 倍等（廠商自報）。見 [[gemini]]。
 - 2026-11-09：Claude Fable 5.2 自報 OSWorld 2.1 89.3%（廠商自報）。
 - 2026-11-25：OS-Omni 跨六平台長流程基準：最強 agent 68.5%，人類 77.3%，顯示 agent 離平台穩健的長流程電腦操作仍有距離（論文自報），見 [[benchmark]]。
+- 2026-11-24：DeepMind 為 Google Antigravity 推出 Mass Spec Skills（skill＝給 agent 載入的領域工作流程與工具封裝）：agent 串接 matchms、PubChem、RDKit 等工具，從質譜推論分子結構；100 個化合物測試中，無 skills 低於 4%，有網路但無 skills 約 67–75%（輕量模型不到 25%），加 skills 後各模型約 97%，且生成 token 減少（廠商自報）。顯示「驗證過的工具封裝」可讓小模型追平大模型，見 [[gemini]]、[[google-deepmind]]。
+- 2026-11：HN 熱議的個人文章主張商用 agent 的行為反映開發公司的法律與商業考量（例：助理拒絕協助繞過 Bandcamp 的 API 挑戰，卻願意從 YouTube 下載歌曲），因而倡議本地模型；屬單一軼事觀點（[[open-weights]]）。
 
 ## 相關頁面
 - [[mcp]]、[[prompt-injection]]、[[formal-verification]]
@@ -79,3 +81,4 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - https://arxiv.org/abs/2210.03629
 - https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
 - [[gemini]]（內部整理：Gemini 4 量子演算法 agent 團隊）
+- https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/

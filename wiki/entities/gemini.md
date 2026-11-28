@@ -27,6 +27,7 @@ Gemini 是 Google（主要由 Google DeepMind 團隊）開發的大型語言模�
 - 早期世代主打長 [[context-window]] 與 [[mixture-of-experts]] 架構（Gemini 1.5 Pro，2024-02，第三方整理）。
 
 ## 時間軸
+- 2026-11-24 — DeepMind 發表 Mass Spec Skills for Google Antigravity：Gemini agent 搭配質譜工具 skills，在 100 個化合物測試達約 97% 準確率，輕量的 Gemini 3.8 Flash 與前沿型號相當（自報；[[llm-agent]]）。
 - 2026-11-10 — Gemini Carbon 驅動的 agent 用於 AlphaProof Code，撰寫 Signal 協定的 Lean 證明（[[formal-verification]]）。
 - 2026-11-18 — Genie 4 世界模型與 Project Genie agent（以 Gemini 產生初始畫面、配樂並在探索中給建議）；詳見 [[google-deepmind]]。
 - 2026-11-18 — **Gemini 4 Neon**：介於 Carbon 與 Hydrogen；多模態輸入（文字、試算表、PDF、圖表、音訊、影片）。Google 自報：Artificial Analysis Intelligence Index 第 3 名（xhigh 思考下 61 分）、Coding Agent Index 第 1（58.6）、Terminal-Bench 4.1 為 65.2%、HLE-Diamond 71.3%、SEC-bench Pro（資安）90.5%；Gemini app 的模型選單為 Auto／Everyday help（Hydrogen）／Deeper analysis（Neon）／Code & complex work（Carbon）（後者取自第三方報導）。見 [[benchmark]]。
@@ -59,3 +60,4 @@ Gemini 是 Google（主要由 Google DeepMind 團隊）開發的大型語言模�
 - raw/processed/2026-11/2026-11-28-gemini-quantum-agents.md
 - https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
 - https://ai.google.dev/gemini-api/docs/changelog
+- https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/

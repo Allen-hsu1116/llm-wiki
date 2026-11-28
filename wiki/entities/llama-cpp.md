@@ -22,6 +22,7 @@ llama.cpp 是以純 C/C++ 寫成、幾乎無外部依賴的開源 LLM 推論（[
 
 ## 時間軸
 > 版本號格式為建置編號 `bNNNN`（每次合併產生一個），無 major／minor 之分；本頁只在出現重要新模型或功能支援時更新。
+- 2026-11-26 — 資安研究：5 個惡意 GGUF 模型在 Hugging Face 被發現；手法為毒化內嵌 chat template 與在檔尾夾帶可執行檔（GGUF 載入器忽略資料區之後的內容，safetensors 則會檢查大小）。作者釋出 MIT 授權的 gguf-radar 掃描工具。建議明確載入審過的模板、把模型建議的指令視為不可信（[[prompt-injection]]、[[open-weights]]）。
 - 2026-11-28 — 最新為 b12835（TP 程式碼可將資料指定給單一裝置）；同日 b12833 新增 WebGPU 1D 轉置卷積、b12832 新增 ggml CONCAT 反向傳播（皆為小幅更新，未讀細節）。
 - 2023-03 — 專案啟動。
 
@@ -33,3 +34,4 @@ llama.cpp 是以純 C/C++ 寫成、幾乎無外部依賴的開源 LLM 推論（[
 - https://github.com/ggml-org/llama.cpp
 - https://en.wikipedia.org/wiki/Llama.cpp
 - https://github.com/ggml-org/llama.cpp/releases.atom
+- https://malspark.com/blog/malicious-gguf-models-hugging-face/

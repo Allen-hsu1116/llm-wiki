@@ -2,6 +2,13 @@
 
 > 最新紀錄在最上面。
 
+## 2026-11-28 — ingest：每日 fetch（第三輪）
+- **抓取 4 篇**：惡意 GGUF 模型（HN／malspark）、DRBench Pro（HF Papers，讀 HTML 前半）、「LLM agents work for their parent companies」（HN，觀點文）、DeepMind Mass Spec Skills for Antigravity。
+- **更新**：prompt-injection、open-weights、llama-cpp、benchmark、llm-agent、gemini、google-deepmind、updates/2026-11。未新增頁面。
+- **Watchlist**：vLLM 最新 v0.34.0（頁面已涵蓋）；transformers 最新 v5.24.1（patch，略過）；llama.cpp、semantic-router 因 GitHub API 在本 session 被拒（未授權該 repo）而未重查，維持原 version。
+- **來源狀況**：HF Papers、Simon Willison、Import AI、Interconnects、Sebastian Raschka、OpenAI、DeepMind、Lil'Log、HN（numericFilters 以 %3E 編碼，成功）皆可用；Latent Space feed 回 301（未跟隨）；Karpathy bearblog feed 404；Anthropic／Meta／Qwen／Mistral 頁面、GitHub／HF Trending 本輪未檢查（時間取捨）；GitHub API 與 MCP 對外部 repo 被拒。
+- **待補**：HN 的 GPT-6.2 用量下調（推文來源，未收）；Interconnects「Open-source AI without Jensen」（11-14）未收；DRBench Pro 僅讀前半 HTML。
+
 ## 2026-11-28 — ingest：每日 fetch（第二輪）
 - **抓取 5 篇**：Stable Gated DeltaNet-2（HF Papers）、Solve Vision with Code（HF Papers）、Simon Willison 程式產圖文、DeepMind AlphaProof Code、Genie 4。
 - **新增 concept**：[[linear-attention]]。**更新**：attention、formal-verification、multimodal、benchmark、gemini、google-deepmind、updates/2026-11、index。

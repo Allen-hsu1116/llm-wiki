@@ -66,6 +66,8 @@ updated: 2026-11-28
 - 2025-08：Z.ai 發表 GLM-4.5 系列，含開放權重版本（GLM-4.5 技術報告）。
 - 2026-11-23：Z.ai GLM-5.4（首個 looped transformer）**權重尚未公開**（raw 筆記，見 [[glm]]、[[looped-transformer]]）。後續是否公開待觀察。
 - 2026-11-21：Omnilingual ASR、Lara Mini 等開放模型被納入 transformers v5.24.0（[[transformers-library]]）。
+- 2026-11-26：Hugging Face 上發現惡意 GGUF 模型（chat template 毒化、檔尾夾帶木馬），提醒下載開放權重檔本身也有供應鏈風險（見 [[prompt-injection]]、[[llama-cpp]]）。
+- 2026-11：一篇 HN 熱門個人文章主張商用 agent 最終服務開發公司而非使用者，故傾向在自家伺服器跑本地開放權重模型；屬個人觀點與單一軼事，未經實測。
 
 ## 相關頁面
 [[parameters]]、[[fine-tuning]]、[[quantization]]、[[distillation]]、[[inference]]、[[llama-cpp]]、[[vllm]]、[[glm]]、[[claude-models]]、[[gpt]]
@@ -80,3 +82,5 @@ updated: 2026-11-28
 - https://arxiv.org/abs/2508.06471
 - raw/processed/2026-11/2026-11-28-glm-5-4.md
 - raw/processed/2026-11/2026-11-28-transformers-v5-24-0.md
+- https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/
+- https://malspark.com/blog/malicious-gguf-models-hugging-face/

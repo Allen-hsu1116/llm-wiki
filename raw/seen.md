@@ -42,3 +42,10 @@
 - 2026-11-28 | taken | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/
 - 2026-11-28 | skipped | https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/
 - 2026-11-28 | skipped | https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0
+- 2026-11-28 | taken | https://malspark.com/blog/malicious-gguf-models-hugging-face/
+- 2026-11-28 | taken | https://arxiv.org/abs/2611.34852
+- 2026-11-28 | taken | https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/
+- 2026-11-28 | taken | https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/
+- 2026-11-28 | skipped | https://twitter.com/thsottiaux/status/2125784147889393806
+- 2026-11-28 | skipped | https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os
+- 2026-11-28 | skipped | https://www.interconnects.ai/p/open-source-ai-without-jensen
