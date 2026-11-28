@@ -98,7 +98,10 @@ def self_attention(X):                  # X: [n, d]，n 個位置
 - 2023-07：Lost in the Middle 揭露長上下文的利用不均。
 - 2026-11：vLLM v0.34.0 預設啟用 extensible KV cache，並把 block size 由 16 改為 64，皆是為了降低 attention 推論時的記憶體管理成本 → [[vllm]]（廠商 release notes 自報）。
 
+- 2026-11-25：Stable Gated DeltaNet-2 論文處理線性注意力長上下文訓練不穩 → [[linear-attention]]。
+
 ## 相關頁面
+- [[linear-attention]]（以固定大小遞迴狀態取代全注意力）
 - [[flash-attention]]（精確但更省記憶體搬運的實作）
 
 前一步：[[embedding]]。 下一步：[[transformer]]、[[hidden-state]]。 另見 [[kv-cache]]、[[context-window]]、[[inference]]、[[mixture-of-experts]]、[[llm-basics-learning-path]]。

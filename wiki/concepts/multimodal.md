@@ -66,6 +66,9 @@ LLaVA（2023-04）是這種「ViT + 投影 + LLM」簡單配方的代表，用�
 - 2025-11：Meta 的 Omnilingual ASR 論文，針對 1,600+ 種語言的開源語音辨識。
 - 2026-11-21：transformers v5.24.0 新增 HY4-VL（視覺語言模型）、Omnilingual ASR（1,600+ 語言）與 WavTokenizer，並讓生成式多模態模型共用輸出類別（見 [[transformers-library]]）。
 > ⚠️ 待確認：HY4-VL 的開發者、規模與授權，raw 筆記未提供細節，本頁未查證，不做斷言。
+- 2026-11-18：Google Genie 4（世界模型：依使用者輸入即時生成可互動場景，並首度同步生成音訊；限 AI Ultra，輸出帶 SynthID 浮水印，官方承認相機延遲、複雜物理、長期場景一致性仍是難題）→ [[google-deepmind]]。
+- 2026-11-25：論文「Solve Vision with Code」在 VBVR-Pro-Bench（500 題）上，coding agent 以寫程式渲染答案（Codex+gpt-6-astra 0.923、Claude Code+Fable 5.1 0.894、Gemini CLI+Gemini 3.1 Pro 0.893）比最強影片生成模型高 0.22 以上；開放權重最佳 GLM-5 為 0.572（論文自報，僅讀摘要）→ [[llm-agent]]。
+- 2026-11-28：Simon Willison 主張讓文字模型寫 SVG／HTML／Blender 腳本產圖，比點陣影像模型更易編輯、不漂移；範例用 Gemini 4 Neon 做 Kakapo 保育海報（個人觀點，照片級寫實仍宜用影像模型）。
 
 ## 相關頁面
 [[transformer]]、[[embedding]]、[[token]]、[[attention]]、[[context-window]]、[[inference]]、[[llm-agent]]、[[transformers-library]]、[[benchmark]]

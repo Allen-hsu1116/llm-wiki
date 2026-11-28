@@ -35,3 +35,10 @@
 - 2026-11-28 | taken (pass 2) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
 - 2026-11-28 | taken (pass 2) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
 - 2026-11-28 | taken (pass 2) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
+- 2026-11-28 | taken | https://arxiv.org/abs/2611.34051
+- 2026-11-28 | taken | https://arxiv.org/abs/2611.34813
+- 2026-11-28 | taken | https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+- 2026-11-28 | taken | https://deepmind.google/blog/introducing-alphaproof-code/
+- 2026-11-28 | taken | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/
+- 2026-11-28 | skipped | https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/
+- 2026-11-28 | skipped | https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0

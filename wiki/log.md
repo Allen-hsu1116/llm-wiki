@@ -2,6 +2,13 @@
 
 > 最新紀錄在最上面。
 
+## 2026-11-28 — ingest：每日 fetch（第二輪）
+- **抓取 5 篇**：Stable Gated DeltaNet-2（HF Papers）、Solve Vision with Code（HF Papers）、Simon Willison 程式產圖文、DeepMind AlphaProof Code、Genie 4。
+- **新增 concept**：[[linear-attention]]。**更新**：attention、formal-verification、multimodal、benchmark、gemini、google-deepmind、updates/2026-11、index。
+- **Watchlist**：vLLM 僅 v0.34.1rc0（略過）；transformers 僅 v5.24.1（patch，略過）；llama.cpp 僅 b 編號連續建置（略過）；semantic-router 最新 v0.4.0（2026-09-27，頁面已涵蓋，無新 minor）。
+- **來源狀況**：全部可連線，但 curl 抓 GitHub（trending、atom）回 403，改用 WebFetch 成功；HN Algolia 以 curl 帶 numericFilters 回 400，未取得；Meta AI Blog 與 Qwen、Mistral 無新近項目；Karpathy bearblog feed 404（karpathy.github.io 未測）。HF Trending 多為已知 Inkling 2 Mini 衍生版，未收。GitHub Trending 多為 agent skill 合集，未建 entity。
+- **待補**：AlphaGenome 2、Latent Space 週報（Riemann Hypothesis 證明等）未收；論文僅讀摘要。
+
 ## 2026-11-29 — query：使用者指定主題補充（本機 session）
 - **新增 concept**：[[decision-model]]（Jev 式決策模型：不生成文字、讀 next-token 機率、校準、名稱之爭）、[[llm-as-judge]]（評審模型的形式、校準、已知偏差）。
 - **新增 entity**：[[jev]]（TypeSafe AI）、[[vllm-semantic-router]]（含 Decision 3.0 家族與 d3-ultra；watch：semantic-router releases）。

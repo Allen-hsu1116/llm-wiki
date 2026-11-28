@@ -48,6 +48,7 @@
 
 ### 進階
 - [[agent-memory]] — agent 跨 session 記憶與 dreaming 背景整理機制
+- [[linear-attention]] — 以固定大小遞迴狀態取代全注意力（DeltaNet 系列）
 - [[looped-transformer]] — 權重共享層重複執行的架構（GLM-5.4、Inkling 2 Mini、Dory）
 - [[safety-evaluations]] — 安全評測的設計、執行與報告實務
 - [[adversarial-distillation]] — 未經授權蒸餾前沿模型的風險與 OpenAI 防禦

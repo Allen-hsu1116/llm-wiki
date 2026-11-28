@@ -27,6 +27,8 @@ Gemini 是 Google（主要由 Google DeepMind 團隊）開發的大型語言模�
 - 早期世代主打長 [[context-window]] 與 [[mixture-of-experts]] 架構（Gemini 1.5 Pro，2024-02，第三方整理）。
 
 ## 時間軸
+- 2026-11-10 — Gemini Carbon 驅動的 agent 用於 AlphaProof Code，撰寫 Signal 協定的 Lean 證明（[[formal-verification]]）。
+- 2026-11-18 — Genie 4 世界模型與 Project Genie agent（以 Gemini 產生初始畫面、配樂並在探索中給建議）；詳見 [[google-deepmind]]。
 - 2026-11-18 — **Gemini 4 Neon**：介於 Carbon 與 Hydrogen；多模態輸入（文字、試算表、PDF、圖表、音訊、影片）。Google 自報：Artificial Analysis Intelligence Index 第 3 名（xhigh 思考下 61 分）、Coding Agent Index 第 1（58.6）、Terminal-Bench 4.1 為 65.2%、HLE-Diamond 71.3%、SEC-bench Pro（資安）90.5%；Gemini app 的模型選單為 Auto／Everyday help（Hydrogen）／Deeper analysis（Neon）／Code & complex work（Carbon）（後者取自第三方報導）。見 [[benchmark]]。
 - 2026-11-12 — **Gemini 4 Hydrogen**：Google 稱它是「agentic 工作流的 daily driver」，價格為三者最低；自報 Artificial Analysis 指數 51（high）、xhigh 54，Terminal-Bench 4.1 為 57%（Gemini 3.8 Flash 為 18.2%），完成任務比 3.8 Flash 快約 2.5 倍。可作為多模型工作流中的執行引擎，由 Carbon／Argon 負責深度推理。
 - 2026-11-10 — **Gemini 4 Carbon** 上市：Google 稱「最強模型」；自報在 CursorBench 4.0、Perplexity WANDR、Zapier AutomationBench 居首（每題成本比次佳外部模型低 2 倍以上）；375 題 agentic 誠實度基準通過 92%（Argon 為 70%）；模擬網路攻擊中每次嘗試的突破率由 Argon 的 3.1% 降到 0.8%。符合條件的科學家可申請六個月免費使用。

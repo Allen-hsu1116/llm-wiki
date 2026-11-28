@@ -3,7 +3,7 @@ title: 形式化驗證（Formal Verification）與 Lean
 type: concept
 tags: [formal-verification, lean, proof, agent, verification]
 prerequisites: [llm-agent, hallucination]
-sources: [https://lean-lang.org/about/, https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/, raw/processed/2026-11/2026-11-28-gemini-quantum-agents.md]
+sources: [https://deepmind.google/blog/introducing-alphaproof-code/, https://lean-lang.org/about/, https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/, raw/processed/2026-11/2026-11-28-gemini-quantum-agents.md]
 updated: 2026-11-28
 ---
 
@@ -36,11 +36,13 @@ LLM 會 [[hallucination]]：給出看似合理、其實錯的推導。對數學�
 
 ## 實例
 - 2026-11-23：Google DeepMind 與 Google Quantum AI 以多組 Gemini 4 agent 團隊（獨立研究、共用筆記本、每四小時虛擬開會）改進量子演算法，產出較省資源的量子電路，並用 Lean 證明其正確性；Lean 函式庫與已驗證的解已開源（廠商自報）。見 [[gemini]]、[[google-deepmind]]、[[llm-agent]]。
+- 2026-11-10：DeepMind 的 AlphaProof Code（多 LLM agent 框架，Gemini Carbon 寫證明）用 Lean 驗證 Signal 加密協定的實際程式碼：agent 產出逾 600 萬行 Lean，人類只審約 1%，耗時 4 週；人類專家負責決定「證什麼」（規格），並以重新植入兩個已修補漏洞測試系統能證明其不安全。限制：範圍僅 Signal 核心密碼學、保證品質取決於規格（廠商自報）。
 
 ## 相關頁面
 [[hallucination]]、[[llm-agent]]、[[gemini]]、[[google-deepmind]]、[[reinforcement-learning]]、[[rlvr]]
 
 ## 來源
 - https://lean-lang.org/about/
+- https://deepmind.google/blog/introducing-alphaproof-code/
 - https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
 - raw/processed/2026-11/2026-11-28-gemini-quantum-agents.md
