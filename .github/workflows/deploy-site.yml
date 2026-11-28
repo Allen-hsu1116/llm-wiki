@@ -1,0 +1,63 @@
+name: Deploy wiki site (Quartz)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "wiki/**"
+      - ".github/workflows/deploy-site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch Quartz
+        run: git clone --depth 1 --branch v4 https://github.com/jackyzha0/quartz.git quartz
+
+      - name: Install Quartz
+        working-directory: quartz
+        run: npm ci
+
+      - name: Configure Quartz and copy wiki content
+        working-directory: quartz
+        run: |
+          sed -i 's|pageTitle: ".*"|pageTitle: "LLM Wiki"|' quartz.config.ts
+          sed -i 's|baseUrl: ".*"|baseUrl: "allen-hsu1116.github.io/llm-wiki"|' quartz.config.ts
+          sed -i 's|locale: ".*"|locale: "zh-TW"|' quartz.config.ts
+          sed -i 's|priority: \[.*\]|priority: ["frontmatter", "filesystem"]|' quartz.config.ts
+          rm -rf content && mkdir content
+          cp -r ../wiki/. content/
+
+      - name: Build site
+        working-directory: quartz
+        run: npx quartz build
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: quartz/public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
