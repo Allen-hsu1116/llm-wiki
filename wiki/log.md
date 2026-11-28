@@ -5,9 +5,9 @@
 ## 2026-11-28 — rules: bootstrap（規則書改版後的補強）
 - **新增 concept（27）**：token、embedding、attention、transformer、hidden-state、parameters、context-window、pretraining、scaling-laws、fine-tuning、lora、reinforcement-learning、rlhf、distillation、inference、kv-cache、quantization、mixture-of-experts、open-weights、multimodal、prompting、hallucination、rag、tool-use、llm-agent、reasoning-models、benchmark。
 - **新增 topic**：[[llm-basics-learning-path]]。
-- **新增 entity**：[[claude]]、[[gpt]]、[[gemini]]、[[glm]]、[[llama-cpp]]（watch：llama.cpp releases，version b12835）。
+- **新增 entity**：[[claude-models]]、[[gpt]]、[[gemini]]、[[glm]]、[[llama-cpp]]（watch：llama.cpp releases，version b12835）。
 - **新增**：[[updates/2026-11]]（彙整 11 月 11 條新聞）。
-- **合併並刪除**：claude-fable-5-2（舊頁） → [[claude]]；gemini-4-quantum-agents → [[gemini]]；openai-gpt-6-protein-design → [[gpt]]；各事件同時寫入相關 concept 的「實例」與 updates。
+- **合併並刪除**：claude-fable-5-2（舊頁） → [[claude-models]]；gemini-4-quantum-agents → [[gemini]]；openai-gpt-6-protein-design → [[gpt]]；各事件同時寫入相關 concept 的「實例」與 updates。
 - **改寫成新標準**：[[vllm]]、[[transformers-library]]（補 `watch:`、`version:`）、[[agent-memory]]、[[looped-transformer]]、[[safety-evaluations]]、[[adversarial-distillation]]、[[llm-capability-inflection-points]]。
 - **更新**：[[index]] 改為 Topics／Concepts（基礎、進階）／Entities／Updates。
 - **Fetch 說明**：本次未執行一般 Fetch；僅檢查三個 watchlist（vLLM v0.34.1rc0、transformers v5.24.1 為 rc／patch 略過；llama.cpp 為 bNNNN 建置編號，無 major／minor，僅記錄最新）。
@@ -31,7 +31,7 @@
 
 ## 2026-11-28 — ingest
 - Fetch：取 4 篇（Anthropic Fable/Mythos 5.2、agent memory、safety evals、vLLM v0.34.0）；其餘評估後略過（詳見 raw/seen.md）。
-- 新增頁面：[[claude]]、[[agent-memory]]、[[safety-evaluations]]、[[vllm]]。
+- 新增頁面：[[claude-models]]、[[agent-memory]]、[[safety-evaluations]]、[[vllm]]。
 - 來源抓取失敗（網域不在 session 網路允許清單，DNS 無法解析）：Hugging Face Daily Papers、OpenAI News、Google DeepMind Blog、Qwen Blog、Mistral News、Simon Willison、Interconnects、Latent Space、Hacker News Algolia API。
 - 未嘗試：Meta AI Blog、DeepSeek、Lilian Weng、Raschka、Karpathy、Import AI、transformers releases（因多個網域已確定被封鎖，依規則停止嘗試其他外部網站；llama.cpp 成功但無重大更新）。
 

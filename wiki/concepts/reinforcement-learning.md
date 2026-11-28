@@ -49,7 +49,7 @@ for problem in problems:
 - 2024-02 DeepSeekMath 提出 GRPO。arXiv 2402.03300。
 - 2024-11 Tulu 3：SFT → DPO → RLVR，開放完整配方。arXiv 2411.15124。
 - 2025-01 DeepSeek-R1：純 RL 激發推理能力。arXiv 2501.12948。
-- 2026-11 Anthropic 稱 Fable 5.2 在 FrontierCode 2.0 與 OSWorld 2.1 等任務有強表現（廠商自報），這類可驗證的程式與電腦操作任務正是 RL 常用的訓練場 → [[claude]]。（RL 是否為其訓練方式為推測，非來源所述。）
+- 2026-11 Anthropic 稱 Fable 5.2 在 FrontierCode 2.0 與 OSWorld 2.1 等任務有強表現（廠商自報），這類可驗證的程式與電腦操作任務正是 RL 常用的訓練場 → [[claude-models]]。（RL 是否為其訓練方式為推測，非來源所述。）
 
 ## 相關頁面
 [[rlhf]]、[[fine-tuning]]、[[distillation]]、[[reasoning-models]]、[[llm-agent]]、[[benchmark]]、[[llm-capability-inflection-points]]

@@ -67,7 +67,7 @@ OpenAI 於 2025-03-11 推出 Responses API，結合 Chat Completions 的簡潔�
 - 2023-02：Toolformer。
 - 2024-11-25：MCP 發布。
 - 2025-03-11：OpenAI Responses API 與內建工具。
-- 2026-11-09：Claude Fable 5.2 自報 OSWorld 2.1 89.3%，該 [[benchmark]] 測的是操作電腦（廠商自報），見 [[claude]]。
+- 2026-11-09：Claude Fable 5.2 自報 OSWorld 2.1 89.3%，該 [[benchmark]] 測的是操作電腦（廠商自報），見 [[claude-models]]。
 
 ## 相關頁面
 - [[llm-agent]]、[[prompting]]、[[rag]]、[[agent-memory]]、[[hallucination]]、[[reasoning-models]]、[[safety-evaluations]]

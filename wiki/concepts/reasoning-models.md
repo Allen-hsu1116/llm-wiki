@@ -63,10 +63,10 @@ def answer(q, budget):
 - 2024-09-12：OpenAI o1，以強化學習訓練長推理，AIME 2024 數字見上（自報）。
 - 2024-08：Snell 等人 test-time compute 擴展研究。
 - 2025-01-22：DeepSeek-R1 論文，純強化學習激發推理。
-- 2026-11-09：Claude Fable 5.2 自報 HLE（含工具）74.2%（廠商自報），見 [[claude]]；GPT-6 系列見 [[gpt]]。
+- 2026-11-09：Claude Fable 5.2 自報 HLE（含工具）74.2%（廠商自報），見 [[claude-models]]；GPT-6 系列見 [[gpt]]。
 
 ## 相關頁面
-- [[prompting]]、[[reinforcement-learning]]、[[inference]]、[[scaling-laws]]、[[distillation]]、[[adversarial-distillation]]、[[looped-transformer]]、[[llm-agent]]、[[benchmark]]、[[hallucination]]、[[claude]]、[[gpt]]
+- [[prompting]]、[[reinforcement-learning]]、[[inference]]、[[scaling-laws]]、[[distillation]]、[[adversarial-distillation]]、[[looped-transformer]]、[[llm-agent]]、[[benchmark]]、[[hallucination]]、[[claude-models]]、[[gpt]]
 
 ## 來源
 - https://openai.com/index/learning-to-reason-with-llms/

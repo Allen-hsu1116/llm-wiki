@@ -48,7 +48,7 @@ for prompt in prompts:
 - 2017-06 Christiano 等人提出從人類偏好學習（早期用於遊戲／機器人）。arXiv 1706.03741。
 - 2022-03 InstructGPT：RLHF 首次大規模用於語言模型，是 ChatGPT 的技術前身。arXiv 2203.02155。
 - 2023-05 DPO 論文。arXiv 2305.18290。
-- 現代助手如 [[claude]]、[[gpt]] 都經過某種形式的偏好對齊後訓練（細節多未公開）。
+- 現代助手如 [[claude-models]]、[[gpt]] 都經過某種形式的偏好對齊後訓練（細節多未公開）。
 
 ## 相關頁面
 [[reinforcement-learning]]、[[fine-tuning]]、[[pretraining]]、[[distillation]]、[[safety-evaluations]]、[[hallucination]]、[[reasoning-models]]

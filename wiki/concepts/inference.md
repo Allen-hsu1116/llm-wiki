@@ -69,7 +69,7 @@ while not done:
 ## 實例
 - 2020-05：GPT-3 以 API 形式提供，推論服務化成為商業模式的起點（見 [[gpt]]）。
 - 2023-09：PagedAttention／vLLM 論文以分頁方式管理 KV cache，大幅提升吞吐（見 [[kv-cache]]）。
-- 2026-11-09：Anthropic Claude Fable 5.2 的 fast mode 號稱最高 2.5 倍速，定價 $8/$40 每百萬輸入/輸出 token（廠商自報；見 [[claude]]）。可看出輸入與輸出 token 分開計價，反映 prefill 與 decode 成本不同。
+- 2026-11-09：Anthropic Claude Fable 5.2 的 fast mode 號稱最高 2.5 倍速，定價 $8/$40 每百萬輸入/輸出 token（廠商自報；見 [[claude-models]]）。可看出輸入與輸出 token 分開計價，反映 prefill 與 decode 成本不同。
 - 2026-11-18：vLLM v0.34.0 預設啟用 extensible KV cache，並把 block size 從 16 調到 64（見 [[vllm]]）。
 
 ## 相關頁面

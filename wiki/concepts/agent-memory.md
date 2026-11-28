@@ -39,14 +39,14 @@ LLM 本身沒有跨對話的記憶：每次呼叫只看得到 [[context-window]]
 - [[fine-tuning]]：把經驗烘進權重，成本高且難修正單一錯誤；筆記可隨時編輯。
 
 ## 實例
-- 2026-11-06 — Anthropic 發表的實驗（上述數據），使用 [[claude]] 系列；其中 Pokémon Red 與 CL-Bench 為測試環境（數據為廠商自報）。
+- 2026-11-06 — Anthropic 發表的實驗（上述數據），使用 [[claude-models]] 系列；其中 Pokémon Red 與 CL-Bench 為測試環境（數據為廠商自報）。
 - 本 wiki 的維護方式（原始資料 → 編譯成互相連結的頁面）與 dreaming 的「整理成 wiki」精神類似。
 
 > ⚠️ 待確認：開放問題——寫入時機、時效性、以 transcript 搜尋作為基底層，尚無定論。
 
 ## 相關頁面
 - [[llm-agent]]、[[rag]]、[[context-window]]、[[tool-use]]
-- [[claude]]、[[safety-evaluations]]
+- [[claude-models]]、[[safety-evaluations]]
 
 ## 來源
 - raw/processed/2026-11/2026-11-28-components-of-agent-memory.md

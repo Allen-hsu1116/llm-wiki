@@ -36,12 +36,12 @@ updated: 2026-11-28
 - 提及工具：UK AI Security Institute 的 Inspect（開源評測框架）、Anthropic 的 Petri。
 
 ## 實例
-- 2026-11-13 — Anthropic 發表此指南；其發布的 Fable 5.2 安全數據（如誤擋合法請求比 5.1 少約 55%）多屬自評（見 [[claude]]）。
+- 2026-11-13 — Anthropic 發表此指南；其發布的 Fable 5.2 安全數據（如誤擋合法請求比 5.1 少約 55%）多屬自評（見 [[claude-models]]）。
 - 2026-11-20 — OpenAI 以自適應紅隊量測對蒸餾的防禦（見 [[adversarial-distillation]]、[[gpt]]）。
 
 ## 相關頁面
 - [[benchmark]]、[[hallucination]]、[[adversarial-distillation]]
-- [[claude]]、[[agent-memory]]
+- [[claude-models]]、[[agent-memory]]
 
 ## 來源
 - raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md

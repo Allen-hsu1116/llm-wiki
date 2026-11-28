@@ -29,7 +29,7 @@ Gemini 是 Google（主要由 Google DeepMind 團隊）開發的大型語言模�
 > ⚠️ 待確認：量子成果為廠商自報；Gemini 4 其他子型號（Carbon／Hydrogen／Neon）細節尚未讀取，早期日期取自第三方整理。
 
 ## 相關頁面
-- [[claude]]、[[gpt]]
+- [[claude-models]]、[[gpt]]
 - [[llm-capability-inflection-points]]（AI for science 的另一個例子見 [[gpt]]）
 - [[tool-use]]
 

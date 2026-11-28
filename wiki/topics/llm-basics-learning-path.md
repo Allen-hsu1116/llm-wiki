@@ -58,7 +58,7 @@ updated: 2026-11-28
 - [[adversarial-distillation]] — 未經授權的蒸餾與防禦。
 
 ### 接著讀
-- 模型系列與工具：[[claude]]、[[gpt]]、[[gemini]]、[[glm]]、[[vllm]]、[[llama-cpp]]、[[transformers-library]]
+- 模型系列與工具：[[claude-models]]、[[gpt]]、[[gemini]]、[[glm]]、[[vllm]]、[[llama-cpp]]、[[transformers-library]]
 - 近況：[[llm-capability-inflection-points]]、[[updates/2026-11|2026-11 動態]]
 
 ## 比較表（如果只有時間讀五頁）

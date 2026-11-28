@@ -57,7 +57,7 @@ for batch in corpus:               # batch 是一堆 token 序列
 - 2020-05 GPT-3：1,750 億參數、約 3,000 億 token，展示光靠預訓練＋提示就能做多種任務（few-shot）。來源：arXiv 2005.14165。
 - 2022-03 Chinchilla：70B 參數、約 1.4 兆 token，說明當時模型「資料餵太少」。來源：arXiv 2203.15556。
 - 2023-02 LLaMA：只用公開資料訓練 7B–65B 模型，13B 版在多數評測勝過 GPT-3（論文自報）。來源：arXiv 2302.13971。
-- 2026-11 Anthropic 發布 Claude Fable 5.2 / Mythos 5.2（廠商自報），屬於同樣「預訓練＋後訓練」流程的產物 → [[claude]]。
+- 2026-11 Anthropic 發布 Claude Fable 5.2 / Mythos 5.2（廠商自報），屬於同樣「預訓練＋後訓練」流程的產物 → [[claude-models]]。
 
 ## 相關頁面
 [[transformer]]、[[token]]、[[parameters]]、[[scaling-laws]]、[[fine-tuning]]、[[rlhf]]、[[reinforcement-learning]]、[[distillation]]、[[open-weights]]、[[llm-basics-learning-path]]

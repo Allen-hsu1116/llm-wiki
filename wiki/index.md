@@ -53,7 +53,7 @@
 ## Entities
 
 ### 模型系列
-- [[claude]] — Anthropic 的 Claude 系列（含 Fable／Mythos 5.2）
+- [[claude-models]] — Anthropic 的 Claude 系列（含 Fable／Mythos 5.2）
 - [[gpt]] — OpenAI 的 GPT 系列（含 GPT-6 蛋白質設計、對抗式蒸餾防禦）
 - [[gemini]] — Google DeepMind 的 Gemini 系列（含 Gemini 4 量子演算法 agent）
 - [[glm]] — Z.ai 的 GLM 系列（GLM-5.4 為首個 looped transformer）

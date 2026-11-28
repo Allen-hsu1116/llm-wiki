@@ -15,7 +15,7 @@ updated: 2026-11-28
 開放權重指模型訓練好的 [[parameters]]（權重檔）可以公開下載、自己執行，但訓練資料與完整訓練程式不一定公開，授權條款也不一定等同開源。
 
 ## 為什麼需要它（它解決什麼問題）
-閉源模型（如透過 API 才能用的 GPT、Claude，見 [[gpt]]、[[claude]]）你只能「呼叫」，看不到內部、也不能改。開放權重讓你能：
+閉源模型（如透過 API 才能用的 GPT、Claude，見 [[gpt]]、[[claude-models]]）你只能「呼叫」，看不到內部、也不能改。開放權重讓你能：
 - 在自己的機器或內網執行（隱私、合規、離線）；
 - 做 [[fine-tuning]]、[[quantization]]、[[distillation]]；
 - 研究模型內部行為與安全性；
@@ -69,7 +69,7 @@ updated: 2026-11-28
 - 2026-11-21：Omnilingual ASR、Lara Mini 等開放模型被納入 transformers v5.24.0（[[transformers-library]]）。
 
 ## 相關頁面
-[[parameters]]、[[fine-tuning]]、[[quantization]]、[[distillation]]、[[inference]]、[[llama-cpp]]、[[vllm]]、[[glm]]、[[claude]]、[[gpt]]
+[[parameters]]、[[fine-tuning]]、[[quantization]]、[[distillation]]、[[inference]]、[[llama-cpp]]、[[vllm]]、[[glm]]、[[claude-models]]、[[gpt]]
 
 ## 來源
 - https://arxiv.org/abs/2302.13971

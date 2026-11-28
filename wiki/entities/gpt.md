@@ -33,7 +33,7 @@ GPT（Generative Pre-trained Transformer）是 OpenAI 的大型語言模型系�
 > ⚠️ 待確認：蛋白質與防禦數據皆為 OpenAI 自報；早期日期取自第三方整理。
 
 ## 相關頁面
-- [[claude]]、[[gemini]]
+- [[claude-models]]、[[gemini]]
 - [[safety-evaluations]]、[[llm-agent]]
 
 ## 來源

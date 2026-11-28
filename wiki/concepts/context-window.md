@@ -87,7 +87,7 @@ LLM 本身是**無狀態**的：像一個純函式 `f(token 序列) -> 下一個
 
 > ⚠️ 待確認：「數十萬到百萬級」為概括性描述，未逐一對應各家模型的來源。
 
-- 2026-11：Anthropic 的 agent memory 文章（2026-11-06）討論在視窗有限下，如何讓 agent 跨工作階段保留資訊 → [[agent-memory]]、[[claude]]。
+- 2026-11：Anthropic 的 agent memory 文章（2026-11-06）討論在視窗有限下，如何讓 agent 跨工作階段保留資訊 → [[agent-memory]]、[[claude-models]]。
 - 2026-11：vLLM v0.34.0 預設 extensible KV cache、block size 16→64，是為長 context 與高併發的 KV cache 管理服務 → [[vllm]]。
 
 ## 相關頁面

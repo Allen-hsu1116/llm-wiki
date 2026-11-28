@@ -38,13 +38,13 @@ OpenAI 建議：保護整段互動中的私有推理、把萃取攻擊紀錄當�
 
 ## 實例
 - 2026-11-20 — OpenAI 公布防禦成效：自適應紅隊中，還原先前請求受保護推理的成功率由 54.0%（GPT-6 Astra）降至 0.2%（GPT-6.2 Astra）；當前請求 22.9% → 0.9%（見 [[gpt]]）。
-- 2026-11-09 — Anthropic 稱 Fable 5.2 的 anti-distillation 保護可減少 90–99% 被收割的資料（見 [[claude]]）。
+- 2026-11-09 — Anthropic 稱 Fable 5.2 的 anti-distillation 保護可減少 90–99% 被收割的資料（見 [[claude-models]]）。
 
 > ⚠️ 待確認：OpenAI 稱曾向國會簡報 DeepSeek 嘗試蒸餾美國前沿模型，並將一起被阻斷活動的核心歸因於與 Moonshot AI 相關人士；皆為 OpenAI 單方說法，未見第三方驗證。
 
 ## 相關頁面
 - [[distillation]]、[[reasoning-models]]、[[safety-evaluations]]
-- [[gpt]]、[[claude]]
+- [[gpt]]、[[claude-models]]
 
 ## 來源
 - raw/processed/2026-11/2026-11-28-adversarial-distillation.md

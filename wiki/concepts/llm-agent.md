@@ -42,7 +42,7 @@ for step in range(MAX_STEPS):          # 停止條件之一：最大迭代次數
 
 ### 多 agent 模式
 - **Orchestrator-workers**：中央 LLM 動態拆解任務、分派給 worker LLM、再整合結果。與固定平行化不同，子任務由 orchestrator 依輸入決定。
-- **Advisor / Orchestrator**：由較強的模型擔任顧問或指揮，較小、較便宜的模型負責執行。Anthropic 於 2026-11-09 發表的 Claude Fable 5.2 被描述為可擔任 Advisor（輔助較小模型）或 Orchestrator（分派子任務）。見 [[claude]]。
+- **Advisor / Orchestrator**：由較強的模型擔任顧問或指揮，較小、較便宜的模型負責執行。Anthropic 於 2026-11-09 發表的 Claude Fable 5.2 被描述為可擔任 Advisor（輔助較小模型）或 Orchestrator（分派子任務）。見 [[claude-models]]。
 - **獨立團隊＋共用筆記**：見下方 Gemini 4 例。
 
 ## 優點與代價
@@ -69,7 +69,7 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - 2026-11-09：Claude Fable 5.2 自報 OSWorld 2.1 89.3%（廠商自報）。
 
 ## 相關頁面
-- [[tool-use]]、[[prompting]]、[[reasoning-models]]、[[rag]]、[[agent-memory]]、[[context-window]]、[[benchmark]]、[[safety-evaluations]]、[[claude]]、[[gemini]]
+- [[tool-use]]、[[prompting]]、[[reasoning-models]]、[[rag]]、[[agent-memory]]、[[context-window]]、[[benchmark]]、[[safety-evaluations]]、[[claude-models]]、[[gemini]]
 
 ## 來源
 - https://www.anthropic.com/engineering/building-effective-agents

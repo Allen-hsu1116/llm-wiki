@@ -89,7 +89,7 @@ BPE、WordPiece、Unigram 的差別在於「怎麼挑要合併或保留的片段
 - 2015-08：Sennrich 等把 BPE 引入神經機器翻譯，在 WMT 15 英德、英俄任務比字典後備基線分別高 1.1 與 1.3 BLEU（論文自報）。
 - 2020-05：GPT-3 以 byte-level BPE 處理文字，上下文長度 2048 個 token（見 [[context-window]]）。
 - 2023-02：LLaMA 使用 BPE 型分詞器（SentencePiece 實作），7B 到 65B 模型（見 [[parameters]]）。
-- 2026-11：Anthropic 的 Claude Fable 5.2 定價為每百萬輸入／輸出 token $8／$40（廠商自報），可見 token 就是 API 的計費單位 → [[claude]]。
+- 2026-11：Anthropic 的 Claude Fable 5.2 定價為每百萬輸入／輸出 token $8／$40（廠商自報），可見 token 就是 API 的計費單位 → [[claude-models]]。
 - 因為費用與速度都以 token 計，[[inference]] 的吞吐量常以「每秒 token 數」衡量；fast mode 最高 2.5 倍速亦是此意義。
 
 ## 相關頁面
