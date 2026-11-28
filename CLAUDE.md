@@ -2,9 +2,14 @@
 
 這個 repo 是由 Claude 維護的個人知識 wiki。原始資料放在 `raw/`，Claude 把它們「編譯」成 `wiki/` 裡互相連結的頁面。
 
+**範圍：只收 AI / LLM 相關知識**（模型、訓練、推論、agent、評測、工具、產業動態等）。與 AI/LLM 無關的資料不寫入 wiki，移到 `raw/processed/` 並在 log 註明略過。
+
 ## 目錄結構
 
-- `raw/inbox/` — 新進、尚未處理的原始資料（文章、筆記、網址清單、PDF 摘錄）。
+- `sources.md` — 自動追蹤的來源清單。
+- `raw/inbox/` — 使用者手動丟入、尚未處理的原始資料（文章、筆記、網址清單、PDF 摘錄）。
+- `raw/inbox/auto/` — Fetch 流程自動抓取的資料（摘要 + 連結）。
+- `raw/seen.md` — Fetch 去重紀錄。
 - `raw/processed/YYYY-MM/` — 處理完的原始資料，**只移動、不修改**，作為來源憑證。
 - `wiki/index.md` — 總目錄，依分類列出所有頁面與一行摘要。
 - `wiki/log.md` — 變更日誌，每次操作都要追加一筆（最新在最上面）。
@@ -35,12 +40,41 @@ updated: YYYY-MM-DD
 
 ## 操作流程
 
-### Ingest（每日）
-1. 讀取 `raw/inbox/` 所有檔案；若為空則跳過 ingest。
-2. 對每份資料：辨識其中的概念、實體、主題 → 更新既有頁面或建立新頁面 → 補上雙向連結。
-3. 優先更新既有頁面，避免建立重複頁面（先搜尋同義詞）。
-4. 將原始檔移到 `raw/processed/YYYY-MM/`。
-5. 更新 `wiki/index.md`，並在 `wiki/log.md` 追加紀錄。
+### Fetch（每日，在 Ingest 之前）
+1. 讀取 `sources.md`，抓取每個來源近 2 天的新項目。單一來源失敗不中斷，記下失敗原因即可。
+2. 排除 `raw/seen.md` 已有的 URL。
+3. 從所有候選中挑出**最多 5 篇**最重要的。優先順序：重大模型／產品發布 > 有新概念或方法的論文與深度文章 > 其他。
+4. 每篇在 `raw/inbox/auto/YYYY-MM-DD-<slug>.md` 寫一份紀錄：
+
+```markdown
+---
+url: https://...
+source: 來源名稱
+published: YYYY-MM-DD
+fetched: YYYY-MM-DD
+---
+
+## 摘要
+（3–5 句繁體中文摘要）
+
+## 重點
+- ...
+
+## 可能相關的 wiki 頁面
+- [[...]]
+```
+
+5. **只存摘要、重點與原文連結，不複製全文**（repo 為 public）。
+6. 所有評估過的 URL（含沒選上的）都追加到 `raw/seen.md`，標註 taken 或 skipped。
+
+### Ingest（每日，在 Fetch 之後）
+1. 讀取 `raw/inbox/`（含 `auto/`）所有檔案；若為空則跳過 ingest。
+2. 手動丟入的資料若只有網址，先抓取該網頁內容再處理。
+3. 對每份資料：辨識其中的概念、實體、主題 → 更新既有頁面或建立新頁面 → 補上雙向連結。
+4. 優先更新既有頁面，避免建立重複頁面（先搜尋同義詞）。
+5. 將原始檔移到 `raw/processed/YYYY-MM/`。
+6. 更新 `wiki/index.md`，並在 `wiki/log.md` 追加紀錄（含 fetch 的來源失敗狀況）。
+7. Lint 時一併刪除 `raw/seen.md` 中超過 90 天的紀錄。
 
 ### Lint（每週）
 1. 找出並修正：斷掉的 `[[連結]]`、孤立頁面（沒有任何頁面連入）、重複或高度重疊的頁面、frontmatter 缺漏。
