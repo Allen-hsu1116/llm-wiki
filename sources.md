@@ -24,14 +24,15 @@
 - **Lilian Weng (Lil'Log)** — https://lilianweng.github.io/index.xml
 - **Sebastian Raschka (Ahead of AI)** — https://magazine.sebastianraschka.com/feed
 - **Nathan Lambert (Interconnects)** — https://www.interconnects.ai/feed
-- **Andrej Karpathy** — https://karpathy.bearblog.dev/feed/ ／ https://karpathy.github.io/
+- **Andrej Karpathy** — https://karpathy.bearblog.dev/feed/ （若 404 改試 https://karpathy.bearblog.dev/feed/?type=rss 或列表頁 https://karpathy.bearblog.dev/blog/）／ https://karpathy.github.io/
 
 ## 週報
 - **Import AI (Jack Clark)** — https://jack-clark.net/feed/
 - **Latent Space** — https://www.latent.space/feed
 
 ## 社群熱度
-- **Hacker News** — https://hn.algolia.com/api/v1/search?tags=story&query=LLM
+- **Hacker News** — https://hn.algolia.com/api/v1/search_by_date?tags=story&query=LLM&numericFilters=points%3E150
+  - 注意：`numericFilters` 裡的 `>` 必須編碼成 `%3E`（未編碼會回 HTTP 400）。
   - 也可用 query=AI、Claude、GPT、model 等關鍵字；只考慮 points ≥ 150、且為近 2 天的文章。
   - 關鍵字比對很鬆散，會混入無關文章；只收標題明確與 AI/LLM 相關者。
 

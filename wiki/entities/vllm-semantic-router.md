@@ -5,7 +5,7 @@ tags: [routing, decision-model, vllm, open-source, multimodal, amd]
 prerequisites: [decision-model, inference]
 sources: [https://vllm-sr.ai/docs/overview/semantic-router-overview, https://vllm-sr.ai/docs/model-runtime/supported-models/decision-3/overview/, https://vllm-sr.ai/docs/model-runtime/supported-models/decision-3/d3-ultra, https://huggingface.co/vllm-sr/d3-ultra, https://github.com/vllm-project/semantic-router]
 watch: https://github.com/vllm-project/semantic-router/releases.atom
-version: d3-ultra (2026-10-26)
+version: v0.4.0
 updated: 2026-11-29
 ---
 
@@ -60,6 +60,8 @@ box 問題回傳 `{"box": {"top", "bottom", "left", "right"}, "confidence"}`，�
 
 ## 時間軸
 - 2026-10-26 — **d3-ultra 發布**，為 Decision 3.0 旗艦。團隊自報在自家 SR-Text 測試（六項平均，已扣除亂猜分數）得 87.2，GLiDE V1.2 為 85.1、d3 為 81.4、[[jev]] 1.14 為 73.1。SR-Box 10 個領域 58.2%，略低於 d3-turbo 的 60.0%，但在圖表類領先。vLLM 官方帳號稱它在 Jev Decision Index 文字榜排名 230 個中第 2。
+- 2026-09-27 — Semantic Router 軟體 v0.4.0 發布（GitHub release；`watch:`／`version:` 追蹤的是軟體版本，模型發布另見 Hugging Face）。
+- 2026-06-05 — Semantic Router 軟體 v0.3.0。
 - 2026 — Decision 3.0 家族（d3-edge 到 d3-turbo）陸續發布。
 
 > ⚠️ 待確認：所有評測數字都是團隊自報，測試集未公開。Jev Decision Index 似為社群在 Hugging Face 上維護的排行榜（multimodalart/jev-decision-index），定義與方法尚未查證。參數量各來源說法不一（26B／26.09B／27B）。box 與 track 在模型卡列為 d3-ultra 的決策類型，官方文件則說「只在 System One API 提供，路由規則不使用」。

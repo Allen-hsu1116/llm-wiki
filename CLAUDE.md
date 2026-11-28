@@ -120,7 +120,7 @@ version: v0.34.0                                    # 目前記錄到的最新�
    - **每次都必須嘗試 sources.md 中的每一個來源**，不可因 `wiki/log.md` 過去的失敗紀錄或其他網域失敗而跳過（網路設定可能已更新）。單一來源失敗不中斷，記下原因即可。
 2. 排除 `raw/seen.md` 已有的 URL。
 3. 挑出**最多 5 篇**最重要的。優先：重大模型／產品發布 > 有新概念或方法的論文與深度文章 > 有趣的新開源專案 > 其他。
-4. 每篇讀取原文後，寫一份**詳細筆記**到 `raw/inbox/auto/YYYY-MM-DD-<slug>.md`：
+4. 每篇讀取**原文全文**後（arXiv 論文不要只讀 `abs/` 摘要頁，改讀 `https://arxiv.org/html/<id>` 全文；沒有 HTML 版才退回摘要，並在筆記註明「僅讀摘要」），寫一份**詳細筆記**到 `raw/inbox/auto/YYYY-MM-DD-<slug>.md`：
 
 ```markdown
 ---
@@ -149,6 +149,8 @@ fetched: YYYY-MM-DD
 **B. Watchlist（不佔 5 篇名額）**
 1. 找出所有 frontmatter 有 `watch:` 的 entity 頁。
 2. 抓取每個 `watch` 來源，比對最新版本與頁面 `version:`。
+   - **GitHub releases 一律改用 API**，不要讀 `releases.atom`（atom 頁面太大會被截斷，只看得到前兩筆）：`curl -s "https://api.github.com/repos/<owner>/<repo>/releases?per_page=10"`，用 `tag_name`、`published_at`、`prerelease`、`body` 判斷。直接 curl github.com 網頁可能回 403，API 不會。
+   - 以 build 編號發版、沒有 major/minor 的專案（如 llama.cpp 的 `bNNNN`）：每日不更新；改由每週 Lint 瀏覽近一週 release notes，只把重大新功能寫進時間軸，並把 `version:` 更新為最新 build。
 3. 有新的 **major 或 minor 版本**（例 0.34 → 0.35），或重要的新模型／功能發布時：讀取 release notes，更新該 entity 的時間軸與 `version:`、`updated:`，並在 `wiki/updates/YYYY-MM.md` 記一條。純 patch／bugfix／rc 版本略過。
 4. 建立新的 entity 頁時，若該對象有可追蹤的 release 來源（GitHub releases.atom、官方 changelog），就填上 `watch:` 與 `version:`。
 
