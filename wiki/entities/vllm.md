@@ -33,6 +33,7 @@ vLLM 是開源的 LLM 推論（[[inference]]，即「用訓練好的模型產生
 ## 相關頁面
 - [[inference]]、[[kv-cache]]、[[quantization]]
 - [[llama-cpp]]、[[transformers-library]]
+- [[vllm-semantic-router]]（vLLM 生態的路由層與 d3 決策模型）
 
 ## 來源
 - raw/processed/2026-11/2026-11-28-vllm-v0-34-0.md

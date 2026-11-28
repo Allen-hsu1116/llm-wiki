@@ -71,6 +71,7 @@ score = passed_count / total
 
 ## 相關頁面
 - [[safety-evaluations]]、[[hallucination]]、[[reasoning-models]]、[[llm-agent]]、[[pretraining]]、[[scaling-laws]]、[[llm-capability-inflection-points]]、[[claude-models]]
+- [[llm-monitoring]]（上線後怎麼持續評估）、[[llm-as-judge]]
 
 ## 來源
 - https://arxiv.org/abs/2611.34232 （OS-Omni）

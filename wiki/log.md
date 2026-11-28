@@ -2,6 +2,14 @@
 
 > 最新紀錄在最上面。
 
+## 2026-11-29 — query：使用者指定主題補充（本機 session）
+- **新增 concept**：[[decision-model]]（Jev 式決策模型：不生成文字、讀 next-token 機率、校準、名稱之爭）、[[llm-as-judge]]（評審模型的形式、校準、已知偏差）。
+- **新增 entity**：[[jev]]（TypeSafe AI）、[[vllm-semantic-router]]（含 Decision 3.0 家族與 d3-ultra；watch：semantic-router releases）。
+- **新增 topic**：[[llm-monitoring]]（輸出不固定時的監控：分層、trace、評估三層並用、pass@k／pass^k、離線與線上評估、漂移、工具）。
+- **新增 updates**：[[updates/2026-09]]、[[updates/2026-10]]（事後補登）。
+- **更新相關頁面連結**：benchmark、llm-agent、reasoning-models、safety-evaluations、vllm。
+- **待補**：TypeSafe 官方發布文未直接閱讀；MarkTechPost 報導 403 無法讀取；Jev Decision Index 的定義與方法；OTel GenAI 屬性名稱與穩定度；embedding drift 等漂移偵測方法的來源。
+
 ## 2026-11-28 — rules: bootstrap pass 2（第二輪補強，網路已開放）
 - **補上官方來源**：transformer-circuits.pub（residual stream 定義，hidden-state）、jalammar.github.io（Illustrated Transformer，transformer／attention）、modelcontextprotocol.io（MCP 介紹與 2026-07-28 架構文件）、platform.claude.com 與 developers.openai.com（tool use／function calling，tool-use）、opensource.org（OSI 定義 v1.0，open-weights）、Anthropic／OpenAI／Google 官方公告（早期版本日期）、Claude 模型總覽（context-window、claude-models）、vLLM v0.34.0 release notes（quantization）、Hugging Face 模型卡（GLM-4.5 授權）。
 - **移除或改寫的 ⚠️**：LoRA／DistilBERT 數字已對照摘要（無誤）；LLaMA 層數維度與各尺寸 token 數（parameters、scaling-laws）、LLaMA-13B>GPT-3（parameters）；GLM-4.5 授權＝MIT（glm）；vLLM Marlin W4A8＝移除（quantization）；massive activations／attention sink 補論文（hidden-state）；attention head 分工補 Voita 2019（attention）；OSI 定義（open-weights）；context-window 兩處；Claude／GPT／Gemini 早期版本日期（gemini、claude-models、gpt）改為官方日期。

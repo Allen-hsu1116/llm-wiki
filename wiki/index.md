@@ -6,6 +6,7 @@
 
 - [[llm-basics-learning-path]] — 由淺入深串起 27 個基礎概念的建議閱讀順序
 - [[llm-capability-inflection-points]] — 2025-11 至 2026-11 LLM／coding agent 三次能力躍進
+- [[llm-monitoring]] — 輸出不固定時怎麼監控 GenAI 應用：分層監控、trace、評估方法、pass@k／pass^k、離線與線上評估
 
 ## Concepts
 
@@ -55,6 +56,8 @@
 - [[formal-verification]] — 形式化驗證與 Lean：用機械檢查取代信任模型
 - [[prompt-injection]] — 把惡意指令藏進模型讀到的內容
 - [[flash-attention]] — 精確且更省記憶體搬運的 attention 實作
+- [[decision-model]] — 不生成文字、直接回傳選項機率的決策模型（System One／Jev 式）
+- [[llm-as-judge]] — 用另一個 LLM 依 rubric 評分開放式輸出
 
 ## Entities
 
@@ -75,7 +78,13 @@
 - [[vllm]] — 開源 LLM 推論服務引擎（v0.34.0）
 - [[llama-cpp]] — 純 C/C++ 的本機推論函式庫與 GGUF 格式
 - [[transformers-library]] — Hugging Face Transformers（v5.24.0）
+- [[vllm-semantic-router]] — vLLM 生態的智慧路由層與 Decision 3.0 決策模型（含 d3-ultra）
+
+### 決策模型
+- [[jev]] — TypeSafe AI 的商用決策模型（2026-09）
 
 ## Updates
 
 - [[updates/2026-11|2026-11]] — 2026 年 11 月新聞與發布紀錄
+- [[updates/2026-10|2026-10]] — 2026 年 10 月（事後補登：d3-ultra、AnyJev、LLM-as-Jev）
+- [[updates/2026-09|2026-09]] — 2026 年 9 月（事後補登：Jev 發布）

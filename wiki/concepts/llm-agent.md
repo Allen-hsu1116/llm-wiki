@@ -71,6 +71,7 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 
 ## 相關頁面
 - [[mcp]]、[[prompt-injection]]、[[formal-verification]]
+- [[decision-model]]（路由與動作執行前的快速判斷）、[[llm-monitoring]]（agent 上線後的監控與評估）
 - [[tool-use]]、[[prompting]]、[[reasoning-models]]、[[rag]]、[[agent-memory]]、[[context-window]]、[[benchmark]]、[[safety-evaluations]]、[[claude-models]]、[[gemini]]
 
 ## 來源

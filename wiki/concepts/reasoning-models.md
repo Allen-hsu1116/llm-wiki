@@ -67,6 +67,7 @@ def answer(q, budget):
 
 ## 相關頁面
 - [[chain-of-thought]]、[[rlvr]]
+- [[decision-model]]（相對的「System One」：不推理、直接給機率）
 - [[prompting]]、[[reinforcement-learning]]、[[inference]]、[[scaling-laws]]、[[distillation]]、[[adversarial-distillation]]、[[looped-transformer]]、[[llm-agent]]、[[benchmark]]、[[hallucination]]、[[claude-models]]、[[gpt]]
 
 ## 來源
