@@ -21,3 +21,13 @@
 - 2026-11-28 | skipped | https://simonwillison.net/2026/Nov/27/datasette-mcp/
 - 2026-11-28 | skipped | https://simonwillison.net/2026/Nov/26/hn-50651685/
 - 2026-11-28 | skipped | https://simonwillison.net/2026/Nov/26/sqlite3-rsync/
+- 2026-11-28 | taken | https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+- 2026-11-28 | taken | https://openai.com/index/combatting-adversarial-distillation
+- 2026-11-28 | taken | https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
+- 2026-11-28 | skipped | https://arxiv.org/abs/2611.34232
+- 2026-11-28 | skipped | https://deepmind.google/blog/introducing-gemini-4-neon/
+- 2026-11-28 | skipped | https://openai.com/index/searching-for-distant-planets-with-astra
+- 2026-11-28 | skipped | https://openai.com/index/introducing-shirudo
+- 2026-11-28 | skipped | https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/
+- 2026-11-28 | skipped | https://magazine.sebastianraschka.com/p/understanding-positional-embeddings
+- 2026-11-28 | skipped | https://devnull.land/amd-specific-llama-cpp
