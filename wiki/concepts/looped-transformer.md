@@ -1,24 +1,57 @@
 ---
-title: Looped Transformer
+title: Looped Transformer（迴圈式 Transformer）
 type: concept
-tags: [architecture, transformer]
-sources: [raw/processed/2026-11/2026-11-28-glm-5-4.md, raw/processed/2026-11/2026-11-28-transformers-v5-24-0.md]
+tags: [architecture, transformer, recurrence]
+prerequisites: [transformer, parameters, hidden-state, inference]
+sources: [raw/processed/2026-11/2026-11-28-glm-5-4.md, raw/processed/2026-11/2026-11-28-transformers-v5-24-0.md, https://arxiv.org/abs/2409.15647, https://arxiv.org/abs/1807.03819]
 updated: 2026-11-28
 ---
 
-# Looped Transformer
+# Looped Transformer（迴圈式 Transformer）
 
-一句話定義：讓一組權重共享的層在單次 forward 中重複執行多次，以不增加參數的方式增加有效深度。
+> 先備知識：[[transformer]]、[[parameters]]、[[hidden-state]]
 
-## 重點說明
-- Z.ai 的 GLM-5.4 是其第一個 looped transformer，每輪迭代精煉 hidden states（來源：glm-5-4）。
-- Thinking Machines Lab 的 Inkling 2 Mini 也採 looped 設計；NVIDIA Dory 的 loop 次數可在推論時調整，以換取速度／品質取捨（來源：transformers-v5-24-0）。
-- GLM-5.4 權重尚未公開；其 loop 細節與效益 > ⚠️ 待確認：來源無 benchmark 數據。
+## 一句話說明
+讓同一組權重共享的層，在一次前向計算中重複執行多次，用「更多計算」而不是「更多參數」來換取更深的有效深度。
+
+## 為什麼需要它（它解決什麼問題）
+一般 [[transformer]] 由幾十層「各自有獨立權重」的區塊疊成，想讓模型更會思考就得加層，[[parameters]]（參數）與記憶體隨之增加。但有些問題（多步推導、演算法式運算）需要的是「反覆精煉」而非「更多知識容量」。類比：與其寫 80 個各自不同的函式依序呼叫，不如寫一個函式、用迴圈呼叫 N 次，程式碼大小不變、執行時間變長。
+
+## 怎麼運作
+標準 transformer：`h = layer_80(...layer_2(layer_1(x)))`，每層參數不同。
+Looped transformer：
+
+```
+h = embed(x)
+for i in range(num_loops):   # 迴圈次數
+    h = shared_block(h)       # 同一組權重重複使用
+out = head(h)
+```
+
+- 每一輪都在精煉 [[hidden-state]]（每個 [[token]] 當前的內部向量表示）。
+- 迴圈次數可固定，也可在[[inference]]（推論）時調整：NVIDIA Dory 的 loop 次數可在推論時調整，以換取速度與品質的取捨。
+- 這個想法不新：Universal Transformer（2018）已提出權重共享加動態停止；ICLR 2025 的研究則顯示，在演算法任務上可變步數的 looped transformer 能改善對更長輸入的泛化。
+
+## 優點與代價
+- 優點：參數量（及下載／記憶體中的權重大小）不變，卻能增加有效深度；推論時可調整「想多久」。
+- 代價：計算量隨 loop 次數線性增加，延遲變長；權重共享可能限制每一層的專門化；訓練穩定性與實際效益在自然語言大模型上尚缺公開數據。
+
+## 與相似方法的比較
+- 對比 [[mixture-of-experts]]（MoE）：MoE 用「更多參數、每次只啟用一部分」換容量；looped 則用「同一批參數重複使用」換深度。兩者方向不同、可組合。
+- 對比 [[reasoning-models]]：推理模型靠輸出更多文字 token（[[prompting]] 式的思維鏈）來多想；looped 是在內部向量空間多算幾輪，不產生額外文字。
+
+## 實例
+- 2026-11-23 — Z.ai 的 GLM-5.4 是其第一個 looped transformer（[[glm]]）；權重尚未公開，來源文中無參數量與正式 [[benchmark]]。
+- 2026-11-20 — Thinking Machines Lab 的 Inkling 2 Mini 採 looped 設計；2026-11-21 起 NVIDIA Dory 與之一同獲 [[transformers-library]] v5.24.0 支援。
+
+> ⚠️ 待確認：GLM-5.4 的 loop 細節與效益，來源無數據；目前僅能確定架構宣稱。
 
 ## 相關頁面
-- [[transformers-library]]
-- [[llm-capability-inflection-points]]
+- [[transformer]]、[[hidden-state]]、[[mixture-of-experts]]
+- [[glm]]、[[transformers-library]]、[[llm-capability-inflection-points]]
 
 ## 來源
 - raw/processed/2026-11/2026-11-28-glm-5-4.md
 - raw/processed/2026-11/2026-11-28-transformers-v5-24-0.md
+- https://arxiv.org/abs/2409.15647 （Looped Transformers for Length Generalization）
+- https://arxiv.org/abs/1807.03819 （Universal Transformers）

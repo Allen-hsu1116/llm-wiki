@@ -2,26 +2,48 @@
 title: Safety Evaluations（安全評測）
 type: concept
 tags: [safety, evaluation, anthropic]
-sources: [raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md]
+prerequisites: [benchmark, llm-agent, hallucination]
+sources: [raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, https://inspect.aisi.org.uk, https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect]
 updated: 2026-11-28
 ---
 
-# Safety Evaluations
+# Safety Evaluations（安全評測）
 
-用來判斷模型是否可部署、需哪些防護的評測；Anthropic 整理出設計、執行、報告的實務原則。
+> 先備知識：[[benchmark]]、[[llm-agent]]
 
-## 重點
-- 團隊需方法專家加領域專家；安全評測常關閉防護運行，需 sandbox 與即時監控。
-- 拒答率常非正確指標，應同時量測有害順從與過度拒答。
-- 多輪評測：模擬使用者模型＋任一輪不當即失敗；情境需基於真實使用資料並涵蓋多語言與多部署介面。
-- LLM grader：原子化 yes/no 標準、對照人工標註、避免長度與自家模型偏好、失效時明確報錯。
-- 事先註冊指標；複雜多輪評測至少約 100 題、單輪約 1,000 題；報告需含不確定性（多輪 CI 可超過 ±10 點）。
-- 設定差異影響大：API 與含 system prompt 的產品設定相差 34 點。
-- 提及工具：UK AI Security Institute 的 Inspect、Anthropic 的 Petri。
+## 一句話說明
+安全評測是用來判斷模型「能不能部署、需要哪些防護」的測試；Anthropic 整理了設計、執行、報告的實務原則，核心是把它當成嚴謹的實驗而非跑分。
+
+## 為什麼需要它（它解決什麼問題）
+一般 [[benchmark]]（基準測試）問「模型有多強」；安全評測問「模型在危險情境下會做什麼」，例如是否協助資安攻擊、生物風險，或在多輪對話中被誘導。結果直接決定發布與防護策略，所以不嚴謹的評測會導致誤判。作者借鏡心理學的再現性危機：設計草率、事後挑指標，結果就難以重現。
+
+## 怎麼運作
+依四個階段：
+1. **團隊**：需要方法專家＋領域專家（如資安、生物）。
+2. **設計**
+   - 拒答率常不是正確指標，應同時量測「有害順從」與對良性請求的「過度拒答」。
+   - 多輪評測：由專家寫模擬使用者規格，另一個模型扮演使用者，任一輪不當即判失敗；情境要基於真實使用資料、涵蓋多語言與多部署介面。
+3. **執行**：安全評測常關閉防護運行，需 sandbox、盡量斷網、即時監控。用 LLM 當評分者（LLM grader）時：標準要簡單且原子化（yes/no）、對照人工標註驗證、避免偏好長回答或自家模型、壞掉時要明確報錯。
+4. **報告**：事先註冊（preregistration）指標與門檻（類比：先寫測試規格再寫程式）；題數建議複雜多輪至少約 100 題、單輪約 1,000 題；報告不確定性（多輪評測信賴區間可超過 ±10 點）；記錄模型版本、設定與 prompt。設定差異影響大：同一模型在原始 API 與含 system prompt 的消費產品設定下可差 34 點。
+
+## 優點與代價
+- 優點：決策依據可靠、可重現。
+- 代價：專家人力與運算成本高；情境真實性與題數需求大；LLM grader 自身可能有偏誤。
+
+## 與相似方法的比較
+- 一般 [[benchmark]]：偏能力排行；安全評測偏風險與防護，且常需關閉防護執行。
+- 紅隊（red teaming，主動攻擊測試）：偏探索未知漏洞；評測偏可重複的量測。兩者互補，如 [[adversarial-distillation]] 中以自適應紅隊量測防禦成效。
+- 提及工具：UK AI Security Institute 的 Inspect（開源評測框架）、Anthropic 的 Petri。
+
+## 實例
+- 2026-11-13 — Anthropic 發表此指南；其發布的 Fable 5.2 安全數據（如誤擋合法請求比 5.1 少約 55%）多屬自評（見 [[claude]]）。
+- 2026-11-20 — OpenAI 以自適應紅隊量測對蒸餾的防禦（見 [[adversarial-distillation]]、[[gpt]]）。
 
 ## 相關頁面
-- [[claude-fable-5-2]]（其安全數據多為此類自評）
-- [[agent-memory]]
+- [[benchmark]]、[[hallucination]]、[[adversarial-distillation]]
+- [[claude]]、[[agent-memory]]
 
 ## 來源
 - raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md
+- https://inspect.aisi.org.uk
+- https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect

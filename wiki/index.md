@@ -1,13 +1,50 @@
 # Index
 
-> 由 Claude 維護。每次 ingest / lint 後更新。
+> 由 Claude 維護。每次 ingest / lint 後更新。新手請從 [[llm-basics-learning-path]] 開始。
 
 ## Topics
 
+- [[llm-basics-learning-path]] — 由淺入深串起 27 個基礎概念的建議閱讀順序
 - [[llm-capability-inflection-points]] — 2025-11 至 2026-11 LLM／coding agent 三次能力躍進
 
 ## Concepts
 
+### 基礎：模型結構
+- [[token]] — 模型讀寫的最小單位與 tokenization
+- [[embedding]] — 把 token 變成向量，讓語意可計算
+- [[attention]] — 讓每個 token 參考上下文其他 token 的機制
+- [[transformer]] — 現代 LLM 的主流架構
+- [[hidden-state]] — 各層之間傳遞的中間向量表示
+- [[parameters]] — 模型的權重數量（7B／70B）與記憶體估算
+- [[context-window]] — 模型一次能讀入的 token 上限
+
+### 基礎：訓練
+- [[pretraining]] — 預測下一個 token 的大規模預訓練
+- [[scaling-laws]] — 模型、資料、算力與表現的經驗法則
+- [[fine-tuning]] — 在基底模型上繼續訓練（含 SFT／指令微調）
+- [[lora]] — 只訓練小型附加矩陣的高效微調
+- [[reinforcement-learning]] — 以獎勵訊號訓練（含可驗證獎勵）
+- [[rlhf]] — 以人類偏好對齊模型
+- [[distillation]] — 讓小模型學大模型
+
+### 基礎：執行與部署
+- [[inference]] — 生成回答的過程，與訓練的差別
+- [[kv-cache]] — 重用已算過的 attention 結果（類似 memoization）
+- [[quantization]] — 用較少位元表示權重
+- [[mixture-of-experts]] — 稀疏啟用的專家混合架構
+- [[open-weights]] — 公開權重的模型與授權
+- [[multimodal]] — 同時處理文字、圖片、音訊等
+
+### 基礎：使用與評估
+- [[prompting]] — system prompt、few-shot、思維鏈與 context engineering
+- [[hallucination]] — 模型自信地編造不實內容
+- [[rag]] — 檢索增強生成
+- [[tool-use]] — function calling 與 MCP
+- [[llm-agent]] — 迴圈式使用工具完成任務的系統
+- [[reasoning-models]] — 先長時間推理再回答的模型
+- [[benchmark]] — 能力基準測試及其限制
+
+### 進階
 - [[agent-memory]] — agent 跨 session 記憶與 dreaming 背景整理機制
 - [[looped-transformer]] — 權重共享層重複執行的架構（GLM-5.4、Inkling 2 Mini、Dory）
 - [[safety-evaluations]] — 安全評測的設計、執行與報告實務
@@ -15,8 +52,17 @@
 
 ## Entities
 
-- [[claude-fable-5-2]] — Anthropic 2026-11 發布的 Fable／Mythos 5.2 模型
-- [[vllm]] — 開源 LLM 推論引擎，含 v0.34.0 變更
-- [[transformers-library]] — Hugging Face Transformers，含 v5.24.0 新增模型
-- [[openai-gpt-6-protein-design]] — GPT-6 系列的蛋白質設計能力與濕實驗結果
-- [[gemini-4-quantum-agents]] — Gemini 4 agent 團隊 + Lean 驗證改進量子演算法
+### 模型系列
+- [[claude]] — Anthropic 的 Claude 系列（含 Fable／Mythos 5.2）
+- [[gpt]] — OpenAI 的 GPT 系列（含 GPT-6 蛋白質設計、對抗式蒸餾防禦）
+- [[gemini]] — Google DeepMind 的 Gemini 系列（含 Gemini 4 量子演算法 agent）
+- [[glm]] — Z.ai 的 GLM 系列（GLM-5.4 為首個 looped transformer）
+
+### 工具與函式庫
+- [[vllm]] — 開源 LLM 推論服務引擎（v0.34.0）
+- [[llama-cpp]] — 純 C/C++ 的本機推論函式庫與 GGUF 格式
+- [[transformers-library]] — Hugging Face Transformers（v5.24.0）
+
+## Updates
+
+- [[updates/2026-11|2026-11]] — 2026 年 11 月新聞與發布紀錄

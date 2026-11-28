@@ -1,0 +1,44 @@
+---
+title: GPT（OpenAI 模型系列）
+type: entity
+tags: [openai, model-family, gpt]
+prerequisites: [pretraining, reasoning-models]
+sources: [raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md, raw/processed/2026-11/2026-11-28-adversarial-distillation.md, raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html]
+updated: 2026-11-28
+---
+
+# GPT（OpenAI 模型系列）
+
+## 是什麼
+GPT（Generative Pre-trained Transformer）是 OpenAI 的大型語言模型系列，也是 ChatGPT 背後的模型。名稱直接說出了做法：以 [[transformer]] 架構、先做大規模 [[pretraining]]（預訓練），再調整成能對話、使用工具的助理。目前世代為 GPT-6，內有 Astra 等子型號（GPT-6.2 Astra 為本 wiki 提到的最新版本）。
+
+## 核心特色
+- **推理與程式碼即可做科學任務**：OpenAI 稱 GPT-6 系列僅靠[[reasoning-models]]式的推理與寫程式，就能設計蛋白質，不必呼叫專用生物模型（但序列生成與候選挑選仍用專用模型）。
+- **受保護的推理軌跡**：推理過程對蒸餾（[[distillation]]）特別有價值，OpenAI 因此投入防禦，見 [[adversarial-distillation]]。
+- 在 Willison 的分類中屬於「Fable class」之一（GPT-6 Astra），見 [[llm-capability-inflection-points]]。
+
+## 時間軸
+- 2026-11-24 — **蛋白質設計能力報告**：
+  - 濕實驗（夥伴 Onava）：322 個 minibinder（小型結合蛋白）中 35 個（10.9%）結合目標，五個目標皆有命中；未發表形狀的新序列 14/107（13.1%）。
+  - 抗體 loop 重設計：IL-4Rα 128/182（70%）、治療性抗體片段 179/272（66%）結合。
+  - PoseBusters docking（預測分子結合位置與方向）：GPT-6.2 93% vs DiffDock-L 50%；但由序列預測完整結構仍是弱項。
+  - 作者提醒雙重用途的生物安全風險，且「結合」不等於藥效。
+- 2026-11-24 — 歷史學者 Mark Humphries 以 GPT-6.2 Astra 約 22 分鐘辨識出 1808 年匿名素描本的作者線索並找到佐證史料（Willison 轉述；個案）。
+- 2026-11-20 — **對抗式蒸餾防禦**：自適應紅隊中，還原先前請求受保護推理的成功率由 54.0%（GPT-6 Astra）降至 0.2%（GPT-6.2 Astra）。詳見 [[adversarial-distillation]]。
+- 2026 年中 — GPT-6 Astra 被歸入 Fable class（Willison）。
+- 2025-11 — GPT-5.1／Codex 使 coding agent 可靠度明顯提升（Willison）。
+- 2023-03-14 — GPT-4 發布（第三方整理）。
+- 2020-06-11 — GPT-3 以 API 私測（第三方整理）。
+
+> ⚠️ 待確認：蛋白質與防禦數據皆為 OpenAI 自報；早期日期取自第三方整理。
+
+## 相關頁面
+- [[claude]]、[[gemini]]
+- [[safety-evaluations]]、[[llm-agent]]
+
+## 來源
+- raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md
+- raw/processed/2026-11/2026-11-28-adversarial-distillation.md
+- raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md
+- raw/processed/2026-11/2026-11-28-llm-inflection-points.md
+- https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html

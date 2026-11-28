@@ -1,24 +1,40 @@
 ---
 title: vLLM
 type: entity
-tags: [inference, tool, open-source]
-sources: [raw/processed/2026-11/2026-11-28-vllm-v0-34-0.md]
+tags: [inference, serving, open-source, tool]
+prerequisites: [inference, kv-cache]
+sources: [raw/processed/2026-11/2026-11-28-vllm-v0-34-0.md, https://arxiv.org/abs/2309.06180, https://github.com/vllm-project/vllm]
+watch: https://github.com/vllm-project/vllm/releases.atom
+version: v0.34.0
 updated: 2026-11-28
 ---
 
 # vLLM
 
-開源 LLM 推論與服務引擎。
+## 是什麼
+vLLM 是開源的 LLM 推論（[[inference]]，即「用訓練好的模型產生回答」）與服務引擎，起源於 UC Berkeley。你可以把它想成「專為 LLM 打造的 web server runtime」：負責把大量同時進來的請求排程、批次處理，並盡量榨乾 GPU。它主要服務伺服器端場景（多使用者、高吞吐）；個人電腦／本機使用則較常見 [[llama-cpp]]。
 
-## v0.34.0（2026-11-18）
-- 新增十個模型支援（含 Mistral Large 4、MiniMax-M3.1-Flash）。
-- extensible KV cache 預設啟用；Model Runner V1 移除，僅留 V2。
-- 破壞性變更：預設 block size 16→64、需 `huggingface_hub` ≥ 2.0.0、移除 QuTLASS／fp_quant、Marlin W4A8、Keye-VL。
-- 新增 CRIU checkpoint/restore、容錯 DP+EP 縮容、預設 NUMA binding、Rust frontend 的 stateless Responses API。
-- 2026-11-24 出現 v0.34.1rc0（SM100 skinny GEMM 效能計畫）。
+## 核心特色
+- **PagedAttention**：借用作業系統的虛擬記憶體分頁，把 [[kv-cache]] 切成固定大小的 block，不必連續存放，減少記憶體碎片並可跨請求共用；原論文（2023）稱吞吐量比當時主流系統高 2–4 倍。
+- **Continuous batching**：請求隨到隨加入批次，不必等整批結束。
+- 支援多種 [[quantization]] 格式與大量模型架構（新架構常與 [[transformers-library]] 同步支援），包含 [[mixture-of-experts]] 模型。
+
+## 時間軸
+- 2026-11-24 — v0.34.1rc0（SM100 skinny GEMM 效能計畫；rc 版本，依規則略過細讀）。
+- 2026-11-18 — **v0.34.0**：
+  - 新增十個模型支援（含 Mistral Large 4、MiniMax-M3.1-Flash）。
+  - extensible KV cache 預設啟用：依暖機後剩餘記憶體決定大小，多數使用者可不再設定 `gpu_memory_utilization`。
+  - Model Runner V1 移除，僅留 V2。
+  - 破壞性變更：預設 block size 16→64；需 `huggingface_hub` ≥ 2.0.0；移除 QuTLASS／fp_quant、Marlin W4A8、Keye-VL；不再發布 ROCm 7.2 映像。
+  - 新功能：CRIU checkpoint/restore（把行程狀態存檔再還原）、容錯 DP+EP 縮容（資料並行＋專家並行，節點故障時縮小規模繼續跑）、預設 NUMA binding、Rust frontend 的 stateless Responses API。
+  - 效能：Blackwell 與 MI355X 提升（Step5 在 GB200 decode 最高 1.95 倍）。
+- 2023-09 — PagedAttention 論文發表（SOSP 2023）。
 
 ## 相關頁面
-- [[claude-fable-5-2]]（同期發布的模型生態背景，非直接關聯）
+- [[inference]]、[[kv-cache]]、[[quantization]]
+- [[llama-cpp]]、[[transformers-library]]
 
 ## 來源
 - raw/processed/2026-11/2026-11-28-vllm-v0-34-0.md
+- https://arxiv.org/abs/2309.06180
+- https://github.com/vllm-project/vllm

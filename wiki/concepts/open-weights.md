@@ -1,0 +1,82 @@
+---
+title: 開放權重 (Open Weights)
+type: concept
+tags: [licensing, ecosystem, open-source]
+prerequisites: [parameters, pretraining]
+sources: [https://arxiv.org/abs/2302.13971, https://arxiv.org/abs/2307.09288, https://ai.meta.com/llama/license/, https://huggingface.co/deepseek-ai/DeepSeek-R1, https://huggingface.co/Qwen/Qwen2.5-7B-Instruct, https://arxiv.org/abs/2508.06471]
+updated: 2026-11-28
+---
+
+# 開放權重 (Open Weights)
+
+> 先備知識：[[parameters]]、[[pretraining]]
+
+## 一句話說明
+開放權重指模型訓練好的 [[parameters]]（權重檔）可以公開下載、自己執行，但訓練資料與完整訓練程式不一定公開，授權條款也不一定等同開源。
+
+## 為什麼需要它（它解決什麼問題）
+閉源模型（如透過 API 才能用的 GPT、Claude，見 [[gpt]]、[[claude]]）你只能「呼叫」，看不到內部、也不能改。開放權重讓你能：
+- 在自己的機器或內網執行（隱私、合規、離線）；
+- 做 [[fine-tuning]]、[[quantization]]、[[distillation]]；
+- 研究模型內部行為與安全性；
+- 避免被單一供應商綁定或漲價。
+
+程式類比：閉源 = SaaS（只有 API）；開放權重 = 拿到編譯好的二進位檔，可以執行、可以 patch，但看不到原始碼與建置流程；真正開源 = 連原始碼與建置腳本都有。
+
+## 怎麼運作
+一個模型要被「重現」大致需要四樣東西：
+
+| 項目 | 閉源 | 開放權重 | 完全開源 |
+|---|---|---|---|
+| 權重檔 | 無 | 有 | 有 |
+| 推論程式碼 | 無 | 通常有 | 有 |
+| 訓練資料與訓練程式 | 無 | 通常沒有 | 有 |
+| 授權 | 服務條款 | 自訂或寬鬆授權 | OSI 認可授權 |
+
+因為權重是模型的「成品」，拿到它就能跑 [[inference]]（用 [[llama-cpp]]、[[vllm]]、[[transformers-library]] 等），但無法完整重現訓練，也看不出資料裡有什麼。
+
+### 授權差異
+開放權重的授權光譜很寬，使用前務必讀條款：
+- **寬鬆授權（Apache 2.0、MIT）**：可商用、可改、可再散布。例如 DeepSeek-R1 的模型權重採 MIT 授權（2025-01）；Mixtral 採 Apache 2.0；許多 Qwen 模型也採 Apache 2.0（不同尺寸不同，需逐一確認）。
+- **社群授權（如 Llama License）**：Llama 2（2023-07）允許商用，但有附加限制，例如月活躍用戶超過 7 億的公司須另申請授權，並有可接受使用政策的限制。
+- **非商用或研究用授權**：如最初的 LLaMA（2023-02）僅供研究；2026-11 transformers v5.24.0 新增的 Lara Mini 為非商用授權（raw 筆記）。
+> ⚠️ 待確認：Llama 2 授權的 7 億月活門檻細節與後續 Llama 版本條款是否變動，請以官方授權頁為準。
+
+### 與「開源 AI」的差別
+開源促進會（OSI）對「開源 AI」的定義要求更多：不只權重，還要充分的訓練資料資訊與訓練程式碼。因此多數「開放權重」模型嚴格說並不符合開源定義，用「open-weights」比較精確。
+> ⚠️ 待確認：OSI Open Source AI Definition 的確切版本與條文，本次未能直接連上其網站查證。
+
+## 優點與代價
+- 優點：可自架、可客製、可審查、社群生態（量化版、微調版、工具）繁榮。
+- 代價：
+  - 自己負責硬體、部署與安全（[[safety-evaluations]]）；廠商無法在發布後收回或加防護。
+  - 權重一旦公開就難以撤回，濫用風險是持續爭議。
+  - 授權複雜，容易誤用。
+  - 前沿能力通常仍領先於開放模型（但差距隨時間變化）。
+
+## 與相似方法的比較
+- **閉源 API**：能力常最強、免維運，但黑盒、按量計費。
+- **完全開源**：可重現，但很少見（需公開資料）。
+- 「權重待公開」：廠商有時先以 API 發表、之後再釋出權重，或始終不釋出。
+
+## 實例
+- 2023-02：Meta 發表 LLaMA（7B–65B），權重以研究授權提供給申請者，隨後外流，引爆社群微調與 [[llama-cpp]] 等本機推論專案（LLaMA 論文）。
+- 2023-07：Llama 2 開放並允許商用（有條件）。
+- 2025-01：DeepSeek-R1（[[reasoning-models]]）以 MIT 授權釋出權重與蒸餾版小模型。
+- Alibaba 的 Qwen 系列提供大量尺寸，多為 Apache 2.0 開放權重（以各模型卡為準）。
+- 2025-08：Z.ai 發表 GLM-4.5 系列，含開放權重版本（GLM-4.5 技術報告）。
+- 2026-11-23：Z.ai GLM-5.4（首個 looped transformer）**權重尚未公開**（raw 筆記，見 [[glm]]、[[looped-transformer]]）。後續是否公開待觀察。
+- 2026-11-21：Omnilingual ASR、Lara Mini 等開放模型被納入 transformers v5.24.0（[[transformers-library]]）。
+
+## 相關頁面
+[[parameters]]、[[fine-tuning]]、[[quantization]]、[[distillation]]、[[inference]]、[[llama-cpp]]、[[vllm]]、[[glm]]、[[claude]]、[[gpt]]
+
+## 來源
+- https://arxiv.org/abs/2302.13971
+- https://arxiv.org/abs/2307.09288
+- https://ai.meta.com/llama/license/
+- https://huggingface.co/deepseek-ai/DeepSeek-R1
+- https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
+- https://arxiv.org/abs/2508.06471
+- raw/processed/2026-11/2026-11-28-glm-5-4.md
+- raw/processed/2026-11/2026-11-28-transformers-v5-24-0.md

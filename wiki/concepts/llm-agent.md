@@ -1,0 +1,78 @@
+---
+title: LLM Agent
+type: concept
+tags: [agent, tool-use, multi-agent, orchestration]
+prerequisites: [tool-use, prompting, context-window]
+sources: [https://www.anthropic.com/engineering/building-effective-agents, https://arxiv.org/abs/2210.03629, https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents]
+updated: 2026-11-28
+---
+
+# LLM Agent
+
+> 先備知識：[[tool-use]]（模型呼叫外部函式）、[[prompting]]、[[context-window]]
+
+## 一句話說明
+LLM agent 是讓 LLM 在迴圈中自己決定下一步、呼叫工具、觀察結果，直到完成目標的系統；Anthropic 把它形容為「LLM 根據環境回饋、在迴圈中使用工具」。
+
+## 為什麼需要它（它解決什麼問題）
+單次問答只能產出文字。真實任務（修一個 bug、訂行程、做研究）需要多步驟：看檔案、跑測試、根據錯誤再修改。步驟事先未知，無法寫死成固定流程，所以讓模型自己規劃並根據結果調整。
+
+## 怎麼運作
+Anthropic 的〈Building Effective Agents〉（2024-12-19）區分：
+- **Workflow**：LLM 與工具沿著預先寫好的程式路徑走（像 if/else 流程圖）。
+- **Agent**：由 LLM 自己決定流程與工具使用。
+
+核心是一個迴圈，ReAct 論文（2022-10）把它稱為「推理與行動交錯」：
+
+```
+messages = [system_prompt, user_goal]
+for step in range(MAX_STEPS):          # 停止條件之一：最大迭代次數
+    reply = llm(messages, tools=TOOLS)  # 思考 + 決定要不要呼叫工具
+    if reply.has_tool_call:
+        result = run(reply.tool_call)   # 行動
+        messages += [reply, result]     # 觀察：結果加回上下文
+    else:
+        return reply.text               # 完成
+```
+
+「思考 → 工具 → 觀察」重複進行。它像一個由 LLM 當 CPU 的 REPL。agent 還需要：
+- **記憶與上下文管理**：[[context-window]] 有限，長任務要靠壓縮摘要（compaction）、寫筆記到外部檔案、或把子任務交給子 agent，只回傳 1,000–2,000 token 的摘要（Anthropic，2025-09-29）。見 [[agent-memory]]、[[prompting]] 的 context engineering。
+- **人類檢查點**：卡住或高風險動作時暫停詢問人。
+- **沙盒與權限**：因為模型會執行真實動作，錯誤會造成真實後果。
+
+### 多 agent 模式
+- **Orchestrator-workers**：中央 LLM 動態拆解任務、分派給 worker LLM、再整合結果。與固定平行化不同，子任務由 orchestrator 依輸入決定。
+- **Advisor / Orchestrator**：由較強的模型擔任顧問或指揮，較小、較便宜的模型負責執行。Anthropic 於 2026-11-09 發表的 Claude Fable 5.2 被描述為可擔任 Advisor（輔助較小模型）或 Orchestrator（分派子任務）。見 [[claude]]。
+- **獨立團隊＋共用筆記**：見下方 Gemini 4 例。
+
+## 優點與代價
+優點：能處理開放式、多步驟任務；可平行；工具讓它能接觸真實世界並驗證結果。
+
+代價：
+- **成本與延遲**：每一步都是一次模型呼叫，上下文越來越長。
+- **錯誤累積**：每步只要有一點機率出錯，長鏈任務成功率會指數下降。
+- **[[hallucination]] 與誤用工具**。
+- **難以除錯與評測**：見 [[benchmark]]（SWE-bench、OSWorld）。
+- **安全**：權限過大、提示注入（工具回傳內容中夾帶惡意指令）；見 [[safety-evaluations]]。
+Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 agent 的自主性。
+
+## 與相似方法的比較
+- **Agent vs workflow**：workflow 可預測、便宜；agent 彈性高但不確定。
+- **Agent vs [[rag]]**：RAG 是固定的「檢索一次再回答」；agentic RAG 是 agent 把檢索當工具，多次、依需要查詢。
+- **Agent vs [[reasoning-models]]**：推理模型在單次回應內延長思考；agent 在多次回應間與外界互動。兩者常結合：agent 的「思考」步驟由推理模型擔任。
+
+## 實例
+- 2022-10：ReAct 論文，在 ALFWorld 與 WebShop 上，僅用一到兩個示例，成功率比模仿與強化學習方法分別高 34% 與 10%（絕對值，論文自報）。
+- 2024-12-19：Anthropic〈Building Effective Agents〉整理常見模式。
+- 2025-11-24 起：Simon Willison 認為 Opus 4.5 之後 coding agent 變得可靠，見 [[llm-capability-inflection-points]]。
+- 2026-11-23：Google DeepMind 與 Google Quantum AI 以多組 Gemini 4 agent 團隊改進量子演算法：各團隊獨立研究、共用筆記本、每四小時虛擬開會；成果以 Lean（形式化證明工具）驗證，因為量子電路無法在古典電腦上測試。自報成果包含核融合模擬成本降 11.8 倍等（廠商自報）。見 [[gemini]]。
+- 2026-11-09：Claude Fable 5.2 自報 OSWorld 2.1 89.3%（廠商自報）。
+
+## 相關頁面
+- [[tool-use]]、[[prompting]]、[[reasoning-models]]、[[rag]]、[[agent-memory]]、[[context-window]]、[[benchmark]]、[[safety-evaluations]]、[[claude]]、[[gemini]]
+
+## 來源
+- https://www.anthropic.com/engineering/building-effective-agents
+- https://arxiv.org/abs/2210.03629
+- https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+- [[gemini]]（內部整理：Gemini 4 量子演算法 agent 團隊）

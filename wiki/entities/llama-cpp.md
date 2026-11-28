@@ -1,0 +1,35 @@
+---
+title: llama.cpp
+type: entity
+tags: [inference, local, open-source, tool, gguf]
+prerequisites: [inference, quantization]
+sources: [https://github.com/ggml-org/llama.cpp, https://en.wikipedia.org/wiki/Llama.cpp, https://github.com/ggml-org/llama.cpp/releases.atom]
+watch: https://github.com/ggml-org/llama.cpp/releases.atom
+version: b12835
+updated: 2026-11-28
+---
+
+# llama.cpp
+
+## 是什麼
+llama.cpp 是以純 C/C++ 寫成、幾乎無外部依賴的開源 LLM 推論（[[inference]]）函式庫，由 Georgi Gerganov 於 2023 年 3 月起開發（原意是在一般電腦上跑 Meta 的 LLaMA 模型），MIT 授權，現在由 ggml-org 維護。它與同作者的張量運算函式庫 ggml 一同演進。定位是「讓模型在你自己的筆電、手機、小型機器上跑起來」，與主打伺服器高吞吐的 [[vllm]] 互補。
+
+## 核心特色
+- **[[quantization]]（量化）**：把模型權重由 16 位元壓成 2–8 位元整數，大幅降低記憶體需求，讓十幾 GB 的模型塞進一般電腦。
+- **GGUF 檔案格式**：單一檔案包含權重與中繼資料，設計目標是載入快速。
+- **廣泛硬體支援**：先為 CPU 設計，後續加入 Apple Silicon（Metal）、GPU 與 WebGPU 等後端。
+- 常搭配 [[open-weights]] 模型使用。
+
+## 時間軸
+> 版本號格式為建置編號 `bNNNN`（每次合併產生一個），無 major／minor 之分；本頁只在出現重要新模型或功能支援時更新。
+- 2026-11-28 — 最新為 b12835（TP 程式碼可將資料指定給單一裝置）；同日 b12833 新增 WebGPU 1D 轉置卷積、b12832 新增 ggml CONCAT 反向傳播（皆為小幅更新，未讀細節）。
+- 2023-03 — 專案啟動。
+
+## 相關頁面
+- [[vllm]]、[[transformers-library]]
+- [[quantization]]、[[inference]]、[[open-weights]]
+
+## 來源
+- https://github.com/ggml-org/llama.cpp
+- https://en.wikipedia.org/wiki/Llama.cpp
+- https://github.com/ggml-org/llama.cpp/releases.atom

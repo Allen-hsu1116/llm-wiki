@@ -1,0 +1,78 @@
+---
+title: 基準測試 (Benchmark)
+type: concept
+tags: [evaluation, benchmark, contamination]
+prerequisites: [pretraining, llm-agent]
+sources: [https://arxiv.org/abs/2501.14249, https://arxiv.org/abs/2310.06770, https://arxiv.org/abs/2404.07972, https://arxiv.org/abs/2502.14425, https://arxiv.org/abs/2406.04244, https://epoch.ai/blog/what-does-osworld-tell-us-about-ais-ability-to-use-computers]
+updated: 2026-11-28
+---
+
+# 基準測試 (Benchmark)
+
+> 先備知識：[[pretraining]]（模型從大量文字學習的階段）、[[llm-agent]]
+
+## 一句話說明
+Benchmark 是一組固定的題目加上自動評分方式，用來把「這個模型有多強」變成可以比較的數字，作用像軟體世界的標準化測試套件。
+
+## 為什麼需要它（它解決什麼問題）
+LLM 的輸出是自然語言，沒有像函式回傳值那樣明確的對錯。要判斷新模型是否比舊模型好、是否值得升級、訓練改動有沒有效，都需要一把「共同的尺」。Benchmark 提供：
+- 可重複：同樣題目、同樣評分，不同模型可直接比較。
+- 可量化：用準確率、通過率等數字追蹤進步。
+- 可溝通：廠商發表新模型時，用幾個知名 benchmark 的分數快速說明定位。
+
+## 怎麼運作
+結構上很像單元測試或 CI：
+
+```
+for task in benchmark.tasks:
+    output = model(task.prompt)          # 或讓 agent 在環境中操作
+    passed = task.grader(output)         # 比對答案、跑測試、或檢查系統狀態
+score = passed_count / total
+```
+
+常見的評分方式有三種：
+1. **答案比對**：選擇題或有標準答案的問答，直接比字串或選項。
+2. **執行驗證**：像寫程式或操作電腦的任務，用測試或檢查腳本判定是否成功。
+3. **模型當裁判**：開放式回答由另一個 LLM 打分（便宜但有偏差）。
+
+### 幾個代表性例子
+- **Humanity's Last Exam (HLE)**：2025 年 1 月發表，共 2,500 題，由各領域專家出的封閉式學術題，目標是在舊 benchmark 被刷到接近滿分後，仍能拉開前沿模型的差距。論文指出當時最強模型的準確率與校準（模型對自己答案的信心是否準確）都偏低。（來源：arxiv 2501.14249）
+- **SWE-bench**：2023 年 10 月發表，從 12 個熱門 Python 開源專案挑出 2,294 個真實 GitHub issue，要求模型產生修補程式，並用專案原有的測試判定。發表時最佳的 Claude 2 只解決 1.96%。（來源：arxiv 2310.06770）
+- **OSWorld**：2024 年 4 月發表，在真實電腦環境中測 [[llm-agent]] 操作桌面與網頁應用，共 369 個任務，每題有執行式評分腳本；人類約完成 72%，當時最佳模型約 12%。（來源：arxiv 2404.07972）
+
+這三者的進步速度也是觀察 [[llm-capability-inflection-points]] 的素材：SWE-bench 從不到 2% 到後來成為評測 coding agent 的主流指標。
+
+## 優點與代價
+優點：便宜、可重複、可自動化，是研發迭代的基本工具。
+
+代價與常見陷阱：
+- **資料污染 (contamination)**：若 benchmark 的題目或答案出現在模型的訓練資料裡（網路爬取的語料很容易包含），模型可能是「背答案」而不是真的會。這就像考生事先拿到考卷。文獻把污染分為文字層級、文字加標籤、經改寫擴充、以及整個 benchmark 層級等類型；對策包括偵測重疊、保留不公開的測試集、以及持續更新題目的動態 benchmark。（來源：arxiv 2502.14425、2406.04244）
+- **飽和 (saturation)**：分數逼近上限後便失去區分力，所以才需要 HLE 這類更難的新題庫。
+- **廠商自報的限制**：發表新模型時，公布的數字通常由廠商自己選擇 benchmark、設定（是否允許用工具、嘗試次數、提示寫法）並執行，不一定可被第三方重現。同一個 benchmark 在「含工具」與「不含工具」下分數可差很多，比較時要看條件是否一致。
+- **benchmark 本身有品質問題**：Epoch AI 對 OSWorld 的評論指出，不少任務其實很簡單、幾乎一半不太需要 GUI 互動，且結果隨版本不穩定。OSWorld 後來也推出 Verified 修正版。（來源：epoch.ai 文章）
+- **Goodhart 定律**：指標一旦成為目標，就不再是好指標；模型被針對性優化後，分數進步未必等於實際能力進步。
+- **範圍有限**：分數高不代表在你的真實工作中可靠，還需要自己的評測集。
+
+## 與相似方法的比較
+- **Benchmark vs [[safety-evaluations]]**：前者測「能力有多強」，後者測「會不會做出危險或不該做的事、防護是否被繞過」。兩者方法類似（固定題目＋評分），但安全評測常含紅隊（刻意攻擊）與自適應對手，而且被測的是風險而非分數越高越好。
+- **Benchmark vs 人類偏好評比**：後者讓人比較兩個回答，較貼近主觀體驗，但成本高、有風格偏差。
+- **Benchmark vs 自家評測 (evals)**：針對你自己應用情境寫的測試集，通常比公開 benchmark 更能預測上線表現。
+
+## 實例
+- 2026-11-09，Anthropic 發表 Claude Fable 5.2 / Mythos 5.2，自報 FrontierCode 2.0 49.1%、OSWorld 2.1 89.3%、HLE（含工具）74.2%；這些為廠商自報，條件（尤其是「含工具」）會影響可比性。見 [[claude]]。
+- 2025-01-24 HLE 發表時，前沿模型準確率偏低；HLE 論文頁面到 2026 年仍持續修訂版本。
+- 2023-10 SWE-bench 發表時最佳 1.96%，其後成為 coding agent 發表時的標準指標。
+- OSWorld 2025-07-28 推出 Verified 版修正題目；2026-06 另有 OSWorld 2.0 論文（108 個長流程工作任務）。
+
+> ⚠️ 待確認：OSWorld 2.1 與 FrontierCode 2.0 的具體定義與其和上述 OSWorld 論文版本的關係，wiki 來源未說明。
+
+## 相關頁面
+- [[safety-evaluations]]、[[hallucination]]、[[reasoning-models]]、[[llm-agent]]、[[pretraining]]、[[scaling-laws]]、[[llm-capability-inflection-points]]、[[claude]]
+
+## 來源
+- https://arxiv.org/abs/2501.14249 （Humanity's Last Exam）
+- https://arxiv.org/abs/2310.06770 （SWE-bench）
+- https://arxiv.org/abs/2404.07972 （OSWorld）
+- https://arxiv.org/abs/2502.14425 （資料污染綜述）
+- https://arxiv.org/abs/2406.04244 （Benchmark Data Contamination 綜述）
+- https://epoch.ai/blog/what-does-osworld-tell-us-about-ais-ability-to-use-computers
