@@ -67,8 +67,10 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - 2025-11-24 起：Simon Willison 認為 Opus 4.5 之後 coding agent 變得可靠，見 [[llm-capability-inflection-points]]。
 - 2026-11-23：Google DeepMind 與 Google Quantum AI 以多組 Gemini 4 agent 團隊改進量子演算法：各團隊獨立研究、共用筆記本、每四小時虛擬開會；成果以 Lean（形式化證明工具）驗證，因為量子電路無法在古典電腦上測試。自報成果包含核融合模擬成本降 11.8 倍等（廠商自報）。見 [[gemini]]。
 - 2026-11-09：Claude Fable 5.2 自報 OSWorld 2.1 89.3%（廠商自報）。
+- 2026-11-25：OS-Omni 跨六平台長流程基準：最強 agent 68.5%，人類 77.3%，顯示 agent 離平台穩健的長流程電腦操作仍有距離（論文自報），見 [[benchmark]]。
 
 ## 相關頁面
+- [[mcp]]、[[prompt-injection]]、[[formal-verification]]
 - [[tool-use]]、[[prompting]]、[[reasoning-models]]、[[rag]]、[[agent-memory]]、[[context-window]]、[[benchmark]]、[[safety-evaluations]]、[[claude-models]]、[[gemini]]
 
 ## 來源

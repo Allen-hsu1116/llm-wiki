@@ -64,7 +64,7 @@ LLM 本身是**無狀態**的：像一個純函式 `f(token 序列) -> 下一個
 - **雜訊與干擾**：塞太多無關內容可能降低準確度（亦可能增加 [[hallucination]]）。
 - 「宣稱視窗大小」≠「在該長度下仍可靠」；長度的基準測試（[[benchmark]]）常顯示長度愈長分數愈低。
 
-> ⚠️ 待確認：各家最新模型（含 2026-11 的 Claude Fable 5.2、Gemini 4、GPT-6）的確切視窗大小，wiki 現有來源未記載，本頁不列。
+> 官方數據（已對照）：Anthropic 目前 Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 皆為 1M token 視窗、單次最大輸出 128K token；Opus 4.5 與更早的 4.x 部分型號為 200K。Gemini 4 Hydrogen 與 Neon 為 1M 視窗。GPT-6 的確切視窗在本輪未查到官方數字，仍不列。
 
 ## 與相似方法的比較
 
@@ -85,7 +85,7 @@ LLM 本身是**無狀態**的：像一個純函式 `f(token 序列) -> 下一個
 - 2023-07：Lost in the Middle 揭露長視窗的位置偏誤。
 - 2020 年代中後期：主流商用模型視窗已從數千 token 成長到數十萬乃至百萬級，成為商品規格之一。
 
-> ⚠️ 待確認：「數十萬到百萬級」為概括性描述，未逐一對應各家模型的來源。
+- 2026-11：Claude 現行系列 1M token 視窗（Anthropic 模型總覽）；Gemini 4 Hydrogen／Neon 1M token（Google 官方發布文）→ [[claude-models]]、[[gemini]]。
 
 - 2026-11：Anthropic 的 agent memory 文章（2026-11-06）討論在視窗有限下，如何讓 agent 跨工作階段保留資訊 → [[agent-memory]]、[[claude-models]]。
 - 2026-11：vLLM v0.34.0 預設 extensible KV cache、block size 16→64，是為長 context 與高併發的 KV cache 管理服務 → [[vllm]]。
@@ -95,6 +95,9 @@ LLM 本身是**無狀態**的：像一個純函式 `f(token 序列) -> 下一個
 前一步：[[attention]]、[[token]]。 另見 [[kv-cache]]、[[rag]]、[[agent-memory]]、[[llm-agent]]、[[inference]]、[[parameters]]、[[transformer]]、[[llm-basics-learning-path]]。
 
 ## 來源
+- https://platform.claude.com/docs/en/about-claude/models/overview （Claude 模型總覽）
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
 
 - Brown et al., Language Models are Few-Shot Learners (2020) — https://arxiv.org/abs/2005.14165
 - Liu et al., Lost in the Middle: How Language Models Use Long Contexts (2023) — https://arxiv.org/abs/2307.03172

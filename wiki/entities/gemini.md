@@ -3,37 +3,57 @@ title: Gemini（Google DeepMind 模型系列）
 type: entity
 tags: [google-deepmind, model-family, gemini]
 prerequisites: [llm-agent, multimodal]
-sources: [raw/processed/2026-11/2026-11-28-gemini-quantum-agents.md, https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/, https://ai.google.dev/gemini-api/docs/changelog]
+sources: [raw/processed/2026-11/2026-11-28-gemini-quantum-agents.md, https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/, https://ai.google.dev/gemini-api/docs/changelog, https://blog.google/intl/en-mena/company-news/technology/gemini-4-argon-our-next-era-of-frontier-intelligence/, https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/, https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/, https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/, https://blog.google/technology/ai/google-gemini-ai/, https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/, https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/]
 updated: 2026-11-28
 ---
 
 # Gemini（Google DeepMind 模型系列）
 
 ## 是什麼
-Gemini 是 Google（主要由 Google DeepMind 團隊）開發的大型語言模型系列，從一開始就設計成[[multimodal]]（多模態：同一個模型處理文字、圖片、音訊、影片）。透過 Gemini App、Google Cloud／Gemini API 提供。目前世代為 Gemini 4，內部有多個子型號（來源提及 Carbon、Hydrogen、Neon，細節尚未收錄）。
+Gemini 是 Google（主要由 Google DeepMind 團隊）開發的大型語言模型系列，從一開始就設計成[[multimodal]]（多模態：同一個模型處理文字、圖片、音訊、影片）。透過 Gemini App、Google Cloud／Gemini API 提供。開發者是 [[google-deepmind]]。目前世代為 Gemini 4，以化學元素命名子型號：**Argon**（主力旗艦）、**Carbon**（最強、最貴、用最多 [[token]] 推理）、**Neon**（介於 Carbon 與 Hydrogen 之間）、**Hydrogen**（快速便宜的「日常主力」）。
 
 ## 核心特色
 - **[[multimodal]] 原生設計**。
-- **多 agent 協作 + 形式化驗證**：Gemini 4 的 [[llm-agent]] 團隊能獨立研究、共用筆記本、定期開會，並把結果交給 Lean（一種證明輔助工具，可用程式檢查數學／邏輯證明是否正確）驗證——相當於讓模型的輸出通過「編譯器」檢查，降低 [[hallucination]] 的風險。
+- **多 agent 協作 + 形式化驗證**：Gemini 4 的 [[llm-agent]] 團隊能獨立研究、共用筆記本、定期開會，並把結果交給 Lean（一種證明輔助工具，可用程式檢查數學／邏輯證明是否正確，見 [[formal-verification]]）驗證——相當於讓模型的輸出通過「編譯器」檢查，降低 [[hallucination]] 的風險。
+- **Gemini 4 分級（官方發布文，基準皆為 Google 自報）**：
+  | 子型號 | 定位 | 視窗／輸出 | 價格（每百萬輸入／輸出 token） |
+  |---|---|---|---|
+  | Hydrogen | 速度與成本，agent 工作流的日常主力 | 1M／最高 1M | $1.50／$7.50 |
+  | Neon | 兼顧深度與效率：軟體工程、知識工作、科學 | 1M | $3／$15（快取輸入 $0.15） |
+  | Carbon | 最強，最困難的多步驟 coding、除錯、開放式科學研究；會跑較長的驗證迴圈 | 未載明 | 導入價 $2／$10，2026-11-30 後 $4／$20 |
+  | Argon | 長時間複雜工作流；多數軟體開發與知識工作的建議選擇 | 輸出上限由 64K 增至 1M | 導入價 $2／$10 |
+  共通點：支援可調的「思考層級」（thinking level，Low／Medium／High／XHigh，對應 [[reasoning-models]] 願意花多少推理 token）。
+- **對資安防禦者分階段開放**：Argon 與 Carbon 先經 Fairwind Program 提供給受信任的資安防禦者（Carbon 另有「Carbon for cyber」版本），與 Claude 的 Mythos 分級開放思路相近，見 [[claude-models]]。
 - 早期世代主打長 [[context-window]] 與 [[mixture-of-experts]] 架構（Gemini 1.5 Pro，2024-02，第三方整理）。
 
 ## 時間軸
+- 2026-11-18 — **Gemini 4 Neon**：介於 Carbon 與 Hydrogen；多模態輸入（文字、試算表、PDF、圖表、音訊、影片）。Google 自報：Artificial Analysis Intelligence Index 第 3 名（xhigh 思考下 61 分）、Coding Agent Index 第 1（58.6）、Terminal-Bench 4.1 為 65.2%、HLE-Diamond 71.3%、SEC-bench Pro（資安）90.5%；Gemini app 的模型選單為 Auto／Everyday help（Hydrogen）／Deeper analysis（Neon）／Code & complex work（Carbon）（後者取自第三方報導）。見 [[benchmark]]。
+- 2026-11-12 — **Gemini 4 Hydrogen**：Google 稱它是「agentic 工作流的 daily driver」，價格為三者最低；自報 Artificial Analysis 指數 51（high）、xhigh 54，Terminal-Bench 4.1 為 57%（Gemini 3.8 Flash 為 18.2%），完成任務比 3.8 Flash 快約 2.5 倍。可作為多模型工作流中的執行引擎，由 Carbon／Argon 負責深度推理。
+- 2026-11-10 — **Gemini 4 Carbon** 上市：Google 稱「最強模型」；自報在 CursorBench 4.0、Perplexity WANDR、Zapier AutomationBench 居首（每題成本比次佳外部模型低 2 倍以上）；375 題 agentic 誠實度基準通過 92%（Argon 為 70%）；模擬網路攻擊中每次嘗試的突破率由 Argon 的 3.1% 降到 0.8%。符合條件的科學家可申請六個月免費使用。
+- 2026-10-01 — **Gemini 4 Argon** 官方文章（MENA 版，日期標 10-01；第三方稱 09-30 公布、10-13 全面可用，未核對）：主打長時間深度推理、軟體工程、企業工作（法律、財務）與資安防禦；在 Gray Swan 間接提示注入（[[prompt-injection]]）基準居首（自報）。
 - 2026-11-23 — **Gemini 4 量子演算法 agent 團隊**（DeepMind × Google Quantum AI）：多組 Gemini 4 agent 獨立研究，共用筆記本，每四小時虛擬開會；成果以 Lean 驗證，Lean 函式庫與已驗證解已開源。
   - 慣性約束核融合模擬：計算成本降 11.8×，記憶體由 5,650 降至 4,338 個糾錯 qubit。
   - 光化學分子模擬 8× 更便宜；Cytochrome P450 模擬 2.5×（qubit 481→333）；Grover 搜尋某實作 2.57×；arcsin 例程 290×。
   - 限制：仍不足以在首批糾錯量子電腦上跑完整科學模擬；量子電路無法在古典電腦或現有小型量子處理器上直接測試，所以驗證才格外重要。
-- 2025-03-25 — Gemini 2.5 Pro 實驗版，首個 2.5「thinking」模型（見 [[reasoning-models]]；第三方整理）。
-- 2024-02-15 — Gemini 1.5 公布（第三方整理，單一來源）。
-- 2023-12-06 — Gemini 1.0（Ultra／Pro／Nano 三檔）發布。
+- 2025-03-25 — Gemini 2.5 Pro Experimental，首個 2.5「thinking」模型（見 [[reasoning-models]]；Google 官方文章）。
+- 2024-02-15 — Gemini 1.5 公布：1.5 Pro 標準 128K token 視窗，私測版最高 1M；建立在 Transformer 與 [[mixture-of-experts]] 研究上（Google 官方文章，Korean 版標 02-16）。
+- 2023-12-06 — Gemini 1.0（Ultra／Pro／Nano 三檔）發布（Google 官方文章）。
 
-> ⚠️ 待確認：量子成果為廠商自報；Gemini 4 其他子型號（Carbon／Hydrogen／Neon）細節尚未讀取，早期日期取自第三方整理。
+> ⚠️ 待確認：量子成果與 Gemini 4 基準皆為 Google 自報，未見獨立驗證；Argon 的確切公布日（09-30 或 10-01）與全面可用日為第三方說法。早期版本日期已對照官方文章。
 
 ## 相關頁面
+- [[google-deepmind]]（開發團隊）、[[formal-verification]]（Lean 驗證）
 - [[claude-models]]、[[gpt]]
 - [[llm-capability-inflection-points]]（AI for science 的另一個例子見 [[gpt]]）
 - [[tool-use]]
 
 ## 來源
+- https://blog.google/intl/en-mena/company-news/technology/gemini-4-argon-our-next-era-of-frontier-intelligence/
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+- https://9to5google.com/2026/11/18/gemini-4-neon/ （第三方：模型選單）
+- https://blog.google/technology/ai/google-gemini-ai/ 、https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/ 、https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/
 - raw/processed/2026-11/2026-11-28-gemini-quantum-agents.md
 - https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
 - https://ai.google.dev/gemini-api/docs/changelog

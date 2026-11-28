@@ -3,7 +3,7 @@ title: 開放權重 (Open Weights)
 type: concept
 tags: [licensing, ecosystem, open-source]
 prerequisites: [parameters, pretraining]
-sources: [https://arxiv.org/abs/2302.13971, https://arxiv.org/abs/2307.09288, https://ai.meta.com/llama/license/, https://huggingface.co/deepseek-ai/DeepSeek-R1, https://huggingface.co/Qwen/Qwen2.5-7B-Instruct, https://arxiv.org/abs/2508.06471]
+sources: [https://opensource.org/ai/open-source-ai-definition, https://arxiv.org/abs/2302.13971, https://arxiv.org/abs/2307.09288, https://ai.meta.com/llama/license/, https://huggingface.co/deepseek-ai/DeepSeek-R1, https://huggingface.co/Qwen/Qwen2.5-7B-Instruct, https://arxiv.org/abs/2508.06471]
 updated: 2026-11-28
 ---
 
@@ -40,11 +40,10 @@ updated: 2026-11-28
 - **寬鬆授權（Apache 2.0、MIT）**：可商用、可改、可再散布。例如 DeepSeek-R1 的模型權重採 MIT 授權（2025-01）；Mixtral 採 Apache 2.0；許多 Qwen 模型也採 Apache 2.0（不同尺寸不同，需逐一確認）。
 - **社群授權（如 Llama License）**：Llama 2（2023-07）允許商用，但有附加限制，例如月活躍用戶超過 7 億的公司須另申請授權，並有可接受使用政策的限制。
 - **非商用或研究用授權**：如最初的 LLaMA（2023-02）僅供研究；2026-11 transformers v5.24.0 新增的 Lara Mini 為非商用授權（raw 筆記）。
-> ⚠️ 待確認：Llama 2 授權的 7 億月活門檻細節與後續 Llama 版本條款是否變動，請以官方授權頁為準。
+> ⚠️ 待確認：Llama 2 授權的 7 億月活門檻細節與後續 Llama 版本條款是否變動，請以官方授權頁為準（本輪未能核對授權全文，保留）。
 
 ### 與「開源 AI」的差別
-開源促進會（OSI）對「開源 AI」的定義要求更多：不只權重，還要充分的訓練資料資訊與訓練程式碼。因此多數「開放權重」模型嚴格說並不符合開源定義，用「open-weights」比較精確。
-> ⚠️ 待確認：OSI Open Source AI Definition 的確切版本與條文，本次未能直接連上其網站查證。
+開源促進會（OSI）的 Open Source AI Definition（v1.0）要求使用者擁有四項自由：為任何目的使用、研究與檢視、修改、分享（含修改版）；並要求提供修改所需的「偏好形式」，即三類組件：**資料資訊**（足以讓有能力的人建出實質等價的系統）、**完整的訓練與執行原始碼**、**模型參數**。只釋出權重不符合這個定義，因此多數「開放權重」模型嚴格說並不是開源 AI，用「open-weights」比較精確。（來源：OSI 官方頁面，已對照。）
 
 ## 優點與代價
 - 優點：可自架、可客製、可審查、社群生態（量化版、微調版、工具）繁榮。
@@ -72,6 +71,7 @@ updated: 2026-11-28
 [[parameters]]、[[fine-tuning]]、[[quantization]]、[[distillation]]、[[inference]]、[[llama-cpp]]、[[vllm]]、[[glm]]、[[claude-models]]、[[gpt]]
 
 ## 來源
+- https://opensource.org/ai/open-source-ai-definition （OSI Open Source AI Definition 1.0）
 - https://arxiv.org/abs/2302.13971
 - https://arxiv.org/abs/2307.09288
 - https://ai.meta.com/llama/license/

@@ -28,6 +28,10 @@
 - 2026-11-28 | skipped | https://deepmind.google/blog/introducing-gemini-4-neon/
 - 2026-11-28 | skipped | https://openai.com/index/searching-for-distant-planets-with-astra
 - 2026-11-28 | skipped | https://openai.com/index/introducing-shirudo
-- 2026-11-28 | skipped | https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/
+- 2026-11-28 | taken (pass 2) | https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/
 - 2026-11-28 | skipped | https://magazine.sebastianraschka.com/p/understanding-positional-embeddings
 - 2026-11-28 | skipped | https://devnull.land/amd-specific-llama-cpp
+- 2026-11-28 | taken (pass 2) | https://arxiv.org/abs/2611.34232
+- 2026-11-28 | taken (pass 2) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+- 2026-11-28 | taken (pass 2) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
+- 2026-11-28 | taken (pass 2) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/

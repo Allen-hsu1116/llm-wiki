@@ -1,0 +1,40 @@
+---
+title: Anthropic
+type: entity
+tags: [company, anthropic, claude, safety]
+prerequisites: [llm-agent]
+sources: [https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
+updated: 2026-11-28
+---
+
+# Anthropic
+
+## 是什麼
+Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021 年 1 月由七位前 OpenAI 成員創立，包括 Dario Amodei（CEO）與 Daniela Amodei（總裁）兄妹。主要產品是 [[claude-models]]（Claude 系列大型語言模型）與 Claude Code（命令列的 coding agent，見 [[llm-agent]]）。公司強調 AI 安全研究，也提出 [[mcp]] 這個開放協定。（創辦資訊取自 Wikipedia。）
+
+## 核心特色
+- **模型系列**：[[claude-models]]，分 Opus／Sonnet／Haiku 與較強的 Fable、限量供應的 Mythos 等檔位；以 API 與主要雲端平台提供。
+- **安全方法**：Constitutional AI（以一套書面原則訓練模型自我修正，屬於 [[rlhf]] 之外的對齊路線）；定期發表安全評測方法（[[safety-evaluations]]）；對高風險能力採分級釋出（如 Mythos 只給通過驗證計畫的機構）。
+- **開放標準**：2024-11-25 開源 [[mcp]]（Model Context Protocol）。
+- **研究**：agent 記憶（[[agent-memory]]）、可解釋性（transformer circuits 系列，見 [[hidden-state]]）。
+
+## 時間軸
+- 2026-11-13 — 發表建構強健安全評測的實務指南（[[safety-evaluations]]）。
+- 2026-11-09 — 發布 Claude Fable 5.2 與 Mythos 5.2（[[claude-models]]）。
+- 2026-11-06 — 發表 agent 記憶與 dreaming 研究（[[agent-memory]]）。
+- 2025-11-24 — Claude Opus 4.5。
+- 2025-05-22 — Claude Opus 4／Sonnet 4；API 加入 MCP connector。
+- 2024-11-25 — 開源 Model Context Protocol，首批採用者包含 Block、Apollo，Zed、Replit、Codeium、Sourcegraph 等合作整合（官方公告）。
+- 2023-03-14 — 發布 Claude 與 Claude Instant。
+- 2021-01 — 公司成立。
+
+> ⚠️ 待確認：Wikipedia 提及的融資額度與估值、上市等財務事件，本 wiki 未以第一手來源核對，故不收錄數字。
+
+## 相關頁面
+[[claude-models]]、[[mcp]]、[[agent-memory]]、[[safety-evaluations]]、[[adversarial-distillation]]、[[openai]]、[[google-deepmind]]、[[updates/2026-11]]
+
+## 來源
+- https://en.wikipedia.org/wiki/Anthropic
+- https://www.anthropic.com/news/model-context-protocol
+- https://www.anthropic.com/news/introducing-claude
+- https://platform.claude.com/docs/en/about-claude/models/overview

@@ -1,0 +1,39 @@
+---
+title: OpenAI
+type: entity
+tags: [company, openai, gpt]
+prerequisites: [pretraining, reasoning-models]
+sources: [https://en.wikipedia.org/wiki/OpenAI, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, https://openai.com/index/new-tools-for-building-agents/]
+updated: 2026-11-28
+---
+
+# OpenAI
+
+## 是什麼
+OpenAI 是總部在舊金山的 AI 公司，2015 年 12 月以非營利組織成立（共同創辦人含 Sam Altman、Ilya Sutskever、Greg Brockman 與 Elon Musk；Musk 於 2018 年離開），2019 年成立營利子公司，2025 年重組為公益公司 OpenAI Group PBC（資訊取自 Wikipedia）。它是 [[gpt]] 系列與 ChatGPT 的開發者，也是把大型語言模型推向大眾的關鍵公司。
+
+## 核心特色
+- **模型系列**：[[gpt]]（GPT-2、GPT-3、GPT-4 到 GPT-6）；另有 o 系列推理模型（o1 於 2024-12 發布，見 [[reasoning-models]]）。
+- **產品**：ChatGPT（2022-11）、DALL-E（圖像生成）、Codex（coding agent，見 [[llm-agent]]）、Operator 與 ChatGPT Atlas 瀏覽器（2025）。Sora 影片模型於 2024-12 推出、2026-03 停止（Wikipedia）。
+- **開發者平台**：API（2020-06-11 起）、Responses API（2025-03-11，見 [[tool-use]]）。
+- **安全與防禦**：對抗式蒸餾防禦（[[adversarial-distillation]]）。
+
+## 時間軸
+- 2026-11-24 — 報告 GPT-6 系列的蛋白質設計能力（[[gpt]]）。
+- 2026-11-20 — 說明對抗式蒸餾防禦（[[adversarial-distillation]]）。
+- 2025-03-11 — Responses API 與內建工具。
+- 2023-03-14 — GPT-4 發布。
+- 2022-11 — ChatGPT 發布。
+- 2020-06-11 — OpenAI API（GPT-3）公布。
+- 2015-12 — 公司成立。
+
+> ⚠️ 待確認：估值、IPO、Microsoft 持股比例等財務細節取自 Wikipedia，未以第一手來源核對，不收錄數字。
+
+## 相關頁面
+[[gpt]]、[[adversarial-distillation]]、[[anthropic]]、[[google-deepmind]]、[[updates/2026-11]]
+
+## 來源
+- https://en.wikipedia.org/wiki/OpenAI
+- https://openai.com/index/openai-api/
+- https://openai.com/index/gpt-4-research/
+- https://openai.com/index/new-tools-for-building-agents/

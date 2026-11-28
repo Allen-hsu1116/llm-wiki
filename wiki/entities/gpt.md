@@ -3,14 +3,14 @@ title: GPT（OpenAI 模型系列）
 type: entity
 tags: [openai, model-family, gpt]
 prerequisites: [pretraining, reasoning-models]
-sources: [raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md, raw/processed/2026-11/2026-11-28-adversarial-distillation.md, raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html]
+sources: [https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md, raw/processed/2026-11/2026-11-28-adversarial-distillation.md, raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html]
 updated: 2026-11-28
 ---
 
 # GPT（OpenAI 模型系列）
 
 ## 是什麼
-GPT（Generative Pre-trained Transformer）是 OpenAI 的大型語言模型系列，也是 ChatGPT 背後的模型。名稱直接說出了做法：以 [[transformer]] 架構、先做大規模 [[pretraining]]（預訓練），再調整成能對話、使用工具的助理。目前世代為 GPT-6，內有 Astra 等子型號（GPT-6.2 Astra 為本 wiki 提到的最新版本）。
+GPT（Generative Pre-trained Transformer）是 [[openai]] 的大型語言模型系列，也是 ChatGPT 背後的模型。名稱直接說出了做法：以 [[transformer]] 架構、先做大規模 [[pretraining]]（預訓練），再調整成能對話、使用工具的助理。目前世代為 GPT-6，內有 Astra 等子型號（GPT-6.2 Astra 為本 wiki 提到的最新版本）。
 
 ## 核心特色
 - **推理與程式碼即可做科學任務**：OpenAI 稱 GPT-6 系列僅靠[[reasoning-models]]式的推理與寫程式，就能設計蛋白質，不必呼叫專用生物模型（但序列生成與候選挑選仍用專用模型）。
@@ -27,16 +27,18 @@ GPT（Generative Pre-trained Transformer）是 OpenAI 的大型語言模型系�
 - 2026-11-20 — **對抗式蒸餾防禦**：自適應紅隊中，還原先前請求受保護推理的成功率由 54.0%（GPT-6 Astra）降至 0.2%（GPT-6.2 Astra）。詳見 [[adversarial-distillation]]。
 - 2026 年中 — GPT-6 Astra 被歸入 Fable class（Willison）。
 - 2025-11 — GPT-5.1／Codex 使 coding agent 可靠度明顯提升（Willison）。
-- 2023-03-14 — GPT-4 發布（第三方整理）。
-- 2020-06-11 — GPT-3 以 API 私測（第三方整理）。
+- 2023-03-14 — GPT-4 發布（OpenAI 官方頁面日期）。
+- 2020-06-11 — OpenAI API 公布，GPT-3 以 API 提供（OpenAI 官方頁面日期；2020-09-18 更新）。
 
-> ⚠️ 待確認：蛋白質與防禦數據皆為 OpenAI 自報；早期日期取自第三方整理。
+> ⚠️ 待確認：蛋白質與防禦數據皆為 OpenAI 自報；GPT-3／GPT-4 日期已對照官方頁面，GPT-5.1／Codex 與 GPT-6 各子版本的確切日期未對照官方公告。
 
 ## 相關頁面
+- [[openai]]（開發公司）
 - [[claude-models]]、[[gemini]]
 - [[safety-evaluations]]、[[llm-agent]]
 
 ## 來源
+- https://openai.com/index/openai-api/ 、https://openai.com/index/gpt-4-research/
 - raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md
 - raw/processed/2026-11/2026-11-28-adversarial-distillation.md
 - raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md

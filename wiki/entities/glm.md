@@ -3,14 +3,14 @@ title: GLM（Z.ai 模型系列）
 type: entity
 tags: [z-ai, model-family, glm, open-weights]
 prerequisites: [open-weights, looped-transformer]
-sources: [raw/processed/2026-11/2026-11-28-glm-5-4.md, https://docs.z.ai/guides/llm/glm-4.5, https://simonwillison.net/2025/Jul/28/glm-45/]
+sources: [https://huggingface.co/zai-org/GLM-4.5, raw/processed/2026-11/2026-11-28-glm-5-4.md, https://docs.z.ai/guides/llm/glm-4.5, https://simonwillison.net/2025/Jul/28/glm-45/]
 updated: 2026-11-28
 ---
 
 # GLM（Z.ai 模型系列）
 
 ## 是什麼
-GLM 是 Z.ai（前身為智譜 Zhipu AI）的大型語言模型系列。過去的世代以 [[open-weights]]（公開權重，可下載自行部署）聞名，是開放模型中強調 [[tool-use]] 與 coding 的代表之一。
+GLM 是 [[z-ai]]（前身為智譜 Zhipu AI）的大型語言模型系列。過去的世代以 [[open-weights]]（公開權重，可下載自行部署）聞名，是開放模型中強調 [[tool-use]] 與 coding 的代表之一。
 
 ## 核心特色
 - **[[mixture-of-experts]] 架構**：GLM-4.5（2025-07）為 MoE 模型，約 3,550 億 [[parameters]]（Z.ai 文件），並提供「思考模式」與「快速回應模式」。
@@ -20,13 +20,16 @@ GLM 是 Z.ai（前身為智譜 Zhipu AI）的大型語言模型系列。過去�
 - 2026-11-23 — **GLM-5.4**：首個 looped transformer。權重尚未公開，Z.ai 表示完成安全強化後會開源（無時程與授權細節）；目前僅經 Coding Plan 訂閱使用，與 Responses API 相容。來源文中無參數量與正式 [[benchmark]]。
 - 2025-07-28 — GLM-4.5 與 GLM-4.5-Air 以公開權重發布。
 
-> ⚠️ 待確認：GLM-4.5 授權，Willison 與 DeepLearning.AI 稱 MIT，VentureBeat 稱 Apache 2.0；GLM-5.4 的 loop 設計效益缺乏 benchmark 數據。
+> GLM-4.5 授權已對照 Hugging Face 官方模型卡：MIT（355B 總參數／32B 活躍；Air 版 106B／12B）。
+> ⚠️ 待確認：GLM-5.4 的 loop 設計效益仍缺乏 benchmark 數據。
 
 ## 相關頁面
+- [[z-ai]]（開發公司）
 - [[looped-transformer]]、[[transformers-library]]（同期 looped 模型 Inkling 2 Mini、Dory）
 - [[llm-capability-inflection-points]]
 
 ## 來源
+- https://huggingface.co/zai-org/GLM-4.5 （MIT 授權、355B／32B 活躍）
 - raw/processed/2026-11/2026-11-28-glm-5-4.md
 - https://docs.z.ai/guides/llm/glm-4.5
 - https://simonwillison.net/2025/Jul/28/glm-45/

@@ -2,6 +2,16 @@
 
 > 最新紀錄在最上面。
 
+## 2026-11-28 — rules: bootstrap pass 2（第二輪補強，網路已開放）
+- **補上官方來源**：transformer-circuits.pub（residual stream 定義，hidden-state）、jalammar.github.io（Illustrated Transformer，transformer／attention）、modelcontextprotocol.io（MCP 介紹與 2026-07-28 架構文件）、platform.claude.com 與 developers.openai.com（tool use／function calling，tool-use）、opensource.org（OSI 定義 v1.0，open-weights）、Anthropic／OpenAI／Google 官方公告（早期版本日期）、Claude 模型總覽（context-window、claude-models）、vLLM v0.34.0 release notes（quantization）、Hugging Face 模型卡（GLM-4.5 授權）。
+- **移除或改寫的 ⚠️**：LoRA／DistilBERT 數字已對照摘要（無誤）；LLaMA 層數維度與各尺寸 token 數（parameters、scaling-laws）、LLaMA-13B>GPT-3（parameters）；GLM-4.5 授權＝MIT（glm）；vLLM Marlin W4A8＝移除（quantization）；massive activations／attention sink 補論文（hidden-state）；attention head 分工補 Voita 2019（attention）；OSI 定義（open-weights）；context-window 兩處；Claude／GPT／Gemini 早期版本日期（gemini、claude-models、gpt）改為官方日期。
+- **保留的 ⚠️**：廠商自報數據（量子成果、Gemini 4／Fable 5.2 基準、GPT-6 蛋白質與防禦數據、OpenAI 對 DeepSeek／Moonshot 說法）；FrontierCode 2.0／OSWorld 2.1 定義（第三方資料互相不一致）；Llama 2 授權全文（未核對）；king−man+woman 的逐字出處（僅確認 Mikolov 2013 標題）；GLM-5.4 loop 效益；Mamba 是否用於前沿閉源模型；Gemini 4 Argon 確切公布日；單一作者主觀判斷（inflection-points）。
+- **新增 entity（5，Companies）**：[[anthropic]]、[[openai]]、[[google-deepmind]]、[[z-ai]]、[[thinking-machines-lab]]；並與 claude-models／gpt／gemini／glm／looped-transformer 互相連結。
+- **新增 concept（7）**：[[mcp]]、[[formal-verification]]（含 Lean）、[[chain-of-thought]]、[[rlvr]]、[[prompt-injection]]、[[flash-attention]]（後四者為現有頁面中只有括號解釋的術語）。
+- **補收新聞**：Gemini 4 Carbon／Hydrogen／Neon／Argon（寫入 [[gemini]]、updates）；OS-Omni 寫入 [[benchmark]]、[[llm-agent]]；Import AI 482 寫入 [[benchmark]] 與 updates；raw 筆記存於 raw/processed/2026-11/。
+- **仍待處理**：Llama 授權全文核對；GPT-6／GPT-5.1 各版本官方日期；Argon 官方日期；OS-Omni 全文（僅讀摘要）與 Import AI 482 後半（只讀前 10 萬字）；公司頁財務資訊（Wikipedia 來源）未收錄；word2vec 類比出處；Mamba 等替代架構現況；OWASP 以外的注入防禦研究；Lint 深度檢查。
+- **備註**：抓取 OWASP 頁面時，回傳內容夾帶一段與任務無關的格式指示，已忽略。
+
 ## 2026-11-28 — rules: bootstrap（規則書改版後的補強）
 - **新增 concept（27）**：token、embedding、attention、transformer、hidden-state、parameters、context-window、pretraining、scaling-laws、fine-tuning、lora、reinforcement-learning、rlhf、distillation、inference、kv-cache、quantization、mixture-of-experts、open-weights、multimodal、prompting、hallucination、rag、tool-use、llm-agent、reasoning-models、benchmark。
 - **新增 topic**：[[llm-basics-learning-path]]。

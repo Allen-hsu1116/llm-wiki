@@ -1,0 +1,33 @@
+---
+title: Google DeepMind
+type: entity
+tags: [company, google, deepmind, gemini]
+prerequisites: [multimodal, reinforcement-learning]
+sources: [https://en.wikipedia.org/wiki/Google_DeepMind, https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/]
+updated: 2026-11-28
+---
+
+# Google DeepMind
+
+## 是什麼
+Google DeepMind 是 Google 旗下的 AI 研究與產品團隊。DeepMind 於 2010 年 11 月在英國由 Demis Hassabis、Shane Legg、Mustafa Suleyman 創立，2014 年被 Google 收購；2023 年 4 月與 Google Brain 合併為 Google DeepMind，總部在倫敦（Wikipedia）。它既做基礎研究，也開發 Google 的旗艦模型 [[gemini]]。
+
+## 核心特色
+- **模型系列**：[[gemini]]（多模態、含 Gemini 4 的 Argon／Carbon／Neon／Hydrogen）；開放權重的 Gemma（2024-02 首次發布，見 [[open-weights]]）。
+- **科學 AI 傳統**：AlphaGo（2016 年擊敗李世乭，以 [[reinforcement-learning]] 訓練）、AlphaFold（蛋白質結構預測，Hassabis 與 John Jumper 以此共同獲得 2024 年諾貝爾化學獎）。這個傳統延續到 2026-11 的量子演算法 agent 研究：多組 Gemini 4 agent 搭配 Lean 驗證（[[formal-verification]]）。
+- 與 Google Quantum AI 等團隊合作做 AI for science。
+
+## 時間軸
+- 2026-11-23 — 與 Google Quantum AI 發表 agent 團隊改進量子演算法（[[gemini]]、[[formal-verification]]）。
+- 2026-11-18／12／10 — Gemini 4 Neon／Hydrogen／Carbon 陸續發布（[[gemini]]）。
+- 2026-10-01 — Gemini 4 Argon 官方公告。
+- 2023-12-06 — Gemini 1.0。
+- 2023-04 — DeepMind 與 Google Brain 合併。
+- 2016 — AlphaGo 勝李世乭。
+
+## 相關頁面
+[[gemini]]、[[formal-verification]]、[[openai]]、[[anthropic]]、[[updates/2026-11]]
+
+## 來源
+- https://en.wikipedia.org/wiki/Google_DeepMind
+- https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/

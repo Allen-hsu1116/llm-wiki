@@ -3,14 +3,14 @@ title: Claude（Anthropic 模型系列）
 type: entity
 tags: [anthropic, model-family, claude]
 prerequisites: [llm-agent, context-window, benchmark]
-sources: [raw/processed/2026-11/2026-11-28-claude-fable-mythos-5-2.md, raw/processed/2026-11/2026-11-28-components-of-agent-memory.md, raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://en.wikipedia.org/wiki/Claude_(language_model), https://aireleasetracker.com/md/company/anthropic]
+sources: [https://platform.claude.com/docs/en/about-claude/models/overview, https://www.anthropic.com/news/introducing-claude, https://www.anthropic.com/news/claude-4, https://www.anthropic.com/news/claude-opus-4-5, raw/processed/2026-11/2026-11-28-claude-fable-mythos-5-2.md, raw/processed/2026-11/2026-11-28-components-of-agent-memory.md, raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://en.wikipedia.org/wiki/Claude_(language_model), https://aireleasetracker.com/md/company/anthropic]
 updated: 2026-11-28
 ---
 
 # Claude（Anthropic 模型系列）
 
 ## 是什麼
-Claude 是 Anthropic 開發的大型語言模型（LLM，能讀寫文字與程式碼的 AI 模型）系列，透過網頁／App、API 與雲端平台（AWS、Google Cloud、Azure）提供。對工程師來說，最常見的用法是兩種：把它當 API 呼叫，或使用以它為核心的 coding agent（見 [[llm-agent]]，例如 Claude Code）。
+Claude 是 [[anthropic]] 開發的大型語言模型（LLM，能讀寫文字與程式碼的 AI 模型）系列，透過網頁／App、API 與雲端平台（AWS、Google Cloud、Azure）提供。對工程師來說，最常見的用法是兩種：把它當 API 呼叫，或使用以它為核心的 coding agent（見 [[llm-agent]]，例如 Claude Code）。
 
 模型以「系列＋世代」命名（本 wiki 依規則以系列為 entity，版本差異寫在時間軸）。目前世代中有幾個「檔位」：**Opus**（通用主力）、**Fable**（更強、面向所有使用者）、**Mythos**（與 Fable 共用底層模型，但僅限通過驗證計畫的機構，因進攻性資安能力較強）。
 
@@ -22,22 +22,25 @@ Claude 是 Anthropic 開發的大型語言模型（LLM，能讀寫文字與程�
 - **評測方法**：Anthropic 公開整理安全評測實務，見 [[safety-evaluations]]。
 
 ## 時間軸
-- 2026-11-09 — **Fable 5.2 / Mythos 5.2**：兩者共用底層模型。定價 $8／$40（每百萬輸入／輸出 [[token]]）；fast mode $16／$80、最高 2.5 倍生成速度；輸出速度較 Fable 5.1 快最多 30%；API ID `claude-fable-5-2`。廠商自報基準（見 [[benchmark]]）：FrontierCode 2.0 49.1%（Fable 5.1 為 32.4%、Opus 5.5 為 45.5%）、OSWorld 2.1 89.3%（電腦操作任務）、Humanity's Last Exam（含工具）74.2%；Mythos 5.2 的 CVE Rediscovery 89.6%。Anthropic 建議一般日常程式與知識工作先用 Opus 5.5。Simon Willison 推測它可能是第四次能力躍進，但自述尚不確定。
+- 2026-11-09 — **Fable 5.2 / Mythos 5.2**（官方模型總覽核對：價格 $8／$40、1M token 視窗、最大輸出 128K、API ID `claude-fable-5-2`；現行 Opus 5.5 為 $4／$20、Sonnet 5.5 為 $2／$10、Haiku 5.5 起價 $0.10／$0.50，皆 1M 視窗，Mythos 為限量供應）：兩者共用底層模型。定價 $8／$40（每百萬輸入／輸出 [[token]]）；fast mode $16／$80、最高 2.5 倍生成速度；輸出速度較 Fable 5.1 快最多 30%；API ID `claude-fable-5-2`。廠商自報基準（見 [[benchmark]]）：FrontierCode 2.0 49.1%（Fable 5.1 為 32.4%、Opus 5.5 為 45.5%）、OSWorld 2.1 89.3%（電腦操作任務）、Humanity's Last Exam（含工具）74.2%；Mythos 5.2 的 CVE Rediscovery 89.6%。Anthropic 建議一般日常程式與知識工作先用 Opus 5.5。Simon Willison 推測它可能是第四次能力躍進，但自述尚不確定。
 - 2026-11-06 — 發表 agent 記憶研究：Fable 5 只存「畫面看不到的資訊」，在 Pokémon Red 得 4 徽章，Sonnet 3.7 存 413 個檔案僅 1 徽章（見 [[agent-memory]]）。
 - 2026-11-13 — 發表建構強健安全評測的實務文章（見 [[safety-evaluations]]）。
 - 2026 年中 — Fable 5 系列、Opus 5.5 等「Fable class」模型出現；Mythos 因進攻性資安能力曾被保留不釋出，Fable 5 為封鎖資安用途的版本（來源：Willison）。
-- 2025-11-24 — Claude Opus 4.5：Willison 第一個覺得預設輸出通常正確的 coding 模型。
-- 2025-05-22 — Claude Opus 4 與 Sonnet 4 發布（第三方追蹤站資料）。
-- 2023-03-14 — Claude 1 首次發布（第三方追蹤站資料）。
+- 2025-11-24 — Claude Opus 4.5（官方公告日期已對照）：Willison 第一個覺得預設輸出通常正確的 coding 模型。
+- 2025-05-22 — Claude Opus 4 與 Sonnet 4 發布（Anthropic 官方公告日期）。
+- 2023-03-14 — Claude 與較輕量便宜的 Claude Instant 發布，先經 Notion、Quora、DuckDuckGo 等夥伴封閉 alpha 測試（Anthropic 官方公告）。
 
-> ⚠️ 待確認：Fable 5.2 的基準與安全數據皆為廠商自報，未見獨立驗證；早期版本日期取自第三方整理站，未對照 Anthropic 官方公告。
+> ⚠️ 待確認：Fable 5.2 的基準與安全數據皆為廠商自報，未見獨立驗證（FrontierCode 2.0 實為 Cognition 的基準，見 [[benchmark]]）。早期版本日期已對照 Anthropic 官方公告。
 
 ## 相關頁面
+- [[anthropic]]（開發公司）、[[mcp]]
 - [[gpt]]、[[gemini]]（同級競爭系列）
 - [[agent-memory]]、[[safety-evaluations]]、[[adversarial-distillation]]
 - [[llm-capability-inflection-points]]、[[reasoning-models]]
 
 ## 來源
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- https://www.anthropic.com/news/introducing-claude 、https://www.anthropic.com/news/claude-4 、https://www.anthropic.com/news/claude-opus-4-5
 - raw/processed/2026-11/2026-11-28-claude-fable-mythos-5-2.md
 - raw/processed/2026-11/2026-11-28-components-of-agent-memory.md
 - raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md

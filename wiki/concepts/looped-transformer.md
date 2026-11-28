@@ -42,7 +42,7 @@ out = head(h)
 
 ## 實例
 - 2026-11-23 — Z.ai 的 GLM-5.4 是其第一個 looped transformer（[[glm]]）；權重尚未公開，來源文中無參數量與正式 [[benchmark]]。
-- 2026-11-20 — Thinking Machines Lab 的 Inkling 2 Mini 採 looped 設計；2026-11-21 起 NVIDIA Dory 與之一同獲 [[transformers-library]] v5.24.0 支援。
+- 2026-11-20 — [[thinking-machines-lab]] 的 Inkling 2 Mini 採 looped 設計；2026-11-21 起 NVIDIA Dory 與之一同獲 [[transformers-library]] v5.24.0 支援。
 
 > ⚠️ 待確認：GLM-5.4 的 loop 細節與效益，來源無數據；目前僅能確定架構宣稱。
 

@@ -104,6 +104,8 @@ def block(x):                       # x: [序列長度, 維度d] 的向量序列
 
 ## 來源
 
+- Jay Alammar, The Illustrated Transformer (2018) — https://jalammar.github.io/illustrated-transformer/ （圖解版入門：Q/K/V 與 softmax 加權、8 個 head 並行再拼接、正弦位置編碼、每個子層外的殘差連線＋layer norm、decoder 的 masked self-attention 與 encoder-decoder attention；已對照）
+
 - Vaswani et al., Attention Is All You Need (2017) — https://arxiv.org/abs/1706.03762
 - He et al., Deep Residual Learning for Image Recognition (2015) — https://arxiv.org/abs/1512.03385
 - Su et al., RoFormer: Rotary Position Embedding (2021) — https://arxiv.org/abs/2104.09864

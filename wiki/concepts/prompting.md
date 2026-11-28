@@ -74,6 +74,7 @@ Anthropic（2025-09-29）把 context engineering 定義為 prompt engineering �
 - 2026-11-06：Anthropic agent memory 文章，屬 context engineering 的延伸，見 [[agent-memory]]。
 
 ## 相關頁面
+- [[chain-of-thought]]、[[prompt-injection]]
 - [[context-window]]、[[token]]、[[fine-tuning]]、[[rlhf]]、[[rag]]、[[tool-use]]、[[llm-agent]]、[[reasoning-models]]、[[hallucination]]、[[agent-memory]]
 
 ## 來源

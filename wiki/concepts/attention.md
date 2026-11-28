@@ -51,7 +51,7 @@ def self_attention(X):                  # X: [n, d]，n 個位置
 
 單一組 Q/K/V 只能學到一種「關聯模式」。Multi-head 把向量切成 h 份（原論文 base 模型 h=8），每個 head 用自己的 Q/K/V 投影獨立做 attention，最後把結果拼起來再過一次線性層。像是多個索引同時以不同角度查詢：有的 head 偏重語法關係、有的追蹤指代、有的看相鄰詞。研究者觀察到不同 head 確有分工，但並非每個 head 都有清楚、可解釋的功能。
 
-> ⚠️ 待確認：「各 head 學到特定語法／語意分工」是常見的解讀，實際上有許多 head 的功能不明或可被剪掉而影響甚小，本頁未逐篇查證。
+> 來源對照：Voita 等（2019，arXiv:1905.09418）分析機器翻譯 Transformer 的 encoder，發現最重要、最有把握的 head 常有一致且可用語言學解釋的角色（如指向相鄰詞、句法關係），而剪枝時這些「專門化 head」最後才被剪掉；同時多數 head 可以移除而品質幾乎不變（英俄翻譯剪掉 48 個 encoder head 中的 38 個，BLEU 僅降 0.15）。注意此為單一任務、單一模型類型的結論，不等於所有現代 LLM 都如此。
 
 ### 複雜度：為什麼是 O(n²)
 
@@ -99,10 +99,13 @@ def self_attention(X):                  # X: [n, d]，n 個位置
 - 2026-11：vLLM v0.34.0 預設啟用 extensible KV cache，並把 block size 由 16 改為 64，皆是為了降低 attention 推論時的記憶體管理成本 → [[vllm]]（廠商 release notes 自報）。
 
 ## 相關頁面
+- [[flash-attention]]（精確但更省記憶體搬運的實作）
 
 前一步：[[embedding]]。 下一步：[[transformer]]、[[hidden-state]]。 另見 [[kv-cache]]、[[context-window]]、[[inference]]、[[mixture-of-experts]]、[[llm-basics-learning-path]]。
 
 ## 來源
+- https://arxiv.org/abs/1905.09418 （Voita et al., 2019）
+- https://jalammar.github.io/illustrated-transformer/ （Jay Alammar, The Illustrated Transformer，2018-06-27：圖解 Q/K/V、multi-head、位置編碼）
 
 - Vaswani et al., Attention Is All You Need (2017) — https://arxiv.org/abs/1706.03762
 - Dao et al., FlashAttention (2022) — https://arxiv.org/abs/2205.14135

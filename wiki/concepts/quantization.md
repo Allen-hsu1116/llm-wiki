@@ -60,13 +60,13 @@ w_approx = q * scale               # 使用時還原（反量化）
 - 2022-08：LLM.int8() 讓大模型能以 8-bit 推論。
 - 2022-10：GPTQ 提出 3–4 bit 的 PTQ。
 - 2023-05：QLoRA 以 4-bit 底模型微調，開啟消費級 GPU 微調時代。
-- 2026-11-18：vLLM v0.34.0 的破壞性變更包含移除 QuTLASS／fp_quant、並含 Marlin W4A8（4-bit 權重、8-bit 啟動值）相關項目（廠商 release notes；見 [[vllm]]）。
-> ⚠️ 待確認：v0.34.0 對 Marlin W4A8 是新增還是移除，raw 筆記僅列在破壞性變更中，細節未查證。
+- 2026-11-18：vLLM v0.34.0 移除 QuTLASS 與 `fp_quant` 量化方法（舊 checkpoint 不再能載入），並移除 Marlin 的 W4A8（4-bit 權重、8-bit 啟動值）路徑，改用 `--quantization humming`；同版新增 `lut_b_moe`（約 3.14-bit 的 MoE experts）與 Hadamard 輸入旋轉等（官方 release notes，已對照；見 [[vllm]]）。
 
 ## 相關頁面
 [[inference]]、[[kv-cache]]、[[llama-cpp]]、[[vllm]]、[[lora]]、[[mixture-of-experts]]、[[distillation]]、[[open-weights]]
 
 ## 來源
+- https://github.com/vllm-project/vllm/releases/tag/v0.34.0
 - https://huggingface.co/docs/transformers/main/en/quantization/overview
 - https://huggingface.co/docs/hub/gguf
 - https://arxiv.org/abs/2208.07339

@@ -41,7 +41,7 @@ def embed(token_ids):
 
 這個「由預測任務自然學出語意座標」的想法，在 2013 年 Mikolov 等人的 word2vec 論文（arXiv:1301.3781）中被廣泛推廣：他們展示可以用簡單的模型從大量文字學出詞向量，並且向量之間出現類似「king − man + woman ≈ queen」的線性關係。
 
-> ⚠️ 待確認：king − man + woman ≈ queen 此範例出自 word2vec 相關論文與其後續流傳，本頁僅抓取了 arXiv:1301.3781 的摘要資訊，未逐段核對該例的確切出處。
+> 出處說明：arXiv:1301.3781 的摘要談的是以低成本訓練高品質詞向量（1.6B 詞資料集、不到一天），並未提到 king−man+woman 這個例子；這類「向量偏移 = 語意關係」的分析較早見於 Mikolov、Yih、Zweig 的〈Linguistic Regularities in Continuous Space Word Representations〉（NAACL 2013，https://aclanthology.org/N13-1090/）。本輪只確認了該論文標題與作者，未讀到全文，故該範例的逐字出處仍未逐段核對，維持保守寫法。
 
 ### 3. 「靠近」怎麼量？
 

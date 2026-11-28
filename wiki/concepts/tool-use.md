@@ -3,7 +3,7 @@ title: 工具使用 (Tool Use / Function Calling)
 type: concept
 tags: [tool-use, function-calling, mcp, api]
 prerequisites: [prompting, token]
-sources: [https://arxiv.org/abs/2302.04761, https://arxiv.org/abs/2210.03629, https://www.anthropic.com/news/model-context-protocol, https://openai.com/index/new-tools-for-building-agents/]
+sources: [https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview, https://developers.openai.com/api/docs/guides/function-calling, https://modelcontextprotocol.io/docs/getting-started/intro, https://arxiv.org/abs/2302.04761, https://arxiv.org/abs/2210.03629, https://www.anthropic.com/news/model-context-protocol, https://openai.com/index/new-tools-for-building-agents/]
 updated: 2026-11-28
 ---
 
@@ -25,6 +25,11 @@ LLM 本身有明顯弱點：算術容易錯、不知道最新資訊、無法存�
 3. **應用程式執行**：你的程式解析呼叫、驗證參數、執行函式。
 4. **回傳結果**：把結果以「工具結果」訊息附回對話，再呼叫模型一次，由它整合成最終答案，或繼續呼叫下一個工具。
 
+官方文件對照（已核對）：
+- **Anthropic**：工具以 `input_schema`（JSON Schema）定義；模型回應 `stop_reason: "tool_use"` 並帶 `tool_use` 區塊，你的程式執行後以 `tool_result` 區塊送回。工具依「在哪執行」分為 **client tools**（你的應用執行，含自訂工具與 `bash`、`text_editor` 等 Anthropic 定義 schema 的工具）與 **server tools**（Anthropic 基礎設施執行，如 `web_search`、`code_execution`）。`strict: true` 可確保呼叫一定符合 schema；`tool_choice` 可強制使用工具。
+- **OpenAI**：流程為「送出可用工具 → 收到工具呼叫 → 執行函式 → 以 `function_call_output`（引用 `call_id`）送回 → 取得最終回應或更多呼叫」；函式工具有 `type`、`name`、`description`、`parameters`（JSON Schema）、`strict`。strict 模式要求每個物件設 `additionalProperties: false` 且所有屬性列入 `required`（可選欄位用 `null` 型別表達），官方建議一律開啟。
+- 兩家流程本質相同，差別在欄位名稱。
+
 ```
 tools = [{"name": "get_weather",
           "description": "查詢城市天氣",
@@ -44,7 +49,7 @@ print(msg.text)
 - **ReAct**（2022-10）：以提示讓模型交錯「推理」與「行動」（如查 Wikipedia）。
 
 ### MCP（Model Context Protocol）簡述
-Anthropic 於 2024-11-25 宣布的開放標準。以前每個 AI 應用要連每種資料來源都得寫專屬整合；MCP 定義一個共通協定：資料或功能的提供者實作 **MCP server**，AI 應用作為 **MCP client** 連接。類比是 USB 或 LSP（語言伺服器協定）：寫一次，所有支援的客戶端都能用。
+（完整說明見 [[mcp]]。）Anthropic 於 2024-11-25 宣布的開放標準。以前每個 AI 應用要連每種資料來源都得寫專屬整合；MCP 定義一個共通協定：資料或功能的提供者實作 **MCP server**，AI 應用作為 **MCP client** 連接。類比是 USB 或 LSP（語言伺服器協定）：寫一次，所有支援的客戶端都能用。
 
 ### Responses API
 OpenAI 於 2025-03-11 推出 Responses API，結合 Chat Completions 的簡潔與 Assistants API 的工具能力，一次呼叫可處理多個工具與多輪；內建 web search、file search（對文件集合做檢索，見 [[rag]]）、computer use（把模型產生的滑鼠鍵盤動作轉成指令，當時為研究預覽）。OpenAI 說 Chat Completions 仍會支援，但建議新整合使用 Responses API。
@@ -70,9 +75,12 @@ OpenAI 於 2025-03-11 推出 Responses API，結合 Chat Completions 的簡潔�
 - 2026-11-09：Claude Fable 5.2 自報 OSWorld 2.1 89.3%，該 [[benchmark]] 測的是操作電腦（廠商自報），見 [[claude-models]]。
 
 ## 相關頁面
-- [[llm-agent]]、[[prompting]]、[[rag]]、[[agent-memory]]、[[hallucination]]、[[reasoning-models]]、[[safety-evaluations]]
+- [[mcp]]、[[prompt-injection]]、[[llm-agent]]、[[prompting]]、[[rag]]、[[agent-memory]]、[[hallucination]]、[[reasoning-models]]、[[safety-evaluations]]
 
 ## 來源
+- https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
+- https://developers.openai.com/api/docs/guides/function-calling
+- https://modelcontextprotocol.io/docs/getting-started/intro
 - https://arxiv.org/abs/2302.04761
 - https://arxiv.org/abs/2210.03629
 - https://www.anthropic.com/news/model-context-protocol

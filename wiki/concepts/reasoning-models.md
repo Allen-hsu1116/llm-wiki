@@ -66,6 +66,7 @@ def answer(q, budget):
 - 2026-11-09：Claude Fable 5.2 自報 HLE（含工具）74.2%（廠商自報），見 [[claude-models]]；GPT-6 系列見 [[gpt]]。
 
 ## 相關頁面
+- [[chain-of-thought]]、[[rlvr]]
 - [[prompting]]、[[reinforcement-learning]]、[[inference]]、[[scaling-laws]]、[[distillation]]、[[adversarial-distillation]]、[[looped-transformer]]、[[llm-agent]]、[[benchmark]]、[[hallucination]]、[[claude-models]]、[[gpt]]
 
 ## 來源

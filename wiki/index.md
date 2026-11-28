@@ -39,7 +39,8 @@
 - [[prompting]] — system prompt、few-shot、思維鏈與 context engineering
 - [[hallucination]] — 模型自信地編造不實內容
 - [[rag]] — 檢索增強生成
-- [[tool-use]] — function calling 與 MCP
+- [[tool-use]] — function calling（含 Anthropic／OpenAI 官方流程）
+- [[mcp]] — Model Context Protocol：連接工具與資料來源的開放標準
 - [[llm-agent]] — 迴圈式使用工具完成任務的系統
 - [[reasoning-models]] — 先長時間推理再回答的模型
 - [[benchmark]] — 能力基準測試及其限制
@@ -49,13 +50,25 @@
 - [[looped-transformer]] — 權重共享層重複執行的架構（GLM-5.4、Inkling 2 Mini、Dory）
 - [[safety-evaluations]] — 安全評測的設計、執行與報告實務
 - [[adversarial-distillation]] — 未經授權蒸餾前沿模型的風險與 OpenAI 防禦
+- [[chain-of-thought]] — 先寫出推理步驟再回答
+- [[rlvr]] — 以可自動驗證的獎勵做強化學習
+- [[formal-verification]] — 形式化驗證與 Lean：用機械檢查取代信任模型
+- [[prompt-injection]] — 把惡意指令藏進模型讀到的內容
+- [[flash-attention]] — 精確且更省記憶體搬運的 attention 實作
 
 ## Entities
+
+### Companies
+- [[anthropic]] — Claude 與 MCP 的開發公司
+- [[openai]] — GPT／ChatGPT 的開發公司
+- [[google-deepmind]] — Gemini 與 AlphaFold 的開發團隊
+- [[z-ai]] — GLM 系列開發者（智譜 AI）
+- [[thinking-machines-lab]] — Inkling 系列與 Tinker
 
 ### 模型系列
 - [[claude-models]] — Anthropic 的 Claude 系列（含 Fable／Mythos 5.2）
 - [[gpt]] — OpenAI 的 GPT 系列（含 GPT-6 蛋白質設計、對抗式蒸餾防禦）
-- [[gemini]] — Google DeepMind 的 Gemini 系列（含 Gemini 4 量子演算法 agent）
+- [[gemini]] — Google DeepMind 的 Gemini 系列（含 Gemini 4 Argon／Carbon／Neon／Hydrogen 與量子演算法 agent）
 - [[glm]] — Z.ai 的 GLM 系列（GLM-5.4 為首個 looped transformer）
 
 ### 工具與函式庫

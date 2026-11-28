@@ -52,6 +52,7 @@ for problem in problems:
 - 2026-11 Anthropic 稱 Fable 5.2 在 FrontierCode 2.0 與 OSWorld 2.1 等任務有強表現（廠商自報），這類可驗證的程式與電腦操作任務正是 RL 常用的訓練場 → [[claude-models]]。（RL 是否為其訓練方式為推測，非來源所述。）
 
 ## 相關頁面
+- [[rlvr]]（可驗證獎勵）、[[formal-verification]]
 [[rlhf]]、[[fine-tuning]]、[[distillation]]、[[reasoning-models]]、[[llm-agent]]、[[benchmark]]、[[llm-capability-inflection-points]]
 
 ## 來源

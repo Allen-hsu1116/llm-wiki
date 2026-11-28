@@ -71,7 +71,7 @@ h = h + feed_forward(norm(h))
 - 每層、每位置都要保留或重算，激活值（activations）佔記憶體：訓練時須存起來做反向傳播，是訓練記憶體的大宗之一。
 - 部分 token 位置的 hidden state 數值特別大（所謂 massive activations / attention sink 現象），會影響量化（[[quantization]]）難度。
 
-> ⚠️ 待確認：massive activations／attention sink 為已知研究現象，本頁未查證其具體來源論文，僅作提示。
+> 來源對照：massive activations 見 Sun 等（arXiv:2402.17762）——極少數啟動值可比其他大約 10 萬倍，且數值幾乎不隨輸入改變，像內建的偏置項，並把 attention 機率拉向對應 token；attention sink 見 StreamingLLM（arXiv:2309.17453）——模型會對序列開頭的 token 給予很高的注意力，即使它們沒有語意，保留這些 token 的 KV 就能讓固定視窗的模型串流處理極長文字。
 
 ## 與相似方法的比較
 
@@ -91,7 +91,7 @@ h = h + feed_forward(norm(h))
 
 - 2015-12：ResNet 提出殘差連線，成為之後 Transformer 的標準配備。
 - 2017-06：Transformer 把殘差連線與 attention 結合。
-- 2021：Anthropic 的 transformer circuits 研究提出以 residual stream 分析模型（網站在本 session 無法連線，未能直接核對）。
+- 2021：Anthropic 的 transformer circuits 研究（Elhage 等）提出以 residual stream 分析模型：模型由 token embedding、一串殘差區塊、token unembedding 組成；attention 與 MLP 各自透過線性投影從 residual stream「讀」，再把結果以線性投影「加」回去，所有元件靠讀寫 stream 的不同子空間互相溝通（官方文章，已對照）。
 - 2023-02：LLaMA-7B 為 32 層、4096 維（見 [[parameters]]）。
 - 2026-11：Z.ai GLM-5.4 被報導為首個 looped transformer（權重未公開），核心就是在 hidden state 上重複套用同一組層 → [[glm]]、[[looped-transformer]]。
 
@@ -104,4 +104,6 @@ h = h + feed_forward(norm(h))
 - He et al., Deep Residual Learning for Image Recognition (2015) — https://arxiv.org/abs/1512.03385
 - Vaswani et al., Attention Is All You Need (2017) — https://arxiv.org/abs/1706.03762
 - Touvron et al., LLaMA (2023) — https://arxiv.org/abs/2302.13971
-- Elhage et al., A Mathematical Framework for Transformer Circuits (2021) — https://transformer-circuits.pub/2021/framework/index.html（本 session 未能連線，內容據一般所知撰寫）
+- Elhage et al., A Mathematical Framework for Transformer Circuits (2021) — https://transformer-circuits.pub/2021/framework/index.html（已對照官方原文）
+- Sun et al., Massive Activations in Large Language Models (2024) — https://arxiv.org/abs/2402.17762
+- Xiao et al., Efficient Streaming Language Models with Attention Sinks (2023) — https://arxiv.org/abs/2309.17453
