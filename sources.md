@@ -16,7 +16,7 @@
 
 ## 開源模型
 - **Qwen Blog** — https://qwenlm.github.io/blog/
-- **DeepSeek** — https://api-docs.deepseek.com/news ／ https://github.com/deepseek-ai
+- **DeepSeek** — https://huggingface.co/deepseek-ai （新模型發布）／ https://github.com/deepseek-ai
 - **Mistral News** — https://mistral.ai/news
 
 ## 個人作者
@@ -24,7 +24,7 @@
 - **Lilian Weng (Lil'Log)** — https://lilianweng.github.io/index.xml
 - **Sebastian Raschka (Ahead of AI)** — https://magazine.sebastianraschka.com/feed
 - **Nathan Lambert (Interconnects)** — https://www.interconnects.ai/feed
-- **Andrej Karpathy** — https://karpathy.bearblog.dev/ ／ https://karpathy.github.io/
+- **Andrej Karpathy** — https://karpathy.bearblog.dev/feed/ ／ https://karpathy.github.io/
 
 ## 週報
 - **Import AI (Jack Clark)** — https://jack-clark.net/feed/
@@ -33,6 +33,7 @@
 ## 社群熱度
 - **Hacker News** — https://hn.algolia.com/api/v1/search?tags=story&query=LLM
   - 也可用 query=AI、Claude、GPT、model 等關鍵字；只考慮 points ≥ 150、且為近 2 天的文章。
+  - 關鍵字比對很鬆散，會混入無關文章；只收標題明確與 AI/LLM 相關者。
 
 ## 工具生態
 - **vLLM releases** — https://github.com/vllm-project/vllm/releases.atom
