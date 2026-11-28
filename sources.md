@@ -35,7 +35,14 @@
   - 也可用 query=AI、Claude、GPT、model 等關鍵字；只考慮 points ≥ 150、且為近 2 天的文章。
   - 關鍵字比對很鬆散，會混入無關文章；只收標題明確與 AI/LLM 相關者。
 
-## 工具生態
+## 新專案發現
+- **GitHub Trending（每日）** — https://github.com/trending?since=daily ／ https://github.com/trending/python?since=daily
+  - 只收與 AI/LLM 相關的專案（agent 框架、推論工具、模型、資料集工具等）。新專案寫成 entity 頁，並在 updates 記一條。
+- **Hugging Face Trending** — 模型：https://huggingface.co/models?sort=trending ／ Spaces：https://huggingface.co/spaces?sort=trending
+  - 關注新出現在榜上的模型與應用；已有 entity 的模型系列併入其時間軸。
+- 作者文章（如 Simon Willison）中提到的有趣工具或專案，可順著連結建立 entity 頁。
+
+## 工具生態（也已列入 watchlist，由 entity 頁的 `watch:` 追蹤）
 - **vLLM releases** — https://github.com/vllm-project/vllm/releases.atom
 - **llama.cpp releases** — https://github.com/ggml-org/llama.cpp/releases.atom
 - **transformers releases** — https://github.com/huggingface/transformers/releases.atom
