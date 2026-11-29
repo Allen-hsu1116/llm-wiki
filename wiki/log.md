@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-11-29 — ingest：每日 fetch
+- **抓取 3 篇**：TrojanMaxxing（HN，arXiv HTML 全文）、What a Forecasting Leaderboard Can Establish（HF Papers，全文）、MiniMind（GitHub Trending，README）。
+- **新增 entity**：[[minimind]]。**更新**：open-weights、prompt-injection、quantization、benchmark、llama-cpp（b12849）、updates/2026-11、index。
+- **Watchlist**：vLLM 最新 PyPI 0.34.0（無變化）；transformers 最新 5.24.1（patch，略過）；llama.cpp 最新 b12849（MiniCPM5 MoE 支援，僅更新 build 編號）；vllm-sr 最新 0.4.0（無變化）。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則新項目） |
+| Anthropic News | 無新項目（最新 11-20 IPO 結案，已 seen） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | 無新項目（皆已 seen／客戶案例） |
+| Google DeepMind Blog | 無新項目（RSS 解析為空，11-28 已涵蓋近期） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（最新 V4.1-Flash-1017，已涵蓋） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新項目（皆已 seen／小型工具發布） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目（482 已收） |
+| Latent Space | ok（1 則，skipped：Coding Data Market） |
+| Hacker News | ok（1 則新項目：TrojanMaxxing） |
+| GitHub Trending | ok（1 則：MiniMind；curl 403，改用 WebFetch） |
+| Hugging Face Trending | 無新項目（多為 Inkling 2 Mini 衍生版） |
+- **待補**：heretic、CLI-Anything 等 Trending 專案未收；Latent Space 的 Coding Data Market 未收；HN 的 Kimi for Science 未收。
+
 ## 2026-11-29 — lint：每週品質檢查
 - **檢查結果**：62 頁（含 index／log／3 個 updates）——無斷鏈、無孤立頁面、frontmatter 欄位齊全、concept 頁七段結構齊全、index 與實際頁面一致、type 與目錄相符。
 - **分類檢查**：無誤開成獨立頁面的新聞事件，無需合併。

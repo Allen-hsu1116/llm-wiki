@@ -79,6 +79,7 @@
 - [[vllm]] — 開源 LLM 推論服務引擎（v0.34.0）
 - [[llama-cpp]] — 純 C/C++ 的本機推論函式庫與 GGUF 格式
 - [[transformers-library]] — Hugging Face Transformers（v5.24.0）
+- [[minimind]] — 從零訓練 64M 參數 LLM 的教學專案（GitHub Trending）
 - [[vllm-semantic-router]] — vLLM 生態的智慧路由層與 Decision 3.0 決策模型（含 d3-ultra）
 
 ### 決策模型

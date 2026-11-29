@@ -4,7 +4,7 @@ type: concept
 tags: [evaluation, benchmark, contamination]
 prerequisites: [pretraining, llm-agent]
 sources: [https://arxiv.org/abs/2501.14249, https://arxiv.org/abs/2310.06770, https://arxiv.org/abs/2404.07972, https://arxiv.org/abs/2502.14425, https://arxiv.org/abs/2406.04244, https://epoch.ai/blog/what-does-osworld-tell-us-about-ais-ability-to-use-computers]
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 基準測試 (Benchmark)
@@ -68,6 +68,7 @@ score = passed_count / total
 - 2026-11-25，**VBVR-Pro-Bench**（500 題、五類視覺推理、符號化標準答案、規則式評分器）被「Solve Vision with Code」用來比較 coding agent 與影片生成模型：agent 全面領先（見 [[multimodal]]）。
 - 2026-11-23，Import AI 482 介紹兩個新基準：AscendGYM（測 agent 能否優化華為 Ascend NPU 的底層 kernel；受測者中 Claude Opus 5 得分最高）與 LLNL 的 SciResearch-Eval（測 agent 設計實驗並以誠實的 95% 區間回報結果；僅 GPT-6 Astra 與 Claude Fable 5.2 在預設設定下可靠）。（Import AI 轉述，未直接核對原論文。）
 - 2026-11-24，**DRBench Pro**（arXiv:2611.34852，浙大與騰訊）：評測深度研究 agent 的「知識覆蓋」。從 48 個根實體沿 Wikipedia 連結展開三層，建 144 案、44,102 條 rubric（評分準則，每條問報告是否涵蓋兩實體間的關係），由 LLM 評審（[[llm-as-judge]]）判定，並分別算廣度與深度，再取幾何平均。16 個 agent 中 Claude Opus 5 以 57.04% 居首，Grok 4.5 50.98%，最弱 Gemma 4 31B 32.00%；廣度與深度排名交錯。限制：以 Wikipedia 連結結構為標準，建構與評審都靠 LLM。（論文自報，已讀全文前半。）→ [[llm-agent]]
+- 2026-11-22，**排行榜解析度**（arXiv:2611.31619，Vernier 工具）：以統計方法估算時間序列基礎模型榜單能分辨的最小差距。GIFT-Eval 的 28 個資料集解析度約 6.8 個名次，而相鄰名次差距中位數僅 0.91，前十名其實不到兩個可分辨的階；用「相對池子排名」的規則時，其他人提交新模型就可能讓未重跑的舊條目順序反轉（226 次更新中 31 次），改用只看自身分數的幾何平均則無此現象。建議榜單公布解析度、顯示分層，並記錄歷史長度等設定。（論文自報。）這提醒讀者：榜單上微小的分數差不等於真實差異。
 
 > ⚠️ 待確認：FrontierCode 2.0 與 OSWorld 2.1 的定義。第三方資料顯示 FrontierCode 2.0 來自 Cognition（非 Anthropic；以資深開源維護者訂定「程式碼可否合併」的評分準則），OSWorld 2.1 是 OSWorld 2.0（108 個長流程任務，每題平均約 27 個加權檢查點）的修訂版，並有「部分得分」與「嚴格通過率」等不同算法；各整理站數字互相不一致，Anthropic 自報的 89.3% 究竟是哪種算法無法確認，故保留標註。
 
@@ -77,6 +78,7 @@ score = passed_count / total
 
 ## 來源
 - https://arxiv.org/abs/2611.34232 （OS-Omni）
+- https://arxiv.org/abs/2611.31619 （榜單解析度）
 - https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/
 - https://cognition.com/blog/frontier-code-2.0
 - https://arxiv.org/abs/2501.14249 （Humanity's Last Exam）

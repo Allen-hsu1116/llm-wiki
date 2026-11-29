@@ -49,3 +49,14 @@
 - 2026-11-28 | skipped | https://twitter.com/thsottiaux/status/2125784147889393806
 - 2026-11-28 | skipped | https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os
 - 2026-11-28 | skipped | https://www.interconnects.ai/p/open-source-ai-without-jensen
+- 2026-11-29 | taken | https://arxiv.org/abs/2611.27425
+- 2026-11-29 | taken | https://arxiv.org/abs/2611.31619
+- 2026-11-29 | taken | https://github.com/jingyaogong/minimind
+- 2026-11-29 | skipped | https://arxiv.org/abs/2611.30494
+- 2026-11-29 | skipped | https://arxiv.org/abs/2611.34147
+- 2026-11-29 | skipped | https://latent.space/p/ainews-inside-the-exploding-coding-data-market/
+- 2026-11-29 | skipped | https://github.com/HKUDS/CLI-Anything
+- 2026-11-29 | skipped | https://github.com/p-e-w/heretic
+- 2026-11-29 | skipped | https://github.com/obra/superpowers
+- 2026-11-29 | skipped | https://www.kimi.ai/news/kimi-for-science-program
+- 2026-11-29 | skipped | https://ailately.com/articles/chip-smuggling-route-to-china

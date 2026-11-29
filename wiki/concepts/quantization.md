@@ -4,7 +4,7 @@ type: concept
 tags: [inference, compression, gguf, llama-cpp]
 prerequisites: [parameters, inference]
 sources: [https://huggingface.co/docs/transformers/main/en/quantization/overview, https://huggingface.co/docs/hub/gguf, https://arxiv.org/abs/2208.07339, https://arxiv.org/abs/2210.17323, https://arxiv.org/abs/2305.14314]
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 量化 (Quantization)
@@ -61,6 +61,8 @@ w_approx = q * scale               # 使用時還原（反量化）
 - 2022-10：GPTQ 提出 3–4 bit 的 PTQ。
 - 2023-05：QLoRA 以 4-bit 底模型微調，開啟消費級 GPU 微調時代。
 - 2026-11-18：vLLM v0.34.0 移除 QuTLASS 與 `fp_quant` 量化方法（舊 checkpoint 不再能載入），並移除 Marlin 的 W4A8（4-bit 權重、8-bit 啟動值）路徑，改用 `--quantization humming`；同版新增 `lut_b_moe`（約 3.14-bit 的 MoE experts）與 Hadamard 輸入旋轉等（官方 release notes，已對照；見 [[vllm]]）。
+
+- 2026-11-29：TrojanMaxxing（arXiv:2611.27425）測試把 4／8-bit 量化當作後門防禦——結果不可靠：有的後門在量化後完整存活，有的則連正常功能一起毀掉（見 [[open-weights]]）。
 
 ## 相關頁面
 [[inference]]、[[kv-cache]]、[[llama-cpp]]、[[vllm]]、[[lora]]、[[mixture-of-experts]]、[[distillation]]、[[open-weights]]

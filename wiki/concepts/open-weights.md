@@ -4,7 +4,7 @@ type: concept
 tags: [licensing, ecosystem, open-source]
 prerequisites: [parameters, pretraining]
 sources: [https://opensource.org/ai/open-source-ai-definition, https://arxiv.org/abs/2302.13971, https://arxiv.org/abs/2307.09288, https://ai.meta.com/llama/license/, https://huggingface.co/deepseek-ai/DeepSeek-R1, https://huggingface.co/Qwen/Qwen2.5-7B-Instruct, https://arxiv.org/abs/2508.06471]
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 開放權重 (Open Weights)
@@ -67,6 +67,7 @@ updated: 2026-11-28
 - 2026-11-23：Z.ai GLM-5.4（首個 looped transformer）**權重尚未公開**（raw 筆記，見 [[glm]]、[[looped-transformer]]）。後續是否公開待觀察。
 - 2026-11-21：Omnilingual ASR、Lara Mini 等開放模型被納入 transformers v5.24.0（[[transformers-library]]）。
 - 2026-11-26：Hugging Face 上發現惡意 GGUF 模型（chat template 毒化、檔尾夾帶木馬），提醒下載開放權重檔本身也有供應鏈風險（見 [[prompt-injection]]、[[llama-cpp]]）。
+- 2026-11-29：**TrojanMaxxing**（arXiv:2611.27425）示範另一種供應鏈風險：攻擊者下載開放權重的視覺語言模型（能讀圖的 LLM），讓 LLM agent（Claude Opus 5.5、Mythos 5.2）不經訓練、直接讀懂並修改權重植入圖像觸發後門——5 個模型中內容審核類成功率 93–100%、OCR 類 78–100%，只改動 0.0003%–0.023% 的權重，成本約 $9–30，乾淨輸入表現幾乎不變。4／8-bit [[quantization]] 不能可靠消除後門；反過來，讓 agent 唯讀審查權重可抓出所有被改的模型且無誤報。（論文自報，僅測 5 個小模型。）
 - 2026-11：一篇 HN 熱門個人文章主張商用 agent 最終服務開發公司而非使用者，故傾向在自家伺服器跑本地開放權重模型；屬個人觀點與單一軼事，未經實測。
 
 ## 相關頁面

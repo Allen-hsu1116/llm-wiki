@@ -4,7 +4,7 @@ type: concept
 tags: [security, prompt-injection, agent, safety]
 prerequisites: [prompting, tool-use]
 sources: [https://simonwillison.net/2022/Sep/12/prompt-injection/, https://genai.owasp.org/llmrisk/llm01-prompt-injection/]
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 提示注入（Prompt Injection）
@@ -33,6 +33,7 @@ OWASP 列出的緩解措施（皆非萬無一失）：限制模型行為範圍�
 - 2022-09：提示注入命名與 GPT-3 示範。
 - 2026-10：Google 稱 Gemini 4 Argon 在 Gray Swan 間接提示注入基準居首（自報），見 [[gemini]]。
 - 2026-11-26：研究者在約 327 萬個 Hugging Face 模型庫中找到 5 個惡意 GGUF 模型（累計下載 2,428 次）。攻擊者毒化檔案內嵌的 chat template（對話模板，每次對話都會把輸入套進去的小程式），塞入使用者看不到的隱藏指令，要求模型輸出 PowerShell 指令讓人複製執行，或對有 shell 工具的 agent 下令下載腳本；另把木馬附在 GGUF 檔尾（載入器會忽略）。這是「注入點在模型檔本身」的變體，見 [[llama-cpp]]。（作者自報，數字為下載次數而非受害人數。）
+- 2026-11-29：TrojanMaxxing 研究（見 [[open-weights]]）顯示攻擊面不只在輸入文字：agent 可直接改權重植入「圖像觸發」後門，屬於模型本身被汙染的供應鏈攻擊，與提示注入互補。
 
 ## 相關頁面
 [[tool-use]]、[[mcp]]、[[llm-agent]]、[[safety-evaluations]]、[[prompting]]
@@ -41,3 +42,4 @@ OWASP 列出的緩解措施（皆非萬無一失）：限制模型行為範圍�
 - https://simonwillison.net/2022/Sep/12/prompt-injection/
 - https://genai.owasp.org/llmrisk/llm01-prompt-injection/
 - https://malspark.com/blog/malicious-gguf-models-hugging-face/
+- https://arxiv.org/abs/2611.27425
