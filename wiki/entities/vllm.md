@@ -4,7 +4,7 @@ type: entity
 tags: [inference, serving, open-source, tool]
 prerequisites: [inference, kv-cache]
 sources: [raw/processed/2026-11/2026-11-28-vllm-v0-34-0.md, https://arxiv.org/abs/2309.06180, https://github.com/vllm-project/vllm]
-watch: https://github.com/vllm-project/vllm/releases.atom
+watch: https://pypi.org/pypi/vllm/json
 version: v0.34.0
 updated: 2026-11-28
 ---

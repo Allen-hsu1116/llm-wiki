@@ -24,11 +24,11 @@
 - **Lilian Weng (Lil'Log)** — https://lilianweng.github.io/index.xml
 - **Sebastian Raschka (Ahead of AI)** — https://magazine.sebastianraschka.com/feed
 - **Nathan Lambert (Interconnects)** — https://www.interconnects.ai/feed
-- **Andrej Karpathy** — https://karpathy.bearblog.dev/feed/ （若 404 改試 https://karpathy.bearblog.dev/feed/?type=rss 或列表頁 https://karpathy.bearblog.dev/blog/）／ https://karpathy.github.io/
+- **Andrej Karpathy** — https://karpathy.bearblog.dev/feed/ （**必須帶瀏覽器 User-Agent**，例 `curl -A "Mozilla/5.0"`，否則回 404）／ https://karpathy.github.io/
 
 ## 週報
 - **Import AI (Jack Clark)** — https://jack-clark.net/feed/
-- **Latent Space** — https://www.latent.space/feed
+- **Latent Space** — https://latent.space/feed （不要加 www，會 301 轉址）
 
 ## 社群熱度
 - **Hacker News** — https://hn.algolia.com/api/v1/search_by_date?tags=story&query=LLM&numericFilters=points%3E150
@@ -44,7 +44,7 @@
 - 作者文章（如 Simon Willison）中提到的有趣工具或專案，可順著連結建立 entity 頁。
 
 ## 工具生態（也已列入 watchlist，由 entity 頁的 `watch:` 追蹤）
-- **vLLM releases** — https://github.com/vllm-project/vllm/releases.atom
-- **llama.cpp releases** — https://github.com/ggml-org/llama.cpp/releases.atom
-- **transformers releases** — https://github.com/huggingface/transformers/releases.atom
+- **vLLM releases** — PyPI：https://pypi.org/pypi/vllm/json ／ notes：https://github.com/vllm-project/vllm/releases
+- **llama.cpp releases** — https://github.com/ggml-org/llama.cpp/releases （HTML 列表頁）
+- **transformers releases** — PyPI：https://pypi.org/pypi/transformers/json ／ notes：https://github.com/huggingface/transformers/releases
   - 只收重大版本（新功能、新架構支援），略過純 bugfix 版本。

@@ -4,7 +4,7 @@ type: entity
 tags: [routing, decision-model, vllm, open-source, multimodal, amd]
 prerequisites: [decision-model, inference]
 sources: [https://vllm-sr.ai/docs/overview/semantic-router-overview, https://vllm-sr.ai/docs/model-runtime/supported-models/decision-3/overview/, https://vllm-sr.ai/docs/model-runtime/supported-models/decision-3/d3-ultra, https://huggingface.co/vllm-sr/d3-ultra, https://github.com/vllm-project/semantic-router]
-watch: https://github.com/vllm-project/semantic-router/releases.atom
+watch: https://pypi.org/pypi/vllm-sr/json
 version: v0.4.0
 updated: 2026-11-29
 ---

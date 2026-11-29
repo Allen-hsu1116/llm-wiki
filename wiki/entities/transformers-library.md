@@ -4,7 +4,7 @@ type: entity
 tags: [library, open-source, tool, huggingface]
 prerequisites: [transformer, open-weights]
 sources: [raw/processed/2026-11/2026-11-28-transformers-v5-24-0.md, https://huggingface.co/docs/transformers, https://github.com/huggingface/transformers]
-watch: https://github.com/huggingface/transformers/releases.atom
+watch: https://pypi.org/pypi/transformers/json
 version: v5.24.0
 updated: 2026-11-28
 ---

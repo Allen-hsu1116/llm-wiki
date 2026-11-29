@@ -4,7 +4,7 @@ type: entity
 tags: [inference, local, open-source, tool, gguf]
 prerequisites: [inference, quantization]
 sources: [https://github.com/ggml-org/llama.cpp, https://en.wikipedia.org/wiki/Llama.cpp, https://github.com/ggml-org/llama.cpp/releases.atom]
-watch: https://github.com/ggml-org/llama.cpp/releases.atom
+watch: https://github.com/ggml-org/llama.cpp/releases
 version: b12835
 updated: 2026-11-28
 ---
