@@ -2,6 +2,23 @@
 
 > 最新紀錄在最上面。
 
+## 2026-11-29 — lint：每週品質檢查
+- **檢查結果**：62 頁（含 index／log／3 個 updates）——無斷鏈、無孤立頁面、frontmatter 欄位齊全、concept 頁七段結構齊全、index 與實際頁面一致、type 與目錄相符。
+- **分類檢查**：無誤開成獨立頁面的新聞事件，無需合併。
+- **過期檢查**：有 `watch:` 的 4 個 entity（vllm、llama-cpp、transformers-library、vllm-semantic-router）`updated` 皆在 30 天內；GitHub API 在本 session 仍被拒，未重查版本（維持原 version）。
+- **raw/seen.md**：最舊紀錄為 2026-11，無超過 90 天者，未刪除。
+- **修正**：把順序錯置的「2026-11-29 query」紀錄移到正確位置（最新在上）。
+- **深度檢查**：未發現缺必要段落的頁面；較短的公司／模型系列頁（thinking-machines-lab、z-ai、glm、openai、transformers-library）內容正確但偏精簡，本次未補強。
+- **待處理**：上述精簡頁可再補（需外部來源，Wikipedia 之外的官方資料）；llama.cpp 近週 release notes 因 API 被拒未瀏覽，`version: b12835` 可能落後；既有 ⚠️ 待確認（廠商自報數據、Llama 授權全文等）仍保留。
+
+## 2026-11-29 — query：使用者指定主題補充（本機 session）
+- **新增 concept**：[[decision-model]]（Jev 式決策模型：不生成文字、讀 next-token 機率、校準、名稱之爭）、[[llm-as-judge]]（評審模型的形式、校準、已知偏差）。
+- **新增 entity**：[[jev]]（TypeSafe AI）、[[vllm-semantic-router]]（含 Decision 3.0 家族與 d3-ultra；watch：semantic-router releases）。
+- **新增 topic**：[[llm-monitoring]]（輸出不固定時的監控：分層、trace、評估三層並用、pass@k／pass^k、離線與線上評估、漂移、工具）。
+- **新增 updates**：[[updates/2026-09]]、[[updates/2026-10]]（事後補登）。
+- **更新相關頁面連結**：benchmark、llm-agent、reasoning-models、safety-evaluations、vllm。
+- **待補**：TypeSafe 官方發布文未直接閱讀；MarkTechPost 報導 403 無法讀取；Jev Decision Index 的定義與方法；OTel GenAI 屬性名稱與穩定度；embedding drift 等漂移偵測方法的來源。
+
 ## 2026-11-28 — ingest：每日 fetch（第三輪）
 - **抓取 4 篇**：惡意 GGUF 模型（HN／malspark）、DRBench Pro（HF Papers，讀 HTML 前半）、「LLM agents work for their parent companies」（HN，觀點文）、DeepMind Mass Spec Skills for Antigravity。
 - **更新**：prompt-injection、open-weights、llama-cpp、benchmark、llm-agent、gemini、google-deepmind、updates/2026-11。未新增頁面。
@@ -15,14 +32,6 @@
 - **Watchlist**：vLLM 僅 v0.34.1rc0（略過）；transformers 僅 v5.24.1（patch，略過）；llama.cpp 僅 b 編號連續建置（略過）；semantic-router 最新 v0.4.0（2026-09-27，頁面已涵蓋，無新 minor）。
 - **來源狀況**：全部可連線，但 curl 抓 GitHub（trending、atom）回 403，改用 WebFetch 成功；HN Algolia 以 curl 帶 numericFilters 回 400，未取得；Meta AI Blog 與 Qwen、Mistral 無新近項目；Karpathy bearblog feed 404（karpathy.github.io 未測）。HF Trending 多為已知 Inkling 2 Mini 衍生版，未收。GitHub Trending 多為 agent skill 合集，未建 entity。
 - **待補**：AlphaGenome 2、Latent Space 週報（Riemann Hypothesis 證明等）未收；論文僅讀摘要。
-
-## 2026-11-29 — query：使用者指定主題補充（本機 session）
-- **新增 concept**：[[decision-model]]（Jev 式決策模型：不生成文字、讀 next-token 機率、校準、名稱之爭）、[[llm-as-judge]]（評審模型的形式、校準、已知偏差）。
-- **新增 entity**：[[jev]]（TypeSafe AI）、[[vllm-semantic-router]]（含 Decision 3.0 家族與 d3-ultra；watch：semantic-router releases）。
-- **新增 topic**：[[llm-monitoring]]（輸出不固定時的監控：分層、trace、評估三層並用、pass@k／pass^k、離線與線上評估、漂移、工具）。
-- **新增 updates**：[[updates/2026-09]]、[[updates/2026-10]]（事後補登）。
-- **更新相關頁面連結**：benchmark、llm-agent、reasoning-models、safety-evaluations、vllm。
-- **待補**：TypeSafe 官方發布文未直接閱讀；MarkTechPost 報導 403 無法讀取；Jev Decision Index 的定義與方法；OTel GenAI 屬性名稱與穩定度；embedding drift 等漂移偵測方法的來源。
 
 ## 2026-11-28 — rules: bootstrap pass 2（第二輪補強，網路已開放）
 - **補上官方來源**：transformer-circuits.pub（residual stream 定義，hidden-state）、jalammar.github.io（Illustrated Transformer，transformer／attention）、modelcontextprotocol.io（MCP 介紹與 2026-07-28 架構文件）、platform.claude.com 與 developers.openai.com（tool use／function calling，tool-use）、opensource.org（OSI 定義 v1.0，open-weights）、Anthropic／OpenAI／Google 官方公告（早期版本日期）、Claude 模型總覽（context-window、claude-models）、vLLM v0.34.0 release notes（quantization）、Hugging Face 模型卡（GLM-4.5 授權）。
