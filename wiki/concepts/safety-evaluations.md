@@ -4,7 +4,7 @@ type: concept
 tags: [safety, evaluation, anthropic]
 prerequisites: [benchmark, llm-agent, hallucination]
 sources: [raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, https://inspect.aisi.org.uk, https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect]
-updated: 2026-11-28
+updated: 2026-11-30
 ---
 
 # Safety Evaluations（安全評測）
@@ -37,6 +37,7 @@ updated: 2026-11-28
 
 ## 實例
 - 2026-11-13 — Anthropic 發表此指南；其發布的 Fable 5.2 安全數據（如誤擋合法請求比 5.1 少約 55%）多屬自評（見 [[claude-models]]）。
+- 2026-11-30 — Anthropic（Dario Amodei）與 OpenAI 同日發表治理主張：Anthropic 提議對前沿模型做強制測試與稽核、嵌入式評估員，並對遞迴自我改進設 60–90 天速限；OpenAI 提議以「可監控性」等指標設定能力門檻（見 [[anthropic]]、[[openai]]；皆為自報立場）。
 - 2026-11-20 — OpenAI 以自適應紅隊量測對蒸餾的防禦（見 [[adversarial-distillation]]、[[gpt]]）。
 
 ## 相關頁面
@@ -48,3 +49,4 @@ updated: 2026-11-28
 - raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md
 - https://inspect.aisi.org.uk
 - https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect
+- https://darioamodei.com/post/we-must-pace-the-frontier-part-2、https://openai.com/index/people-must-remain-in-control-of-the-future

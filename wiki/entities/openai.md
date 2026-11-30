@@ -4,7 +4,7 @@ type: entity
 tags: [company, openai, gpt]
 prerequisites: [pretraining, reasoning-models]
 sources: [https://en.wikipedia.org/wiki/OpenAI, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, https://openai.com/index/new-tools-for-building-agents/]
-updated: 2026-11-28
+updated: 2026-11-30
 ---
 
 # OpenAI
@@ -19,6 +19,7 @@ OpenAI 是總部在舊金山的 AI 公司，2015 年 12 月以非營利組織成
 - **安全與防禦**：對抗式蒸餾防禦（[[adversarial-distillation]]）。
 
 ## 時間軸
+- 2026-11-30 — 發表〈People must remain in control of the future〉：提出相對人類智慧的可演進能力上限，與越過能力門檻前須證明安全措施的原則；稱 9 月曾暫停訓練與評估最強模型，並將公開內部「perplexity」智慧指標進展（自報；[[safety-evaluations]]）。⚠️ 該指標的定義待確認。
 - 2026-11-24 — 報告 GPT-6 系列的蛋白質設計能力（[[gpt]]）。
 - 2026-11-20 — 說明對抗式蒸餾防禦（[[adversarial-distillation]]）。
 - 2025-03-11 — Responses API 與內建工具。
@@ -37,3 +38,4 @@ OpenAI 是總部在舊金山的 AI 公司，2015 年 12 月以非營利組織成
 - https://openai.com/index/openai-api/
 - https://openai.com/index/gpt-4-research/
 - https://openai.com/index/new-tools-for-building-agents/
+- https://openai.com/index/people-must-remain-in-control-of-the-future

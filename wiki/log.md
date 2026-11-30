@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-11-30 — ingest：每日 fetch
+- **抓取 4 篇**：Pace the Frontier Part 2（HN）、OpenAI People must remain in control（OpenAI）、weights-as-code（HN）、LightDecision-1（HF Papers，arXiv HTML 前 100k 字）。DoorDash 文章 WebFetch 403 未收。
+- **新增頁面**：無。**更新**：anthropic、openai、safety-evaluations、decision-model、jev、pretraining、lora、gemini、llama-cpp（b12870）、updates/2026-11。
+- **Watchlist**：vLLM 最新 0.34.0（無變化）；transformers 5.24.1（patch，略過）；llama.cpp b12870（僅更新 build 與小記）；vllm-sr 本輪未見新版（沿用 0.4.0）。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則：LightDecision-1） |
+| Anthropic News | 無新項目 |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | ok（1 則） |
+| Google DeepMind Blog | 無新項目 |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF API，最新 V4.1-Flash-1017） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新項目 |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目（11-30 為談話彙整，skipped 未列） |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目（483 未收，skipped） |
+| Latent Space | 無新項目（未收） |
+| Hacker News | ok（2 則：Pace the Frontier、weights-as-code） |
+| GitHub Trending | 部分失敗（curl 403，WebFetch 成功；項目皆為已 seen 的 superpowers／CLI-Anything／minimind 或 skills 類，未收） |
+| Hugging Face Trending | 無新項目 |
+- **待補**：DoorDash LLM 搜尋成本降 98%（403）；DMTP、Import AI 483、Firecrawl 等未收。
+
 ## 2026-11-29 — ingest：每日 fetch
 - **抓取 3 篇**：TrojanMaxxing（HN，arXiv HTML 全文）、What a Forecasting Leaderboard Can Establish（HF Papers，全文）、MiniMind（GitHub Trending，README）。
 - **新增 entity**：[[minimind]]。**更新**：open-weights、prompt-injection、quantization、benchmark、llama-cpp（b12849）、updates/2026-11、index。

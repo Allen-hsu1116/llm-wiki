@@ -4,7 +4,7 @@ type: concept
 tags: [training, peft, efficiency]
 prerequisites: [fine-tuning, parameters]
 sources: [https://arxiv.org/abs/2106.09685, https://arxiv.org/abs/2305.14314, https://huggingface.co/docs/peft/index]
-updated: 2026-11-28
+updated: 2026-11-30
 ---
 
 # 低秩適配 (LoRA)
@@ -44,6 +44,7 @@ y = x @ W + (alpha / r) * (x @ A) @ B   # W 凍結；A、B 可訓練
 ## 實例
 - 2021-06 原始論文：以 GPT-3 175B 驗證。arXiv 2106.09685。
 - 2023-05 QLoRA 論文：單卡微調 65B。arXiv 2305.14314。
+- 2026-11-30 — 「weights as code」預印本比較：連續 10,000 次事實編輯，外掛編輯層回憶 99.9%，而 fine-tuning／LoRA 最多 36.3% 且 perplexity 飆破 1,000（作者自報，見 [[pretraining]]）。
 - Hugging Face PEFT 函式庫把 LoRA 等方法做成標準工具，與 [[transformers-library]] 整合。
 
 ## 相關頁面
@@ -53,3 +54,4 @@ y = x @ W + (alpha / r) * (x @ A) @ B   # W 凍結；A、B 可訓練
 - https://arxiv.org/abs/2106.09685 （LoRA）
 - https://arxiv.org/abs/2305.14314 （QLoRA）
 - https://huggingface.co/docs/peft/index （PEFT 文件）
+- https://weights-as-code.pages.dev/

@@ -4,7 +4,7 @@ type: concept
 tags: [decision-model, classification, routing, calibration, system-one]
 prerequisites: [token, inference, prompting]
 sources: [https://simonwillison.net/2026/Sep/21/jev/, https://www.techtarget.com/it-infrastructure/news/366650696/Jev-decision-model-touted-as-quicker-cheaper-LLM-alternative, https://arxiv.org/abs/2610.02076, https://github.com/nokia-applied-research/AnyJev, https://huggingface.co/vllm-sr/d3-ultra]
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 決策模型 (Decision Model)
@@ -93,6 +93,7 @@ LLM 每一步都會對所有 token 算出一個機率分布（見 [[token]]）�
 - 2026-10-01 — 論文〈LLM-as-Jev〉提出用現成 LLM 做決策模型的訓練免費讀法。
 - 2026-10 — Nokia 開源 AnyJev，可把任何 LLM 變成 Jev 式決策模型（Apache-2.0）。
 - 2026-10-26 — [[vllm-semantic-router]] 發布 d3-ultra（26B 多模態決策模型，Apache-2.0），用於模型路由與 agent 動作判斷。
+- 2026-11-27 — 論文 LightDecision-1（arXiv:2611.37375）：4B／27B 開放詞彙多模態決策模型（Qwen3.5 骨幹）；選項各自成一條分支、以 set-attention（對集合做注意力，不依賴順序）互相比較，單次前向輸出全部選項機率，並以校準導向 RL（RLCD）訓練；選項輪轉下零翻轉，訓練最多 77 選項、測試可達 305（自報）。
 - 研究 JevAct（arXiv:2610.38620）用開源 Jev 式模型 Kev，在 [[llm-agent]] 執行動作前先判斷該動作是否安全，相當於「決策閘門」。
 
 ## 相關頁面
@@ -106,3 +107,4 @@ LLM 每一步都會對所有 token 算出一個機率分布（見 [[token]]）�
 - https://huggingface.co/vllm-sr/d3-ultra
 - https://arxiv.org/abs/2610.14404（DICE；僅見標題與摘要）
 - https://arxiv.org/abs/2610.38620（JevAct；僅見標題與摘要）
+- https://arxiv.org/abs/2611.37375（LightDecision-1）

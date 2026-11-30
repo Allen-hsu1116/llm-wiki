@@ -60,3 +60,12 @@
 - 2026-11-29 | skipped | https://github.com/obra/superpowers
 - 2026-11-29 | skipped | https://www.kimi.ai/news/kimi-for-science-program
 - 2026-11-29 | skipped | https://ailately.com/articles/chip-smuggling-route-to-china
+- 2026-11-30 | taken | https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+- 2026-11-30 | taken | https://openai.com/index/people-must-remain-in-control-of-the-future
+- 2026-11-30 | taken | https://weights-as-code.pages.dev/
+- 2026-11-30 | taken | https://arxiv.org/abs/2611.37375
+- 2026-11-30 | skipped | https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/
+- 2026-11-30 | skipped | https://arxiv.org/abs/2611.36826
+- 2026-11-30 | skipped | https://arxiv.org/abs/2611.37561
+- 2026-11-30 | skipped | https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/
+- 2026-11-30 | skipped | https://www.crowdgpt.net/

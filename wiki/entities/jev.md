@@ -4,7 +4,7 @@ type: entity
 tags: [decision-model, system-one, typesafe-ai, api]
 prerequisites: [decision-model]
 sources: [https://simonwillison.net/2026/Sep/21/jev/, https://www.techtarget.com/it-infrastructure/news/366650696/Jev-decision-model-touted-as-quicker-cheaper-LLM-alternative, https://huggingface.co/vllm-sr/d3-ultra]
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Jev（TypeSafe AI）
@@ -27,6 +27,7 @@ TypeSafe AI 於 2026-09-15 結束隱身期，同日發布 Jev。創辦人 Diogo 
 - 建議架構：決策和路由交給 Jev，文字生成才交給 LLM。
 
 ## 時間軸
+- 2026-11-27 — 相關研究 LightDecision-1 沿用 Jev 生態的 OpenJevData-140K 訓練資料，推出多模態決策模型（見 [[decision-model]]）。
 - 2026-10 — 開源與研究跟進：論文〈LLM-as-Jev〉主張現成 LLM 就能做 Jev 式決策；Nokia 開源 AnyJev；[[vllm-semantic-router]] 的 d3-ultra 在自家評測 SR-Text 上以 87.2 對 Jev 1.14 的 73.1 勝出（d3 團隊自報，測試集未公開）。
 - 2026-09-22 — Vercel AI Gateway 免費提供 Jev 至 9/25；Vercel 自報 24 小時內 13% 的付費 Gateway 用戶用過。
 - 2026-09-21 — Simon Willison 撰文介紹，採用「decision models」一詞；社群出現 Kev（以 Qwen 3.5 0.8B／4B／9B 重現的開源權重版）等專案。
@@ -43,3 +44,4 @@ TypeSafe AI 於 2026-09-15 結束隱身期，同日發布 Jev。創辦人 Diogo 
 - https://simonwillison.net/2026/Sep/21/jev/
 - https://www.techtarget.com/it-infrastructure/news/366650696/Jev-decision-model-touted-as-quicker-cheaper-LLM-alternative
 - https://huggingface.co/vllm-sr/d3-ultra
+- https://arxiv.org/abs/2611.37375
