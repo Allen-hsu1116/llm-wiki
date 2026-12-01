@@ -6,7 +6,7 @@ prerequisites: [inference, quantization]
 sources: [https://github.com/ggml-org/llama.cpp, https://en.wikipedia.org/wiki/Llama.cpp, https://github.com/ggml-org/llama.cpp/releases.atom]
 watch: https://github.com/ggml-org/llama.cpp/releases
 version: b12870
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # llama.cpp
@@ -21,6 +21,7 @@ llama.cpp 是以純 C/C++ 寫成、幾乎無外部依賴的開源 LLM 推論（[
 - 常搭配 [[open-weights]] 模型使用。
 
 ## 時間軸
+- 2026-11-24 — 社群量化模型 Ternary Bonsai 2.5 27B 的 Q2_0 格式可在 b11556 起的原版 llama.cpp 執行（舊版會無聲輸出錯誤結果），另兩種三值格式需 PrismML fork（見 [[quantization]]）。
 > 版本號格式為建置編號 `bNNNN`（每次合併產生一個），無 major／minor 之分；本頁只在出現重要新模型或功能支援時更新。
 - 2026-11-30 — 最新為 b12870；b12855 起 server 的 Anthropic `/v1/messages` 回應加入 timings，b12868 Vulkan 卷積加速（自報最高 1.81×），b12870 Hexagon（高通 NPU）矩陣乘法改進。
 - 2026-11-26 — 資安研究：5 個惡意 GGUF 模型在 Hugging Face 被發現；手法為毒化內嵌 chat template 與在檔尾夾帶可執行檔（GGUF 載入器忽略資料區之後的內容，safetensors 則會檢查大小）。作者釋出 MIT 授權的 gguf-radar 掃描工具。建議明確載入審過的模板、把模型建議的指令視為不可信（[[prompt-injection]]、[[open-weights]]）。

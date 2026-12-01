@@ -4,7 +4,7 @@ type: entity
 tags: [anthropic, model-family, claude]
 prerequisites: [llm-agent, context-window, benchmark]
 sources: [https://platform.claude.com/docs/en/about-claude/models/overview, https://www.anthropic.com/news/introducing-claude, https://www.anthropic.com/news/claude-4, https://www.anthropic.com/news/claude-opus-4-5, raw/processed/2026-11/2026-11-28-claude-fable-mythos-5-2.md, raw/processed/2026-11/2026-11-28-components-of-agent-memory.md, raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://en.wikipedia.org/wiki/Claude_(language_model), https://aireleasetracker.com/md/company/anthropic]
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # Claude（Anthropic 模型系列）
@@ -22,6 +22,7 @@ Claude 是 [[anthropic]] 開發的大型語言模型（LLM，能讀寫文字與�
 - **評測方法**：Anthropic 公開整理安全評測實務，見 [[safety-evaluations]]。
 
 ## 時間軸
+- 2026-12-01 — 第三方（Requesty）分析 30 天 coding agent 流量：Claude 預設 5 分鐘 prompt cache 使帳單 23.1% 用於重建過期快取（GPT 為 9.3%）；1 小時 TTL 與 keep-alive 為緩解手段（廠商自家數據，見 [[kv-cache]]）。
 - 2026-11-09 — **Fable 5.2 / Mythos 5.2**（官方模型總覽核對：價格 $8／$40、1M token 視窗、最大輸出 128K、API ID `claude-fable-5-2`；現行 Opus 5.5 為 $4／$20、Sonnet 5.5 為 $2／$10、Haiku 5.5 起價 $0.10／$0.50，皆 1M 視窗，Mythos 為限量供應）：兩者共用底層模型。定價 $8／$40（每百萬輸入／輸出 [[token]]）；fast mode $16／$80、最高 2.5 倍生成速度；輸出速度較 Fable 5.1 快最多 30%；API ID `claude-fable-5-2`。廠商自報基準（見 [[benchmark]]）：FrontierCode 2.0 49.1%（Fable 5.1 為 32.4%、Opus 5.5 為 45.5%）、OSWorld 2.1 89.3%（電腦操作任務）、Humanity's Last Exam（含工具）74.2%；Mythos 5.2 的 CVE Rediscovery 89.6%。Anthropic 建議一般日常程式與知識工作先用 Opus 5.5。Simon Willison 推測它可能是第四次能力躍進，但自述尚不確定。
 - 2026-11-06 — 發表 agent 記憶研究：Fable 5 只存「畫面看不到的資訊」，在 Pokémon Red 得 4 徽章，Sonnet 3.7 存 413 個檔案僅 1 徽章（見 [[agent-memory]]）。
 - 2026-11-13 — 發表建構強健安全評測的實務文章（見 [[safety-evaluations]]）。

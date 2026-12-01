@@ -4,7 +4,7 @@ type: entity
 tags: [google-deepmind, model-family, gemini]
 prerequisites: [llm-agent, multimodal]
 sources: [raw/processed/2026-11/2026-11-28-gemini-quantum-agents.md, https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/, https://ai.google.dev/gemini-api/docs/changelog, https://blog.google/intl/en-mena/company-news/technology/gemini-4-argon-our-next-era-of-frontier-intelligence/, https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/, https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/, https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/, https://blog.google/technology/ai/google-gemini-ai/, https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/, https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/]
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Gemini（Google DeepMind 模型系列）
@@ -27,6 +27,7 @@ Gemini 是 Google（主要由 Google DeepMind 團隊）開發的大型語言模�
 - 早期世代主打長 [[context-window]] 與 [[mixture-of-experts]] 架構（Gemini 1.5 Pro，2024-02，第三方整理）。
 
 ## 時間軸
+- 2026-12-01 — DeepMind 的開源 CellGemma（基於 Gemma 4 E4B，非 Gemini 本體）發表，把基因當 token、預測細胞對治療的反應；詳見 [[google-deepmind]]。
 - 2026-11-30 — 一份獨立預印本稱其「weights as code」模型的查表編譯程式由 Gemini 4 Neon 設計（作者說法，見 [[pretraining]]）。
 - 2026-11-24 — DeepMind 發表 Mass Spec Skills for Google Antigravity：Gemini agent 搭配質譜工具 skills，在 100 個化合物測試達約 97% 準確率，輕量的 Gemini 3.8 Flash 與前沿型號相當（自報；[[llm-agent]]）。
 - 2026-11-10 — Gemini Carbon 驅動的 agent 用於 AlphaProof Code，撰寫 Signal 協定的 Lean 證明（[[formal-verification]]）。

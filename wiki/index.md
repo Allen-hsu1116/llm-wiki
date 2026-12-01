@@ -78,7 +78,7 @@
 ### 工具與函式庫
 - [[vllm]] — 開源 LLM 推論服務引擎（v0.34.0）
 - [[llama-cpp]] — 純 C/C++ 的本機推論函式庫與 GGUF 格式
-- [[transformers-library]] — Hugging Face Transformers（v5.24.0）
+- [[transformers-library]] — Hugging Face Transformers（v5.25.0）
 - [[minimind]] — 從零訓練 64M 參數 LLM 的教學專案（GitHub Trending）
 - [[vllm-semantic-router]] — vLLM 生態的智慧路由層與 Decision 3.0 決策模型（含 d3-ultra）
 
@@ -87,6 +87,7 @@
 
 ## Updates
 
+- [[updates/2026-12|2026-12]] — 2026 年 12 月新聞與發布紀錄
 - [[updates/2026-11|2026-11]] — 2026 年 11 月新聞與發布紀錄
 - [[updates/2026-10|2026-10]] — 2026 年 10 月（事後補登：d3-ultra、AnyJev、LLM-as-Jev）
 - [[updates/2026-09|2026-09]] — 2026 年 9 月（事後補登：Jev 發布）

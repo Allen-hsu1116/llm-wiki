@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-01 — ingest：每日 fetch
+- **抓取 5 篇**：CellGemma（HN／DeepMind）、OpenAI×AWS re:Invent（OpenAI）、Claude 5 分鐘 prompt cache 成本（HN）、Ternary Bonsai 2.5 27B（HF Trending）、When Does Temporal Grounding Help Video Reasoning?（HF Papers，arXiv HTML 前 10 萬字）。
+- **新增頁面**：[[updates/2026-12]]。**更新**：google-deepmind、gemini、openai、gpt、claude-models、kv-cache、quantization、multimodal、transformers-library（v5.25.0）、llama-cpp、index。
+- **Watchlist**：transformers 5.24.0→**5.25.0**（minor，已更新）；vLLM 最新 0.34.0（無變化）；llama.cpp 本輪僅記 Ternary Bonsai 相容性小記（未更新 build）；vllm-sr 本輪未檢查新版（沿用 0.4.0）。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則：Temporal Grounding；Semantic Forcing 未收） |
+| Anthropic News | 無新項目（最新 11-20） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | ok（1 則：AWS） |
+| Google DeepMind Blog | 無新項目（RSS 解析為空；CellGemma 經 HN 取得） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF API，最新 V4.1-Flash-1017） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新項目（ty 1.0、AT Protocol 等非 AI 主題） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目（11-30 談話彙整未收） |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目（483 已 seen） |
+| Latent Space | 無新項目（Gemini 4 podcast 未收） |
+| Hacker News | ok（2 則：CellGemma、prompt cache） |
+| GitHub Trending | 失敗（curl 403；本輪未改用 WebFetch 補查） |
+| Hugging Face Trending | ok（1 則：Ternary Bonsai） |
+- **待補**：GitHub Trending 改用 WebFetch；Latent Space Gemini 4 訪談、Semantic Forcing 論文、Hetzner Inference API 未收。
+
 ## 2026-11-30 — ingest：每日 fetch
 - **抓取 4 篇**：Pace the Frontier Part 2（HN）、OpenAI People must remain in control（OpenAI）、weights-as-code（HN）、LightDecision-1（HF Papers，arXiv HTML 前 100k 字）。DoorDash 文章 WebFetch 403 未收。
 - **新增頁面**：無。**更新**：anthropic、openai、safety-evaluations、decision-model、jev、pretraining、lora、gemini、llama-cpp（b12870）、updates/2026-11。

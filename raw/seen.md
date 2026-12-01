@@ -69,3 +69,13 @@
 - 2026-11-30 | skipped | https://arxiv.org/abs/2611.37561
 - 2026-11-30 | skipped | https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/
 - 2026-11-30 | skipped | https://www.crowdgpt.net/
+- 2026-12-01 | taken | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+- 2026-12-01 | taken | https://openai.com/index/openai-aws-reinvent-2026
+- 2026-12-01 | taken | https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+- 2026-12-01 | taken | https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+- 2026-12-01 | taken | https://arxiv.org/abs/2611.37452
+- 2026-12-01 | skipped | https://www.hetzner.com/ai/inference-api/
+- 2026-12-01 | skipped | https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html
+- 2026-12-01 | skipped | https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html
+- 2026-12-01 | skipped | https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_s
+- 2026-12-01 | skipped | https://arxiv.org/abs/2611.41909

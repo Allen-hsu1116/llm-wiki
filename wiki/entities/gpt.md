@@ -4,7 +4,7 @@ type: entity
 tags: [openai, model-family, gpt]
 prerequisites: [pretraining, reasoning-models]
 sources: [https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md, raw/processed/2026-11/2026-11-28-adversarial-distillation.md, raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html]
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # GPT（OpenAI 模型系列）
@@ -18,6 +18,7 @@ GPT（Generative Pre-trained Transformer）是 [[openai]] 的大型語言模型�
 - 在 Willison 的分類中屬於「Fable class」之一（GPT-6 Astra），見 [[llm-capability-inflection-points]]。
 
 ## 時間軸
+- 2026-12-01 — GPT-6 資安變體（Cyber、Sol、Luna）上架 Amazon Bedrock，GPT-6.2 Cyber 即將跟進；見 [[openai]]。另：Requesty 分析稱 GPT 的 30 分鐘最短 prompt cache 讓暫停成本遠低於 Claude 的 5 分鐘預設（見 [[kv-cache]]）。
 - 2026-11-24 — **蛋白質設計能力報告**：
   - 濕實驗（夥伴 Onava）：322 個 minibinder（小型結合蛋白）中 35 個（10.9%）結合目標，五個目標皆有命中；未發表形狀的新序列 14/107（13.1%）。
   - 抗體 loop 重設計：IL-4Rα 128/182（70%）、治療性抗體片段 179/272（66%）結合。

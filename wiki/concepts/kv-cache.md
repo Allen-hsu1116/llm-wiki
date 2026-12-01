@@ -4,7 +4,7 @@ type: concept
 tags: [inference, memory, attention, vllm]
 prerequisites: [attention, token, inference]
 sources: [https://arxiv.org/abs/2309.06180, https://huggingface.co/docs/transformers/main/en/kv_cache, https://huggingface.co/blog/optimize-llm, https://arxiv.org/abs/1706.03762]
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # KV 快取 (KV Cache)
@@ -68,6 +68,7 @@ while not done:                  # decode：每步只新增一筆
 - 2023-09：PagedAttention／vLLM 發表，成為開源推論引擎主流（[[vllm]]）。
 - 2026-11-18：vLLM v0.34.0 block size 16→64、extensible KV cache 預設啟用（[[vllm]]）。
 - 2026-11-21：transformers v5.24.0 把 `past_key_values`、`cache_params` 更名為 `cache`，舊名仍可用但有 deprecation 警告（[[transformers-library]]）。
+- 2026-12-01：**prompt caching 的成本實測**——API 層的 prompt cache 把相同前綴的 KV cache 留存供後續請求便宜讀取（讀 0.05×、寫 1.25× 輸入價），但有存活時間（TTL）。Requesty 分析 coding agent 流量：Claude 預設 5 分鐘，使 23.1% 的帳單用於重建過期快取；GPT 最短 30 分鐘則為 9.3%。休息 8 分鐘的 210k token Opus session，下一輪由約 $0.04 讀取變成約 $1.05 寫入。緩解：每約 4.5 分鐘 keep-alive、改用 1 小時 TTL（寫入 2.0×）。（廠商自家數據；見 [[claude-models]]、[[gpt]]）
 
 ## 相關頁面
 [[inference]]、[[attention]]、[[context-window]]、[[quantization]]、[[vllm]]、[[llama-cpp]]、[[agent-memory]]
@@ -79,3 +80,4 @@ while not done:                  # decode：每步只新增一筆
 - https://arxiv.org/abs/1706.03762
 - raw/processed/2026-11/2026-11-28-vllm-v0-34-0.md
 - raw/processed/2026-11/2026-11-28-transformers-v5-24-0.md
+- https://www.requesty.ai/blog/claude-5-minute-prompt-cache

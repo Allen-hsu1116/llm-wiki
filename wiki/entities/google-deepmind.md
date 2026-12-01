@@ -4,7 +4,7 @@ type: entity
 tags: [company, google, deepmind, gemini]
 prerequisites: [multimodal, reinforcement-learning]
 sources: [https://deepmind.google/blog/introducing-alphaproof-code/, https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/, https://en.wikipedia.org/wiki/Google_DeepMind, https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/]
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # Google DeepMind
@@ -18,6 +18,7 @@ Google DeepMind 是 Google 旗下的 AI 研究與產品團隊。DeepMind 於 201
 - 與 Google Quantum AI 等團隊合作做 AI for science。
 
 ## 時間軸
+- 2026-12-01 — 發表 **CellGemma**：以 Gemma 4 E4B 架構、Apache 2.0 開放的細胞反應預測模型，訓練於 5.64 億個細胞狀態，可預測藥物／cytokine／CRISPR 擾動；在 GPNMB 的 CAR T 概念驗證中，預測藥物於甲狀腺癌細胞株增加標靶表現（自報，單一癌種）。
 - 2026-11-24 — Mass Spec Skills for Google Antigravity：用 agent 工作流程註解質譜「暗物質」，並提供 1 萬名科學家六個月最高用量方案（[[gemini]]、[[llm-agent]]）。
 - 2026-11-18 — Genie 4 於 Project Genie 推出：互動世界模型，首度加入即時原生音訊，限 Google AI Ultra 訂閱者（[[multimodal]]）。
 - 2026-11-10 — AlphaProof Code：以 Lean 驗證 Signal 協定實作（[[formal-verification]]）。
@@ -35,3 +36,4 @@ Google DeepMind 是 Google 旗下的 AI 研究與產品團隊。DeepMind 於 201
 - https://en.wikipedia.org/wiki/Google_DeepMind
 - https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
 - https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/
+- https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
