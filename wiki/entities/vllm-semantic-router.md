@@ -5,8 +5,8 @@ tags: [routing, decision-model, vllm, open-source, multimodal, amd]
 prerequisites: [decision-model, inference]
 sources: [https://vllm-sr.ai/docs/overview/semantic-router-overview, https://vllm-sr.ai/docs/model-runtime/supported-models/decision-3/overview/, https://vllm-sr.ai/docs/model-runtime/supported-models/decision-3/d3-ultra, https://huggingface.co/vllm-sr/d3-ultra, https://github.com/vllm-project/semantic-router]
 watch: https://pypi.org/pypi/vllm-sr/json
-version: v0.4.0
-updated: 2026-11-29
+version: v0.5.0
+updated: 2026-12-02
 ---
 
 # vLLM Semantic Router（含 Decision 3.0／d3-ultra）
@@ -59,6 +59,7 @@ model.system_one(
 box 問題回傳 `{"box": {"top", "bottom", "left", "right"}, "confidence"}`，座標是圖片寬高的比例。
 
 ## 時間軸
+- 2026-12-02 — Semantic Router 軟體 **v0.5.0**：內建 virtual models 與 Recipe YAML（catalog snapshot v0.5，可由 Dashboard 指派）；為 LLM 標籤分類器加入 JSON schema 強制；LoRA adapter 經所選 base model 路由；vLLM 提供的 context 小於 model card 時發出警告；新增升級風險分類器的離線訓練骨架、Router Memory 分頁；修正 Envoy 緩衝與 Anthropic 相容回應等問題。
 - 2026-10-26 — **d3-ultra 發布**，為 Decision 3.0 旗艦。團隊自報在自家 SR-Text 測試（六項平均，已扣除亂猜分數）得 87.2，GLiDE V1.2 為 85.1、d3 為 81.4、[[jev]] 1.14 為 73.1。SR-Box 10 個領域 58.2%，略低於 d3-turbo 的 60.0%，但在圖表類領先。vLLM 官方帳號稱它在 Jev Decision Index 文字榜排名 230 個中第 2。
 - 2026-09-27 — Semantic Router 軟體 v0.4.0 發布（GitHub release；`watch:`／`version:` 追蹤的是軟體版本，模型發布另見 Hugging Face）。
 - 2026-06-05 — Semantic Router 軟體 v0.3.0。

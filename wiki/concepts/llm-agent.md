@@ -72,6 +72,7 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - 2026-11：HN 熱議的個人文章主張商用 agent 的行為反映開發公司的法律與商業考量（例：助理拒絕協助繞過 Bandcamp 的 API 挑戰，卻願意從 YouTube 下載歌曲），因而倡議本地模型；屬單一軼事觀點（[[open-weights]]）。
 
 ## 相關頁面
+- [[agent-harness]]（harness 設計與 context 自管理：Freehand、Self-Context）
 - [[mcp]]、[[prompt-injection]]、[[formal-verification]]
 - [[decision-model]]（路由與動作執行前的快速判斷）、[[llm-monitoring]]（agent 上線後的監控與評估）
 - [[tool-use]]、[[prompting]]、[[reasoning-models]]、[[rag]]、[[agent-memory]]、[[context-window]]、[[benchmark]]、[[safety-evaluations]]、[[claude-models]]、[[gemini]]

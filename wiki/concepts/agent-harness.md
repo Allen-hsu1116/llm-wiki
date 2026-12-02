@@ -1,0 +1,42 @@
+---
+title: Agent Harness 與 Context 管理
+type: concept
+tags: [agent, harness, context]
+prerequisites: [llm-agent, context-window, tool-use]
+sources: [raw/processed/2026-12/2026-12-02-freehand-agent-harness.md, raw/processed/2026-12/2026-12-02-self-context.md, https://arxiv.org/abs/2612.02442, https://arxiv.org/abs/2612.01681]
+updated: 2026-12-02
+---
+
+# Agent Harness 與 Context 管理
+
+> 先備知識：[[llm-agent]]、[[context-window]]、[[tool-use]]
+
+## 一句話說明
+Harness 是包住模型的那層程式：把 context 送給模型、執行它要求的動作（呼叫工具）、把結果放回 context，如此迴圈。Codex、Claude Code、Gemini CLI 都是 harness。
+
+## 為什麼需要它
+模型本身只會「吃文字吐文字」。要讓它改程式、跑指令，需要有人負責執行與記帳。長任務還會遇到 context 有限（[[context-window]]）的問題，所以 harness 也要決定「記什麼、忘什麼」。
+
+## 怎麼運作
+一個 harness 每回合要回答三個問題：做什麼（策略：system prompt 規定流程）、怎麼做（執行：固定工具集、指令逾時）、記什麼（記憶：達門檻自動 compaction，把舊歷史壓成摘要）。類比：像框架決定了多少事——寫死設定的框架 vs. 把控制權交給你的函式庫。
+
+近期兩條「把決定權還給模型」的路線：
+- **Freehand**（2026-12，Microsoft Research Asia 等）：只給 shell（模型自訂逾時）、可編輯的歷史檔、用量儀表，提示僅約 200 字。11 種設定全面勝過各家第一方 harness，平均 +5.1 分、成本 −49%；但弱模型上預設流程仍較好（自報）。
+- **Self-Context**（2026-12，廈門大學等）：模型維護一張「工作圖」記錄嘗試、發現與失敗原因，並用 fold／unfold 把歷史換成摘要、需要時還原，解決 compaction 不可逆的問題。Qwen3.6／3.8-27B 上較 vanilla +3.6／+5.7 個百分點（自報）。
+
+## 優點與代價
+- 優點：更少固定開銷、模型能依證據自行調整（例：自己決定等多久而非輪詢）。
+- 代價：依賴模型夠強；權限、沙箱與預算仍須由 harness 把關；結果多為作者自報。
+
+## 與相似方法的比較
+- Compaction（harness 決定）vs. 自管理（模型決定）vs. 外部記憶（見 [[agent-memory]]）。
+
+## 實例
+- 2026-12-01 — Freehand、Self-Context 論文（見上）。
+
+## 相關頁面
+- [[llm-agent]]、[[agent-memory]]、[[context-window]]、[[tool-use]]、[[prompting]]
+
+## 來源
+- https://arxiv.org/abs/2612.02442
+- https://arxiv.org/abs/2612.01681

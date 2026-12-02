@@ -58,6 +58,7 @@
 - [[prompt-injection]] — 把惡意指令藏進模型讀到的內容
 - [[flash-attention]] — 精確且更省記憶體搬運的 attention 實作
 - [[decision-model]] — 不生成文字、直接回傳選項機率的決策模型（System One／Jev 式）
+- [[agent-harness]] — harness 與 context 自管理：Freehand、Self-Context
 - [[llm-as-judge]] — 用另一個 LLM 依 rubric 評分開放式輸出
 
 ## Entities
@@ -79,8 +80,9 @@
 - [[vllm]] — 開源 LLM 推論服務引擎（v0.34.0）
 - [[llama-cpp]] — 純 C/C++ 的本機推論函式庫與 GGUF 格式
 - [[transformers-library]] — Hugging Face Transformers（v5.25.0）
+- [[ergo]] — Amazon 首個開放權重模型（1.1T MoE，2026-12）
 - [[minimind]] — 從零訓練 64M 參數 LLM 的教學專案（GitHub Trending）
-- [[vllm-semantic-router]] — vLLM 生態的智慧路由層與 Decision 3.0 決策模型（含 d3-ultra）
+- [[vllm-semantic-router]] — vLLM 生態的智慧路由層與 Decision 3.0 決策模型（v0.5.0）
 
 ### 決策模型
 - [[jev]] — TypeSafe AI 的商用決策模型（2026-09）

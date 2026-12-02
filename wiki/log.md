@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-02 — ingest：每日 fetch
+- **抓取 4 篇**：Amazon Ergo（Latent Space AINews＋HF 模型頁）、OpenAI〈The demand for frontier intelligence〉、Freehand（HF Papers 140 upvotes，arXiv HTML）、Self-Context（HF Papers，arXiv HTML 僅讀前段）。
+- **新增頁面**：[[ergo]]、[[agent-harness]]。**更新**：openai、anthropic（格密碼學，二手來源已標 ⚠️）、llm-agent、mixture-of-experts、open-weights、vllm-semantic-router（v0.5.0）、updates/2026-12、index。
+- **Watchlist**：vllm-sr 0.4.0→**0.5.0**（minor，已更新）；vLLM 0.34.0（無變化）；transformers 5.25.1（patch，略過）；llama.cpp 本輪未檢查 build（週 Lint 處理）。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（2 則：Freehand、Self-Context） |
+| Anthropic News | 無新項目（列表最新 11-09 Fable/Mythos 5.2；格密碼學公告經 Latent Space 取得） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | ok（1 則：demand；Salesforce、dots 未收） |
+| Google DeepMind Blog | 無新項目（12-01 兩篇：CellGemma 已 seen，citation verification 未收） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF API，最新 V4.1-Flash-1017） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新項目（ty 1.0、Datasette 等非 AI 主題） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目（Ergo podcast 未收） |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | ok（1 則：Ergo AINews） |
+| Hacker News | 無新項目（Mythos GovCloud、同態加密 Llama 等未收） |
+| GitHub Trending | 失敗（curl 403；WebFetch 未再嘗試） |
+| Hugging Face Trending | ok（Ergo；與 Latent Space 合併為 1 則） |
+- **待補**：GitHub Trending 改用 WebFetch；Mythos GovCloud、Ai2 Olmicro、Nemotron 4 未收；Anthropic 格密碼學原始公告待補。
+
 ## 2026-12-01 — ingest：每日 fetch
 - **抓取 5 篇**：CellGemma（HN／DeepMind）、OpenAI×AWS re:Invent（OpenAI）、Claude 5 分鐘 prompt cache 成本（HN）、Ternary Bonsai 2.5 27B（HF Trending）、When Does Temporal Grounding Help Video Reasoning?（HF Papers，arXiv HTML 前 10 萬字）。
 - **新增頁面**：[[updates/2026-12]]。**更新**：google-deepmind、gemini、openai、gpt、claude-models、kv-cache、quantization、multimodal、transformers-library（v5.25.0）、llama-cpp、index。

@@ -79,3 +79,14 @@
 - 2026-12-01 | skipped | https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html
 - 2026-12-01 | skipped | https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_s
 - 2026-12-01 | skipped | https://arxiv.org/abs/2611.41909
+2026-12-02 | taken | https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/
+2026-12-02 | taken | https://openai.com/index/the-demand-for-frontier-intelligence
+2026-12-02 | taken | https://arxiv.org/abs/2612.02442
+2026-12-02 | taken | https://arxiv.org/abs/2612.01681
+2026-12-02 | skipped | https://openai.com/index/expanding-our-salesforce-partnership
+2026-12-02 | skipped | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+2026-12-02 | skipped | https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
+2026-12-02 | skipped | https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model
+2026-12-02 | skipped | https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/
+2026-12-02 | skipped | https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud
+2026-12-02 | skipped | https://bel.belfortlabs.com/

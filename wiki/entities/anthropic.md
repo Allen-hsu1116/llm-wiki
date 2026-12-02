@@ -19,6 +19,7 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 - **研究**：agent 記憶（[[agent-memory]]）、可解釋性（transformer circuits 系列，見 [[hidden-state]]）。
 
 ## 時間軸
+- 2026-12-01 — 發表四篇格密碼學理論論文（結果由未公開 Claude 模型找出）：一個量子演算法攻擊 Module-LWE（ML-KEM／ML-DSA 的基礎）漸近上較快，但僅在遠大於實際的金鑰尺寸成立，Anthropic 稱未發現實際威脅。> ⚠️ 待確認：僅見 Latent Space 二手轉述，未讀原始公告。
 - 2026-11-30 — Dario Amodei 發表〈We Must Pace the Frontier, Part 2〉：提出五項立法原則（風險評估、強制測試稽核、嵌入式評估員、對遞迴自我改進（AI 用來改進下一代 AI）設 60–90 天速限、為前沿定速）；Anthropic 自願實驗包含新模型訓練後 14 天內不用於能力研究、下一代模型預訓練由 11 月延至 1 月（至少六週）（自報；[[safety-evaluations]]）。
 - 2026-11-13 — 發表建構強健安全評測的實務指南（[[safety-evaluations]]）。
 - 2026-11-09 — 發布 Claude Fable 5.2 與 Mythos 5.2（[[claude-models]]）。
