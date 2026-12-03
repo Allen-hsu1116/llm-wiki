@@ -50,7 +50,7 @@
 - [[agent-memory]] — agent 跨 session 記憶與 dreaming 背景整理機制
 - [[linear-attention]] — 以固定大小遞迴狀態取代全注意力（DeltaNet 系列）
 - [[looped-transformer]] — 權重共享層重複執行的架構（GLM-5.4、Inkling 2 Mini、Dory）
-- [[safety-evaluations]] — 安全評測的設計、執行與報告實務
+- [[safety-evaluations]] — 安全評測的設計、執行與報告實務（含對齊測量）
 - [[adversarial-distillation]] — 未經授權蒸餾前沿模型的風險與 OpenAI 防禦
 - [[chain-of-thought]] — 先寫出推理步驟再回答
 - [[rlvr]] — 以可自動驗證的獎勵做強化學習
@@ -59,6 +59,7 @@
 - [[flash-attention]] — 精確且更省記憶體搬運的 attention 實作
 - [[decision-model]] — 不生成文字、直接回傳選項機率的決策模型（System One／Jev 式）
 - [[agent-harness]] — harness 與 context 自管理：Freehand、Self-Context
+- [[honeytoken]] — 誘餌資料兼拒絕字串：偵測並中止越界的 AI agent
 - [[llm-as-judge]] — 用另一個 LLM 依 rubric 評分開放式輸出
 
 ## Entities
@@ -67,6 +68,8 @@
 - [[anthropic]] — Claude 與 MCP 的開發公司
 - [[openai]] — GPT／ChatGPT 的開發公司
 - [[google-deepmind]] — Gemini 與 AlphaFold 的開發團隊
+- [[mistral]] — Mistral AI：開放權重模型、Forged 物理模型（Crashtral）、Voxtral
+- [[minimax]] — MiniMax：MiniMax-M4（2.74T MoE）
 - [[z-ai]] — GLM 系列開發者（智譜 AI）
 - [[thinking-machines-lab]] — Inkling 系列與 Tinker
 

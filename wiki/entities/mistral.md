@@ -1,0 +1,31 @@
+---
+title: Mistral AI
+type: entity
+tags: [company, mistral, open-weights, physics-model]
+prerequisites: [open-weights, transformer]
+sources: [raw/processed/2026-12/2026-12-03-mistral-crash-dynamics.md, https://mistral.ai/news]
+updated: 2026-12-03
+---
+
+# Mistral AI
+
+## 是什麼
+Mistral AI 是法國的 AI 公司，提供開放權重模型與雲端平台 Mistral Cloud。2026 年起也推出 Forged 系列「物理基礎模型」（以模擬資料預訓練、預測物理現象），以及語音模型 Voxtral。
+
+## 核心特色
+- **Forged 系列**：Timestral、Clipstral 與 Crashtral（Mistral Crash Dynamics）。Crashtral 是基於 [[transformer]]（Armadillo 架構）的整車碰撞預測模型：將數百萬節點的有限元素網格壓成數千個 token，4 萬+ 次模擬預訓練，29M／358M／1.5B 三種尺寸，呈現類似 LLM 的 [[scaling-laws]]；數秒出結果（傳統模擬需數小時至 24 小時）；可 [[fine-tuning]]（單張 H200 處理 3,000 萬節點）。
+- **平台**：Mistral Cloud 亦代管他家模型（如 [[glm]]）。
+- **語音**：Voxtral Transcribe 3（50+ 語言、即時轉錄與說話者分離）。
+
+## 時間軸
+- 2026-12-03 — 發表 Crashtral 早期預覽；開放權重預計 2027-01 上 Hugging Face（[[open-weights]]）；Stellantis 評估中（廠商自報）。
+- 2026-12-02 — GLM-5.4 於 Mistral Cloud day-zero 上架（1M context、圖片輸入）；另發表 watermark 技術 Keyrings／TextOrca 與內容真實性工具（僅見標題）。
+- 2026-12-01 — Voxtral Transcribe 3 技術深度文（僅見標題與摘要）。
+
+## 相關頁面
+[[open-weights]]、[[glm]]、[[z-ai]]、[[scaling-laws]]、[[updates/2026-12]]
+
+## 來源
+- raw/processed/2026-12/2026-12-03-mistral-crash-dynamics.md
+- https://mistral.ai/news/mistral-crash-dynamics/
+- https://mistral.ai/news

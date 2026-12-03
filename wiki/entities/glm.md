@@ -4,7 +4,7 @@ type: entity
 tags: [z-ai, model-family, glm, open-weights]
 prerequisites: [open-weights, looped-transformer]
 sources: [https://huggingface.co/zai-org/GLM-4.5, raw/processed/2026-11/2026-11-28-glm-5-4.md, https://docs.z.ai/guides/llm/glm-4.5, https://simonwillison.net/2025/Jul/28/glm-45/]
-updated: 2026-11-28
+updated: 2026-12-03
 ---
 
 # GLM（Z.ai 模型系列）
@@ -17,6 +17,7 @@ GLM 是 [[z-ai]]（前身為智譜 Zhipu AI）的大型語言模型系列。過�
 - **[[looped-transformer]]**：GLM-5.4 是 Z.ai 第一個採此設計的模型：一組權重共享的層重複執行，逐次精煉 [[hidden-state]]，不增加參數即可加深有效深度。
 
 ## 時間軸
+- 2026-12-02 — GLM-5.4 於 Mistral Cloud 上架（day zero），標示 1M-token context、圖片輸入（[[mistral]]）。
 - 2026-11-23 — **GLM-5.4**：首個 looped transformer。權重尚未公開，Z.ai 表示完成安全強化後會開源（無時程與授權細節）；目前僅經 Coding Plan 訂閱使用，與 Responses API 相容。來源文中無參數量與正式 [[benchmark]]。
 - 2025-07-28 — GLM-4.5 與 GLM-4.5-Air 以公開權重發布。
 

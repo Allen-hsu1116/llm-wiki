@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-03 — ingest：每日 fetch
+- **抓取 5 篇**：Anthropic honeytokens、OpenAI How we measure alignment、MiniMax-M4（HN）、Mistral Crash Dynamics、Anthropic 後量子密碼聯合聲明（原始公告，補上先前的待補項）。
+- **新增頁面**：[[honeytoken]]、[[minimax]]、[[mistral]]。**更新**：anthropic、openai、safety-evaluations、llm-agent、mixture-of-experts、open-weights、glm、updates/2026-12、index。
+- **Watchlist**：vLLM 0.34.0（無變化）；transformers 5.25.1（patch，略過）；vllm-sr 0.5.0（無變化）；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | 無新項目（EmbodiVerse 175 票為具身智慧基準，未收） |
+| Anthropic News | ok（1 則：PQC 聯合聲明） |
+| Anthropic Engineering | ok（1 則：honeytokens） |
+| OpenAI News | ok（1 則：alignment） |
+| Google DeepMind Blog | 無新項目 |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF API，最新 V4.1-Flash-1017） |
+| Mistral News | ok（1 則：Crash Dynamics） |
+| Simon Willison | 無新項目（Datasette 系列） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新項目（PQC AINews 以原始公告取代） |
+| Hacker News | ok（1 則：MiniMax-M4） |
+| GitHub Trending | ok（WebFetch，403 改走 WebFetch；無新收錄，minimind 已有） |
+| Hugging Face Trending | 無新項目 |
+- **待補**：Mistral Keyrings／TextOrca 水印文、Voxtral Transcribe 3 深度文、Anthropic 格密碼學論文原文、MiniMax-M4 技術報告。
+
 ## 2026-12-02 — ingest：每日 fetch
 - **抓取 4 篇**：Amazon Ergo（Latent Space AINews＋HF 模型頁）、OpenAI〈The demand for frontier intelligence〉、Freehand（HF Papers 140 upvotes，arXiv HTML）、Self-Context（HF Papers，arXiv HTML 僅讀前段）。
 - **新增頁面**：[[ergo]]、[[agent-harness]]。**更新**：openai、anthropic（格密碼學，二手來源已標 ⚠️）、llm-agent、mixture-of-experts、open-weights、vllm-semantic-router（v0.5.0）、updates/2026-12、index。

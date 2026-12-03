@@ -90,3 +90,14 @@
 2026-12-02 | skipped | https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/
 2026-12-02 | skipped | https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud
 2026-12-02 | skipped | https://bel.belfortlabs.com/
+2026-12-03 | taken | https://www.anthropic.com/research/honeytokens
+2026-12-03 | taken | https://openai.com/index/how-we-measure-alignment
+2026-12-03 | taken | https://github.com/MiniMax-AI/MiniMax-M4
+2026-12-03 | taken | https://mistral.ai/news/mistral-crash-dynamics/
+2026-12-03 | taken | https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+2026-12-03 | skipped | https://arxiv.org/abs/2612.04362
+2026-12-03 | skipped | https://www.anthropic.com/research/wellbeing-ai-use
+2026-12-03 | skipped | https://www.anthropic.com/research/finding-logic-bugs
+2026-12-03 | skipped | https://www.anthropic.com/research/2026-midterms
+2026-12-03 | skipped | https://ai-killchain.airwars.org
+2026-12-03 | skipped | https://github.com/cursor/plugins

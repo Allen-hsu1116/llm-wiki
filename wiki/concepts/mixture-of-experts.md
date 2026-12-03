@@ -61,6 +61,7 @@ y = sum(scores[i] * expert[i](x) for i in top)
 - [[looped-transformer]]：另一條路，反覆重用同一組參數增加運算深度，而非增加參數。
 
 ## 實例
+- 2026-12-03 — MiniMax-M4：2.74T 總參數、66B active、1M context 的原生多模態 MoE，宣稱權重即將開放（見 [[minimax]]；自報）。
 - 2026-12-01 — Amazon Ergo：1.1T 總參數、55B active、1M context 的開放權重 MoE（[[ergo]]）。
 - 2017-01：Shazeer 等提出稀疏門控 MoE 層（Sparsely-Gated MoE），在 LSTM 上達到 137B 參數規模（論文）。
 - 2021-01：Switch Transformer 把 MoE 擴展到兆級參數。

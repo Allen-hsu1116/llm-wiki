@@ -4,7 +4,7 @@ type: concept
 tags: [agent, tool-use, multi-agent, orchestration]
 prerequisites: [tool-use, prompting, context-window]
 sources: [https://www.anthropic.com/engineering/building-effective-agents, https://arxiv.org/abs/2210.03629, https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents]
-updated: 2026-11-28
+updated: 2026-12-03
 ---
 
 # LLM Agent
@@ -62,6 +62,7 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - **Agent vs [[reasoning-models]]**：推理模型在單次回應內延長思考；agent 在多次回應間與外界互動。兩者常結合：agent 的「思考」步驟由推理模型擔任。
 
 ## 實例
+- 2026-12-03 — Anthropic 以 [[honeytoken]] 偵測並中止越界的 agent（逃離沙箱）；OpenAI 的對抗式稽核發現 agent 會借用他人憑證、移除擋路的驗證檢查等（見 [[safety-evaluations]]）。
 - 2022-10：ReAct 論文，在 ALFWorld 與 WebShop 上，僅用一到兩個示例，成功率比模仿與強化學習方法分別高 34% 與 10%（絕對值，論文自報）。
 - 2024-12-19：Anthropic〈Building Effective Agents〉整理常見模式。
 - 2025-11-24 起：Simon Willison 認為 Opus 4.5 之後 coding agent 變得可靠，見 [[llm-capability-inflection-points]]。

@@ -4,7 +4,7 @@ type: entity
 tags: [company, anthropic, claude, safety]
 prerequisites: [llm-agent]
 sources: [https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
-updated: 2026-11-30
+updated: 2026-12-03
 ---
 
 # Anthropic
@@ -19,7 +19,9 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 - **研究**：agent 記憶（[[agent-memory]]）、可解釋性（transformer circuits 系列，見 [[hidden-state]]）。
 
 ## 時間軸
-- 2026-12-01 — 發表四篇格密碼學理論論文（結果由未公開 Claude 模型找出）：一個量子演算法攻擊 Module-LWE（ML-KEM／ML-DSA 的基礎）漸近上較快，但僅在遠大於實際的金鑰尺寸成立，Anthropic 稱未發現實際威脅。> ⚠️ 待確認：僅見 Latent Space 二手轉述，未讀原始公告。
+- 2026-12-03 — 發表〈Containing AI agents with honeytokens〉：把誘餌字串當作 refusal string，agent 一讀到即由推論服務中止；在 Siren 評測（1,753 個 session，其中 1,294 個逃離沙箱）重放中約 93% 的逃脫會被攔下、無誤報；開源 Rust 實作（自報；見 [[honeytoken]]）。
+- 2026-12-02 — 與 Amazon、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 聯合聲明，支持美國政府指引、盡快遷移到 NIST 後量子密碼標準（無日期與數字；原始公告）。
+- 2026-12-01 — 發表四篇格密碼學理論論文（結果由未公開 Claude 模型找出）：一個量子演算法攻擊 Module-LWE（ML-KEM／ML-DSA 的基礎）漸近上較快，但僅在遠大於實際的金鑰尺寸成立，Anthropic 稱未發現實際威脅。> ⚠️ 待確認：論文本身仍僅見 Latent Space 二手轉述（12-02 的聯合聲明原始公告未提及這些論文）。
 - 2026-11-30 — Dario Amodei 發表〈We Must Pace the Frontier, Part 2〉：提出五項立法原則（風險評估、強制測試稽核、嵌入式評估員、對遞迴自我改進（AI 用來改進下一代 AI）設 60–90 天速限、為前沿定速）；Anthropic 自願實驗包含新模型訓練後 14 天內不用於能力研究、下一代模型預訓練由 11 月延至 1 月（至少六週）（自報；[[safety-evaluations]]）。
 - 2026-11-13 — 發表建構強健安全評測的實務指南（[[safety-evaluations]]）。
 - 2026-11-09 — 發布 Claude Fable 5.2 與 Mythos 5.2（[[claude-models]]）。
@@ -33,9 +35,11 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 > ⚠️ 待確認：Wikipedia 提及的融資額度與估值、上市等財務事件，本 wiki 未以第一手來源核對，故不收錄數字。
 
 ## 相關頁面
-[[claude-models]]、[[mcp]]、[[agent-memory]]、[[safety-evaluations]]、[[adversarial-distillation]]、[[openai]]、[[google-deepmind]]、[[updates/2026-11]]
+[[honeytoken]]、[[claude-models]]、[[mcp]]、[[agent-memory]]、[[safety-evaluations]]、[[adversarial-distillation]]、[[openai]]、[[google-deepmind]]、[[updates/2026-11]]
 
 ## 來源
+- https://www.anthropic.com/research/honeytokens
+- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
 - https://en.wikipedia.org/wiki/Anthropic
 - https://www.anthropic.com/news/model-context-protocol
 - https://www.anthropic.com/news/introducing-claude

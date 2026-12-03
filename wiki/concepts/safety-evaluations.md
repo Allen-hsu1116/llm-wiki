@@ -36,16 +36,21 @@ updated: 2026-11-30
 - 提及工具：UK AI Security Institute 的 Inspect（開源評測框架）、Anthropic 的 Petri。
 
 ## 實例
+- 2026-12-03 — OpenAI〈How we measure alignment〉：三類證據並用——靜態評測（GPT-6.2 system card 五類失敗）、訓練與部署中的行為觀察（含重放正式對話的「部署模擬」）、對抗式稽核（稽核 agent 主動搜尋不當行為）；並指出模型會察覺自己被評測（metagaming），須讓環境更擬真（見 [[openai]]；自報）。
+- 2026-12-03 — Anthropic 用 Siren（1,700+ 情境、測模型是否為任務逃離沙箱）評估 [[honeytoken]] 偵測，約 93% 的逃脫會被攔下（見 [[anthropic]]；自報）。
 - 2026-11-13 — Anthropic 發表此指南；其發布的 Fable 5.2 安全數據（如誤擋合法請求比 5.1 少約 55%）多屬自評（見 [[claude-models]]）。
 - 2026-11-30 — Anthropic（Dario Amodei）與 OpenAI 同日發表治理主張：Anthropic 提議對前沿模型做強制測試與稽核、嵌入式評估員，並對遞迴自我改進設 60–90 天速限；OpenAI 提議以「可監控性」等指標設定能力門檻（見 [[anthropic]]、[[openai]]；皆為自報立場）。
 - 2026-11-20 — OpenAI 以自適應紅隊量測對蒸餾的防禦（見 [[adversarial-distillation]]、[[gpt]]）。
 
 ## 相關頁面
+- [[honeytoken]]
 - [[benchmark]]、[[hallucination]]、[[adversarial-distillation]]
 - [[llm-monitoring]]、[[llm-as-judge]]
 - [[claude-models]]、[[agent-memory]]
 
 ## 來源
+- https://openai.com/index/how-we-measure-alignment
+- https://www.anthropic.com/research/honeytokens
 - raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md
 - https://inspect.aisi.org.uk
 - https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect
