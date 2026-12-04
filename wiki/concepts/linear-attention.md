@@ -39,10 +39,12 @@ DeltaNet 系列加入「delta rule」：寫入前先按當前 token 修正舊記
 
 ## 實例
 - 2026-11-25：論文 Stable Gated DeltaNet-2（arXiv:2611.34051）指出 GDN-2 的擦除算子讀寫方向不對稱（non-normal），使遞迴狀態在長上下文訓練時指數成長而失敗；提出對稱擦除加衰減調節的殘差寫入，理論上狀態成長界限 O(√T)。約 1.6B 參數實驗：128K RULER 平均比 GDN-2 高 6.80 分；混合設定九項下游任務僅 +0.62（論文自報，僅讀摘要）。
+- 2026-12-04：Qwen4-35B-A3B 採 3:1 混合——每 3 層 Gated DeltaNet 配 1 層 Qwen Sparse Attention（只看 indexer 挑出的區塊），原生 1M token 上下文、Apache-2.0，見 [[qwen]]。
 
 ## 相關頁面
-[[attention]]、[[flash-attention]]、[[kv-cache]]、[[transformer]]、[[context-window]]、[[updates/2026-11]]
+[[qwen]]、[[attention]]、[[flash-attention]]、[[kv-cache]]、[[transformer]]、[[context-window]]、[[updates/2026-11]]
 
 ## 來源
 - https://arxiv.org/abs/2611.34051
 - raw/processed/2026-11/2026-11-28-stable-gated-deltanet-2.md
+- raw/processed/2026-12/2026-12-04-qwen4-35b-a3b.md

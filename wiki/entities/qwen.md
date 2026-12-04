@@ -1,0 +1,30 @@
+---
+title: Qwen（通義千問）
+type: entity
+tags: [model, open-weights, alibaba, moe]
+prerequisites: [mixture-of-experts, linear-attention, open-weights]
+sources: [raw/processed/2026-12/2026-12-04-qwen4-35b-a3b.md, https://huggingface.co/Qwen/Qwen4-35B-A3B, https://github.com/huggingface/transformers/releases, https://github.com/ggml-org/llama.cpp/releases]
+updated: 2026-12-04
+---
+
+# Qwen（通義千問）
+
+## 是什麼
+Qwen 是阿里巴巴 Qwen 團隊開發的模型系列，涵蓋語言、視覺語言、圖像、翻譯、安全審查等，多數以 Apache-2.0 等寬鬆授權公開權重（[[open-weights]]）。社群大量拿它當微調與本機部署的基底。
+
+## 核心特色
+- **混合架構（Qwen4）**：以 3:1 交替「Gated DeltaNet」與「Qwen Sparse Attention」。前者是[[linear-attention]]（用固定大小的狀態取代對全部歷史的注意力，像只保留滾動摘要）；後者讓每個 token 只看一個小型 indexer 挑出的區塊（預算 2,048 token），兩者都為了降低長上下文的 [[kv-cache]] 與計算成本。
+- **[[mixture-of-experts]]**：Qwen4-35B-A3B 有 256 個專家、每 token 啟用 8 個＋1 個共享，35B 總參數、3B active。
+- **原生 1M token [[context-window]]**，內建視覺編碼器（[[multimodal]]），推論時可用 `reasoning_effort` 調整思考量（[[reasoning-models]]）。
+
+## 時間軸
+- 2026-12-04 — **Qwen4-35B-A3B** 釋出（Apache-2.0）：自報 GPQA Diamond 86.9、Deep-SWE 61.8、Terminal-Bench 4.1 21.2；HN 962 分、HF Trending 第 1；[[transformers-library]] v5.26.0、[[llama-cpp]]（v1.1.1）、vLLM／SGLang 同日支援。前代為 Qwen3.8-Flash-Next。（模型卡數字，多為自報；未公開訓練細節。）
+- 2025-09 — Qwen3Guard（即時 token 串流安全審查）等；官方部落格已搬到 qwen.ai/research。
+
+## 相關頁面
+[[linear-attention]]、[[mixture-of-experts]]、[[open-weights]]、[[ergo]]、[[updates/2026-12]]
+
+## 來源
+- raw/processed/2026-12/2026-12-04-qwen4-35b-a3b.md
+- https://huggingface.co/Qwen/Qwen4-35B-A3B
+- https://qwenlm.github.io/blog/

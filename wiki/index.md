@@ -48,7 +48,7 @@
 
 ### 進階
 - [[agent-memory]] — agent 跨 session 記憶與 dreaming 背景整理機制
-- [[linear-attention]] — 以固定大小遞迴狀態取代全注意力（DeltaNet 系列）
+- [[linear-attention]] — 以固定大小遞迴狀態取代全注意力（DeltaNet 系列、Qwen4 混合）
 - [[looped-transformer]] — 權重共享層重複執行的架構（GLM-5.4、Inkling 2 Mini、Dory）
 - [[safety-evaluations]] — 安全評測的設計、執行與報告實務（含對齊測量）
 - [[adversarial-distillation]] — 未經授權蒸餾前沿模型的風險與 OpenAI 防禦
@@ -82,7 +82,8 @@
 ### 工具與函式庫
 - [[vllm]] — 開源 LLM 推論服務引擎（v0.34.0）
 - [[llama-cpp]] — 純 C/C++ 的本機推論函式庫與 GGUF 格式
-- [[transformers-library]] — Hugging Face Transformers（v5.25.0）
+- [[transformers-library]] — Hugging Face Transformers（v5.26.0）
+- [[qwen]] — 阿里 Qwen 系列（Qwen4-35B-A3B：線性＋稀疏注意力混合 MoE）
 - [[ergo]] — Amazon 首個開放權重模型（1.1T MoE，2026-12）
 - [[minimind]] — 從零訓練 64M 參數 LLM 的教學專案（GitHub Trending）
 - [[vllm-semantic-router]] — vLLM 生態的智慧路由層與 Decision 3.0 決策模型（v0.5.0）

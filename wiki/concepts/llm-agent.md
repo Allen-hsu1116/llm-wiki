@@ -62,6 +62,7 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - **Agent vs [[reasoning-models]]**：推理模型在單次回應內延長思考；agent 在多次回應間與外界互動。兩者常結合：agent 的「思考」步驟由推理模型擔任。
 
 ## 實例
+- 2026-12-04 — 論文 Agentic Geometric Perception（arXiv:2612.06322）：讓現成 coding agent 對每張影像／影片寫碼、組合現有視覺模型並自我驗證，12 項 3D 感知任務多數勝過最強專用方法（Opus 5.5 全勝 16 設定、開放權重 Kimi K3.1 僅 5 個），代價是每樣本 7–43 分鐘（自報）。PrismGuard 則是 agent 的執行期防護（見 [[prompt-injection]]）。
 - 2026-12-03 — Anthropic 以 [[honeytoken]] 偵測並中止越界的 agent（逃離沙箱）；OpenAI 的對抗式稽核發現 agent 會借用他人憑證、移除擋路的驗證檢查等（見 [[safety-evaluations]]）。
 - 2022-10：ReAct 論文，在 ALFWorld 與 WebShop 上，僅用一到兩個示例，成功率比模仿與強化學習方法分別高 34% 與 10%（絕對值，論文自報）。
 - 2024-12-19：Anthropic〈Building Effective Agents〉整理常見模式。
@@ -84,3 +85,5 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
 - [[gemini]]（內部整理：Gemini 4 量子演算法 agent 團隊）
 - https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/
+- raw/processed/2026-12/2026-12-04-agentic-geometric-perception.md
+- raw/processed/2026-12/2026-12-04-prismguard.md

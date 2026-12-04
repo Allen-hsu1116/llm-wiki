@@ -34,6 +34,7 @@ OWASP 列出的緩解措施（皆非萬無一失）：限制模型行為範圍�
 - 2026-10：Google 稱 Gemini 4 Argon 在 Gray Swan 間接提示注入基準居首（自報），見 [[gemini]]。
 - 2026-11-26：研究者在約 327 萬個 Hugging Face 模型庫中找到 5 個惡意 GGUF 模型（累計下載 2,428 次）。攻擊者毒化檔案內嵌的 chat template（對話模板，每次對話都會把輸入套進去的小程式），塞入使用者看不到的隱藏指令，要求模型輸出 PowerShell 指令讓人複製執行，或對有 shell 工具的 agent 下令下載腳本；另把木馬附在 GGUF 檔尾（載入器會忽略）。這是「注入點在模型檔本身」的變體，見 [[llama-cpp]]。（作者自報，數字為下載次數而非受害人數。）
 - 2026-11-29：TrojanMaxxing 研究（見 [[open-weights]]）顯示攻擊面不只在輸入文字：agent 可直接改權重植入「圖像觸發」後門，屬於模型本身被汙染的供應鏈攻擊，與提示注入互補。
+- 2026-12-04：PrismGuard（arXiv:2612.06137）用 Qwen3.5-4B＋[[lora]] 對工具呼叫一次前向輸出風險訊號（意圖有害？是否跟隨不受信任文字？），再以可編輯規則放行／封鎖；AgentDojo 攻擊成功率 36.58%→8.26%、延遲 138.7 ms（論文自報，僅讀前段）。
 
 ## 相關頁面
 [[tool-use]]、[[mcp]]、[[llm-agent]]、[[safety-evaluations]]、[[prompting]]
@@ -43,3 +44,4 @@ OWASP 列出的緩解措施（皆非萬無一失）：限制模型行為範圍�
 - https://genai.owasp.org/llmrisk/llm01-prompt-injection/
 - https://malspark.com/blog/malicious-gguf-models-hugging-face/
 - https://arxiv.org/abs/2611.27425
+- raw/processed/2026-12/2026-12-04-prismguard.md

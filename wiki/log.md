@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-04 — ingest：每日 fetch
+- **抓取 4 篇**：Qwen4-35B-A3B（HN／HF Trending）、PrismGuard（HF Papers，讀前 100K 字元）、Agentic Geometric Perception（HF Papers，同）、Artificial Analysis v5（Latent Space，僅節目說明頁）。
+- **新增頁面**：[[qwen]]。**更新**：linear-attention、benchmark、prompt-injection、llm-agent、open-weights、transformers-library（v5.26.0）、llama-cpp（b13000）、ergo、updates/2026-12、index。
+- **Watchlist**：transformers 5.25.0→**5.26.0**（minor，已更新）；vLLM 0.34.0、vllm-sr 0.5.0（無變化）；llama.cpp b12870→b13000（已記時間軸）。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（2 則：PrismGuard、Agentic Geometric Perception） |
+| Anthropic News | 無新項目（最新 12-02 PQC，已收） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | 無新項目（僅 California 公部門、客戶案例，略過） |
+| Google DeepMind Blog | 無新項目（CellGemma 12-01 已在 updates） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目（部落格已搬 qwen.ai；改由 HF 模型頁收 Qwen4） |
+| DeepSeek | 無新項目（最新 V4.1-Flash-1017） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新項目（Datasette 系列、sponsors 通訊） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | ok（1 則：AA v5） |
+| Hacker News | ok（1 則：Qwen4-35B-A3B） |
+| GitHub Trending | 無新收錄（curl 403，改 WebFetch；openui、chrome-devtools-mcp 等未收） |
+| Hugging Face Trending | ok（Qwen4 併入；其餘為已有模型） |
+- **待補**：Flux 3.1、Qwen4 完整評測／技術報告、Artificial Analysis v5 方法論文件、Mistral Keyrings／Voxtral Transcribe 3。
+
 ## 2026-12-03 — ingest：每日 fetch
 - **抓取 5 篇**：Anthropic honeytokens、OpenAI How we measure alignment、MiniMax-M4（HN）、Mistral Crash Dynamics、Anthropic 後量子密碼聯合聲明（原始公告，補上先前的待補項）。
 - **新增頁面**：[[honeytoken]]、[[minimax]]、[[mistral]]。**更新**：anthropic、openai、safety-evaluations、llm-agent、mixture-of-experts、open-weights、glm、updates/2026-12、index。

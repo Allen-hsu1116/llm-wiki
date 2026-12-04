@@ -101,3 +101,14 @@
 2026-12-03 | skipped | https://www.anthropic.com/research/2026-midterms
 2026-12-03 | skipped | https://ai-killchain.airwars.org
 2026-12-03 | skipped | https://github.com/cursor/plugins
+2026-12-04 | taken | https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-04 | taken | https://arxiv.org/abs/2612.06137
+2026-12-04 | taken | https://arxiv.org/abs/2612.06322
+2026-12-04 | taken | https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/
+2026-12-04 | skipped | https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
+2026-12-04 | skipped | https://arxiv.org/abs/2612.05524
+2026-12-04 | skipped | https://openai.com/index/expanding-ai-access-california-government
+2026-12-04 | skipped | https://drawsolve.com/blog/building-with-ai
+2026-12-04 | skipped | https://bfl.ai/blog/flux-3-1
+2026-12-04 | skipped | https://github.com/thesysdev/openui
+2026-12-04 | skipped | https://github.com/ChromeDevTools/chrome-devtools-mcp

@@ -22,6 +22,7 @@ Ergo 是 Amazon 於 2026-12 在 re:Invent 釋出的第一個開放權重（[[ope
 - 2026-12-01 — 發布。Artificial Analysis Intelligence Index 38，為其比較範圍內最高的美國開放權重模型（僅次於 Kimi K3.1 Pro）；自報 DeepSWE 74.2%。Trainium3 上 >400 tok/s，Turbo 預覽（Trainium3SR）宣稱 2,200 tok/s。vLLM、SGLang、[[transformers-library]]（v5.25.0）當日支援。（多為廠商／社群自報）
 
 ## 相關頁面
+- [[qwen]]（同日釋出的 Qwen4 為另一開放權重 MoE）、[[benchmark]]（AA Index v5）
 - [[vllm]]、[[transformers-library]]、[[mixture-of-experts]]、[[open-weights]]、[[updates/2026-12]]
 
 ## 來源
