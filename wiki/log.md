@@ -26,7 +26,7 @@
 | Import AI | 無新項目 |
 | Latent Space | 無新項目（Cognition／Baseten 融資、Ode、Grok Bot 皆未收） |
 | Hacker News | ok（3 則：ECC 推測、Mistral Vibe、MMM-Bench） |
-| GitHub Trending | 失敗（curl HTTP 403；本日未再以 WebFetch 補抓） |
+| GitHub Trending | 無新收錄（curl 403，改 WebFetch 成功；omlx、unsloth、mattpocock/skills 等未收） |
 | Hugging Face Trending | 無新項目（Qwen4、Ergo、Inkling 已有；MiniCPM5、LTX-2.5 等未收） |
 - **待補**：Flux 3.1、Qwen4 技術報告、Artificial Analysis v5 方法論、MiniMax-M4 技術報告、OpenAI 版聯合聲明原文、MiniCPM5。
 
@@ -110,7 +110,7 @@
 | Import AI | 無新項目 |
 | Latent Space | ok（1 則：Ergo AINews） |
 | Hacker News | 無新項目（Mythos GovCloud、同態加密 Llama 等未收） |
-| GitHub Trending | 失敗（curl 403；WebFetch 未再嘗試） |
+| GitHub Trending | 無新收錄（curl 403，改 WebFetch 成功；omlx、unsloth、mattpocock/skills 等未收） |
 | Hugging Face Trending | ok（Ergo；與 Latent Space 合併為 1 則） |
 - **待補**：GitHub Trending 改用 WebFetch；Mythos GovCloud、Ai2 Olmicro、Nemotron 4 未收；Anthropic 格密碼學原始公告待補。
 
@@ -138,7 +138,7 @@
 | Import AI | 無新項目（483 已 seen） |
 | Latent Space | 無新項目（Gemini 4 podcast 未收） |
 | Hacker News | ok（2 則：CellGemma、prompt cache） |
-| GitHub Trending | 失敗（curl 403；本輪未改用 WebFetch 補查） |
+| GitHub Trending | 無新收錄（curl 403，改 WebFetch 成功；omlx、unsloth、mattpocock/skills 等未收） |
 | Hugging Face Trending | ok（1 則：Ternary Bonsai） |
 - **待補**：GitHub Trending 改用 WebFetch；Latent Space Gemini 4 訪談、Semantic Forcing 論文、Hetzner Inference API 未收。
 
