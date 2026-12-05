@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-05 — ingest：每日 fetch
+- **抓取 4 篇**：Anthropic／OpenAI 密碼學聯合聲明、HN「AI 重現 NSA 已知 ECC 攻擊？」推測文、Mistral Vibe、Andon Labs MMM-Bench。
+- **新增頁面**：無。**更新**：anthropic、openai、mistral、claude-models、gpt、gemini、benchmark、llm-agent、updates/2026-12、index（無變動）。
+- **Watchlist**：vLLM 0.34.0、transformers 5.26.0、vllm-sr 0.5.0（皆無變化）；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | 無新項目（最新 12-02，高票者 PrismGuard／Agentic Geometric Perception 已收；AnyFlow 2.0 為影片擴散，略過） |
+| Anthropic News | ok（1 則：密碼學聯合聲明） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | 無新項目（Sierra／California／Intuit 客戶案例略過；聯合聲明改收 Anthropic 原文） |
+| Google DeepMind Blog | 無新項目 |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（最新 V4.1-Flash-1017） |
+| Mistral News | 無新項目（Vibe 由 HN 收） |
+| Simon Willison | 無新項目（聯合聲明引述，已收原文） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新項目（Cognition／Baseten 融資、Ode、Grok Bot 皆未收） |
+| Hacker News | ok（3 則：ECC 推測、Mistral Vibe、MMM-Bench） |
+| GitHub Trending | 失敗（curl HTTP 403；本日未再以 WebFetch 補抓） |
+| Hugging Face Trending | 無新項目（Qwen4、Ergo、Inkling 已有；MiniCPM5、LTX-2.5 等未收） |
+- **待補**：Flux 3.1、Qwen4 技術報告、Artificial Analysis v5 方法論、MiniMax-M4 技術報告、OpenAI 版聯合聲明原文、MiniCPM5。
+
 ## 2026-12-04 — ingest：每日 fetch
 - **抓取 4 篇**：Qwen4-35B-A3B（HN／HF Trending）、PrismGuard（HF Papers，讀前 100K 字元）、Agentic Geometric Perception（HF Papers，同）、Artificial Analysis v5（Latent Space，僅節目說明頁）。
 - **新增頁面**：[[qwen]]。**更新**：linear-attention、benchmark、prompt-injection、llm-agent、open-weights、transformers-library（v5.26.0）、llama-cpp（b13000）、ergo、updates/2026-12、index。

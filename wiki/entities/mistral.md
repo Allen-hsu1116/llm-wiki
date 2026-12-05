@@ -3,8 +3,8 @@ title: Mistral AI
 type: entity
 tags: [company, mistral, open-weights, physics-model]
 prerequisites: [open-weights, transformer]
-sources: [raw/processed/2026-12/2026-12-03-mistral-crash-dynamics.md, https://mistral.ai/news]
-updated: 2026-12-03
+sources: [raw/processed/2026-12/2026-12-05-mistral-vibe.md, raw/processed/2026-12/2026-12-03-mistral-crash-dynamics.md, https://mistral.ai/news]
+updated: 2026-12-05
 ---
 
 # Mistral AI
@@ -18,6 +18,7 @@ Mistral AI 是法國的 AI 公司，提供開放權重模型與雲端平台 Mist
 - **語音**：Voxtral Transcribe 3（50+ 語言、即時轉錄與說話者分離）。
 
 ## 時間軸
+- 2026-12-05 — Le Chat 與 coding agent 整併為 **Mistral Vibe**：工作助理＋CLI／VS Code／JetBrains／Zed（ACP）編碼 agent，非同步 agent 可夜間開 PR，100+ 連接器與 MCP，介面使用 Mistral Large 4；Pro $14.99／月、Team $24.99／人／月（官方頁面；見 [[llm-agent]]、[[mcp]]）。
 - 2026-12-03 — 發表 Crashtral 早期預覽；開放權重預計 2027-01 上 Hugging Face（[[open-weights]]）；Stellantis 評估中（廠商自報）。
 - 2026-12-02 — GLM-5.4 於 Mistral Cloud day-zero 上架（1M context、圖片輸入）；另發表 watermark 技術 Keyrings／TextOrca 與內容真實性工具（僅見標題）。
 - 2026-12-01 — Voxtral Transcribe 3 技術深度文（僅見標題與摘要）。

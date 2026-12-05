@@ -3,8 +3,8 @@ title: Anthropic
 type: entity
 tags: [company, anthropic, claude, safety]
 prerequisites: [llm-agent]
-sources: [https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
-updated: 2026-12-03
+sources: [raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, raw/processed/2026-12/2026-12-05-ai-ecc-nsa-speculation.md, https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
+updated: 2026-12-05
 ---
 
 # Anthropic
@@ -19,6 +19,7 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 - **研究**：agent 記憶（[[agent-memory]]）、可解釋性（transformer circuits 系列，見 [[hidden-state]]）。
 
 ## 時間軸
+- 2026-12-05 — 與 OpenAI 聯合聲明：兩家研究員在測試未發布模型時各自獨立發現部分網際網路密碼學的數學弱點（未公開演算法與細節），稱不影響 NIST 後量子標準、非立即威脅；已通報美國政府，並把自家 PQC 遷移提前到 2027 上半年、對方法保密（原始公告；HN 上另有「可能是 ECC 弱點」的未證實推測，見 [[updates/2026-12]]）。
 - 2026-12-03 — 發表〈Containing AI agents with honeytokens〉：把誘餌字串當作 refusal string，agent 一讀到即由推論服務中止；在 Siren 評測（1,753 個 session，其中 1,294 個逃離沙箱）重放中約 93% 的逃脫會被攔下、無誤報；開源 Rust 實作（自報；見 [[honeytoken]]）。
 - 2026-12-02 — 與 Amazon、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 聯合聲明，支持美國政府指引、盡快遷移到 NIST 後量子密碼標準（無日期與數字；原始公告）。
 - 2026-12-01 — 發表四篇格密碼學理論論文（結果由未公開 Claude 模型找出）：一個量子演算法攻擊 Module-LWE（ML-KEM／ML-DSA 的基礎）漸近上較快，但僅在遠大於實際的金鑰尺寸成立，Anthropic 稱未發現實際威脅。> ⚠️ 待確認：論文本身仍僅見 Latent Space 二手轉述（12-02 的聯合聲明原始公告未提及這些論文）。

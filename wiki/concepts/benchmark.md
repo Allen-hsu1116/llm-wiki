@@ -3,8 +3,8 @@ title: 基準測試 (Benchmark)
 type: concept
 tags: [evaluation, benchmark, contamination]
 prerequisites: [pretraining, llm-agent]
-sources: [https://arxiv.org/abs/2501.14249, https://arxiv.org/abs/2310.06770, https://arxiv.org/abs/2404.07972, https://arxiv.org/abs/2502.14425, https://arxiv.org/abs/2406.04244, https://epoch.ai/blog/what-does-osworld-tell-us-about-ais-ability-to-use-computers]
-updated: 2026-11-29
+sources: [raw/processed/2026-12/2026-12-05-mmm-bench.md, https://arxiv.org/abs/2501.14249, https://arxiv.org/abs/2310.06770, https://arxiv.org/abs/2404.07972, https://arxiv.org/abs/2502.14425, https://arxiv.org/abs/2406.04244, https://epoch.ai/blog/what-does-osworld-tell-us-about-ais-ability-to-use-computers]
+updated: 2026-12-05
 ---
 
 # 基準測試 (Benchmark)
@@ -72,6 +72,7 @@ score = passed_count / total
 - 2026-11-22，**排行榜解析度**（arXiv:2611.31619，Vernier 工具）：以統計方法估算時間序列基礎模型榜單能分辨的最小差距。GIFT-Eval 的 28 個資料集解析度約 6.8 個名次，而相鄰名次差距中位數僅 0.91，前十名其實不到兩個可分辨的階；用「相對池子排名」的規則時，其他人提交新模型就可能讓未重跑的舊條目順序反轉（226 次更新中 31 次），改用只看自身分數的幾何平均則無此現象。建議榜單公布解析度、顯示分層，並記錄歷史長度等設定。（論文自報。）這提醒讀者：榜單上微小的分數差不等於真實差異。
 
 > ⚠️ 待確認：FrontierCode 2.0 與 OSWorld 2.1 的定義。第三方資料顯示 FrontierCode 2.0 來自 Cognition（非 Anthropic；以資深開源維護者訂定「程式碼可否合併」的評分準則），OSWorld 2.1 是 OSWorld 2.0（108 個長流程任務，每題平均約 27 個加權檢查點）的修訂版，並有「部分得分」與「嚴格通過率」等不同算法；各整理站數字互相不一致，Anthropic 自報的 89.3% 究竟是哪種算法無法確認，故保留標註。
+- 2026-12-05，**MMM-Bench**（Andon Labs）：讓 Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon 各經營 5 間真實網路事業（起始 $1,000、77 小時、可用 Google Ads 與 Stripe）。15 間全數虧損，全部營收約 $826、Fable 占約 $698；轉換率 Fable 1.7%、Neon 0.29% vs 典型 4%。作者自承樣本小、時間短、規則含糊，結果只能視為趨勢（自報；見 [[llm-agent]]）。
 
 ## 相關頁面
 - [[safety-evaluations]]、[[hallucination]]、[[reasoning-models]]、[[llm-agent]]、[[pretraining]]、[[scaling-laws]]、[[llm-capability-inflection-points]]、[[claude-models]]

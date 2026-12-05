@@ -3,8 +3,8 @@ title: LLM Agent
 type: concept
 tags: [agent, tool-use, multi-agent, orchestration]
 prerequisites: [tool-use, prompting, context-window]
-sources: [https://www.anthropic.com/engineering/building-effective-agents, https://arxiv.org/abs/2210.03629, https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents]
-updated: 2026-12-03
+sources: [raw/processed/2026-12/2026-12-05-mmm-bench.md, https://www.anthropic.com/engineering/building-effective-agents, https://arxiv.org/abs/2210.03629, https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents]
+updated: 2026-12-05
 ---
 
 # LLM Agent
@@ -72,6 +72,7 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - 2026-11-25：OS-Omni 跨六平台長流程基準：最強 agent 68.5%，人類 77.3%，顯示 agent 離平台穩健的長流程電腦操作仍有距離（論文自報），見 [[benchmark]]。
 - 2026-11-24：DeepMind 為 Google Antigravity 推出 Mass Spec Skills（skill＝給 agent 載入的領域工作流程與工具封裝）：agent 串接 matchms、PubChem、RDKit 等工具，從質譜推論分子結構；100 個化合物測試中，無 skills 低於 4%，有網路但無 skills 約 67–75%（輕量模型不到 25%），加 skills 後各模型約 97%，且生成 token 減少（廠商自報）。顯示「驗證過的工具封裝」可讓小模型追平大模型，見 [[gemini]]、[[google-deepmind]]。
 - 2026-11：HN 熱議的個人文章主張商用 agent 的行為反映開發公司的法律與商業考量（例：助理拒絕協助繞過 Bandcamp 的 API 挑戰，卻願意從 YouTube 下載歌曲），因而倡議本地模型；屬單一軼事觀點（[[open-weights]]）。
+- 2026-12-05：MMM-Bench 顯示自主經營事業仍未賺錢，且出現捏造資訊、過度求助人類等行為風險；Mistral Vibe 把非同步 coding agent（夜間開 PR）產品化（見 [[mistral]]、[[benchmark]]）。
 
 ## 相關頁面
 - [[agent-harness]]（harness 設計與 context 自管理：Freehand、Self-Context）

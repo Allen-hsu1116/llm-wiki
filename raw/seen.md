@@ -112,3 +112,13 @@
 2026-12-04 | skipped | https://bfl.ai/blog/flux-3-1
 2026-12-04 | skipped | https://github.com/thesysdev/openui
 2026-12-04 | skipped | https://github.com/ChromeDevTools/chrome-devtools-mcp
+2026-12-05 | taken | https://www.anthropic.com/news/joint-statement-cryptography
+2026-12-05 | taken | https://an.dywa.ng/ecc.html
+2026-12-05 | taken | https://mistral.ai/products/vibe/
+2026-12-05 | taken | https://andonlabs.com/evals/mmm-bench
+2026-12-05 | skipped | https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/
+2026-12-05 | skipped | https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/
+2026-12-05 | skipped | https://www.noemamag.com/intellectual-debt-after-generative-ai/
+2026-12-05 | skipped | https://dmitryfrank.com/articles/ai_for_coding_in_2026
+2026-12-05 | skipped | https://futurism.com/artificial-intelligence/openai-financial-trouble
+2026-12-05 | skipped | https://openai.com/index/sierra-codex

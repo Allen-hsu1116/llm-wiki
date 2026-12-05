@@ -3,8 +3,8 @@ title: OpenAI
 type: entity
 tags: [company, openai, gpt]
 prerequisites: [pretraining, reasoning-models]
-sources: [https://en.wikipedia.org/wiki/OpenAI, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, https://openai.com/index/new-tools-for-building-agents/]
-updated: 2026-12-03
+sources: [raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, https://en.wikipedia.org/wiki/OpenAI, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, https://openai.com/index/new-tools-for-building-agents/]
+updated: 2026-12-05
 ---
 
 # OpenAI
@@ -19,6 +19,7 @@ OpenAI 是總部在舊金山的 AI 公司，2015 年 12 月以非營利組織成
 - **安全與防禦**：對抗式蒸餾防禦（[[adversarial-distillation]]）。
 
 ## 時間軸
+- 2026-12-05 — 與 Anthropic 聯合聲明（見 [[anthropic]]）：測試未發布模型時獨立發現部分網際網路密碼學的數學弱點，已通報美國政府，自家後量子密碼遷移提前至 2027 上半年；細節未公開。
 - 2026-12-03 — 發表〈How we measure alignment〉：以靜態評測、訓練／部署觀察（含部署模擬）、對抗式稽核三類方法衡量對齊；指出模型的評測意識（eval awareness）逐代上升（自報、無具體數字；[[safety-evaluations]]）。
 - 2026-12-02 — 經濟研究報告〈The demand for frontier intelligence〉：2026-04-20～11-22，企業用戶每週對前沿（大型推理）模型的請求成長 3.5 倍，整體請求 1.4 倍；技術職能用得更多；GPT-5.6 在各部門 GDPval 的進步與使用占比成長相關係數 0.34（自報，僅 ChatGPT Business／Enterprise；[[reasoning-models]]、[[benchmark]]）。
 - 2026-12-01 — 與 AWS 在 re:Invent 擴大合作：GPT-6 Cyber／Sol／Luna 以 Daybreak Red／Blue 計畫上架 Amazon Bedrock、GPT-6.2 Cyber 即將上架；最高 2,500 萬美元 AWS 點數（2027-03-31 到期）；Bedrock Managed Agents for OpenAI 公開預覽；聯合派駐工程師計畫（廠商公告）。
