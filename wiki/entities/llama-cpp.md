@@ -5,8 +5,8 @@ tags: [inference, local, open-source, tool, gguf]
 prerequisites: [inference, quantization]
 sources: [https://github.com/ggml-org/llama.cpp, https://en.wikipedia.org/wiki/Llama.cpp, https://github.com/ggml-org/llama.cpp/releases.atom]
 watch: https://github.com/ggml-org/llama.cpp/releases
-version: b13000
-updated: 2026-12-04
+version: b13023
+updated: 2026-12-06
 ---
 
 # llama.cpp
@@ -21,6 +21,7 @@ llama.cpp 是以純 C/C++ 寫成、幾乎無外部依賴的開源 LLM 推論（[
 - 常搭配 [[open-weights]] 模型使用。
 
 ## 時間軸
+- 2026-12-06 — 週整理：最新 b13023。b13004／b13005 修正 Qwen4 的 MTP（多 token 預測）投影與正規化；b13007 CUDA 支援 F8_E4M3 權重的少列矩陣乘；b13017 Vulkan 加速 AMD RDNA3/4 的視覺編碼器；b13018 ARM SVE 加速 Q5_K；b13023 Hexagon NPU 的 Gated Delta Net prefill 最佳化（見 [[linear-attention]]）。
 - 2026-12-04 — 最新 b13000；release v1.1.1 加入 Qwen4-35B-A3B（[[qwen]]）、Amazon Ergo、MiniCPM5 MoE 等模型支援，server 內建 shell 工具支援背景任務，ggml 升 v1.2.0。
 - 2026-11-24 — 社群量化模型 Ternary Bonsai 2.5 27B 的 Q2_0 格式可在 b11556 起的原版 llama.cpp 執行（舊版會無聲輸出錯誤結果），另兩種三值格式需 PrismML fork（見 [[quantization]]）。
 > 版本號格式為建置編號 `bNNNN`（每次合併產生一個），無 major／minor 之分；本頁只在出現重要新模型或功能支援時更新。

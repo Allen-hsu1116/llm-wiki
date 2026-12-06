@@ -2,6 +2,14 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-06 — lint：每週檢查
+- **連結／孤立／frontmatter**：70 頁無斷連結、無孤立頁面；index 與實際頁面一致（含 updates/）。updates/ 頁無 `sources` 屬月誌性質，維持現狀。
+- **分類／重複／矛盾**：未發現誤開的新聞頁、重複頁或矛盾陳述。
+- **過期檢查／watchlist**：vLLM 0.34.0、transformers 5.26.0、vllm-sr 0.5.0 皆為最新（PyPI）；llama.cpp b13000→b13023，週整理已寫入時間軸（Qwen4 MTP、CUDA F8_E4M3、Vulkan RDNA、ARM SVE、Hexagon GDN）。
+- **深度檢查**：本週未補強（頁面結構皆完整）；較短、可日後擴充：flash-attention、rlvr、chain-of-thought、minimind、thinking-machines-lab、z-ai、minimax。
+- **seen.md**：無超過 90 天的紀錄可刪。
+- **待處理**：同 12-05 待補清單（Flux 3.1、Qwen4 技術報告、AA v5 方法論、MiniMax-M4 技術報告、MiniCPM5）。
+
 ## 2026-12-05 — ingest：每日 fetch
 - **抓取 4 篇**：Anthropic／OpenAI 密碼學聯合聲明、HN「AI 重現 NSA 已知 ECC 攻擊？」推測文、Mistral Vibe、Andon Labs MMM-Bench。
 - **新增頁面**：無。**更新**：anthropic、openai、mistral、claude-models、gpt、gemini、benchmark、llm-agent、updates/2026-12、index（無變動）。
