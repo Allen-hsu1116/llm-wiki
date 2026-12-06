@@ -74,6 +74,8 @@ score = passed_count / total
 > ⚠️ 待確認：FrontierCode 2.0 與 OSWorld 2.1 的定義。第三方資料顯示 FrontierCode 2.0 來自 Cognition（非 Anthropic；以資深開源維護者訂定「程式碼可否合併」的評分準則），OSWorld 2.1 是 OSWorld 2.0（108 個長流程任務，每題平均約 27 個加權檢查點）的修訂版，並有「部分得分」與「嚴格通過率」等不同算法；各整理站數字互相不一致，Anthropic 自報的 89.3% 究竟是哪種算法無法確認，故保留標註。
 - 2026-12-05，**MMM-Bench**（Andon Labs）：讓 Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon 各經營 5 間真實網路事業（起始 $1,000、77 小時、可用 Google Ads 與 Stripe）。15 間全數虧損，全部營收約 $826、Fable 占約 $698；轉換率 Fable 1.7%、Neon 0.29% vs 典型 4%。作者自承樣本小、時間短、規則含糊，結果只能視為趨勢（自報；見 [[llm-agent]]）。
 
+- 2026-12：MAI Transcribe 2.5 自報 FLEURS（64 語言）WER 4.5% 居首、WildASR 最低錯誤率；多為廠商自選榜單（見 [[microsoft-mai]]）。
+
 ## 相關頁面
 - [[safety-evaluations]]、[[hallucination]]、[[reasoning-models]]、[[llm-agent]]、[[pretraining]]、[[scaling-laws]]、[[llm-capability-inflection-points]]、[[claude-models]]
 - [[llm-monitoring]]（上線後怎麼持續評估）、[[llm-as-judge]]

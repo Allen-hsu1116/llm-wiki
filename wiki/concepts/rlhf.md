@@ -50,6 +50,8 @@ for prompt in prompts:
 - 2023-05 DPO 論文。arXiv 2305.18290。
 - 現代助手如 [[claude-models]]、[[gpt]] 都經過某種形式的偏好對齊後訓練（細節多未公開）。
 
+- 2026-12：一份 HN 熱門指南（577 分）認為 RLHF 的「浮誇陷阱」（快速評分者偏好看起來費工的輸出）加上訓練資料的分布收斂，是 LLM 生成介面常出現紫色漸層、虛假狀態徽章等「UI slop」的成因之一（作者個人論述，非實驗證據；https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb）。
+
 ## 相關頁面
 [[reinforcement-learning]]、[[fine-tuning]]、[[pretraining]]、[[distillation]]、[[safety-evaluations]]、[[hallucination]]、[[reasoning-models]]
 

@@ -19,6 +19,7 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 - **研究**：agent 記憶（[[agent-memory]]）、可解釋性（transformer circuits 系列，見 [[hidden-state]]）。
 
 ## 時間軸
+- 2026-12-04 — Jared Kaplan〈Measuring model capabilities for pacing the frontier〉：公開 Anthropic 的 pretraining loss 曲線（OpenAI、MAI 之後第三家），但主張 loss 不宜單獨當限速依據：Sonnet 3.5/3.6/3.7 loss 幾乎相同、AECI 卻 130→133→140（RL 後訓練之功）；建議結合整體能力指標、規避監控評測與 AI 加速 AI 研究程度；多數 2026 Claude 模型訓練算力 <1e26 FLOPs；錯誤對齊分數隨預訓練模型變大而下降（Haiku 5.5 3.19→Fable 5.2 2.67，作者稱僅暗示性證據；自報；見 [[pretraining]]、[[scaling-laws]]）。
 - 2026-12-05 — 與 OpenAI 聯合聲明：兩家研究員在測試未發布模型時各自獨立發現部分網際網路密碼學的數學弱點（未公開演算法與細節），稱不影響 NIST 後量子標準、非立即威脅；已通報美國政府，並把自家 PQC 遷移提前到 2027 上半年、對方法保密（原始公告；HN 上另有「可能是 ECC 弱點」的未證實推測，見 [[updates/2026-12]]）。
 - 2026-12-03 — 發表〈Containing AI agents with honeytokens〉：把誘餌字串當作 refusal string，agent 一讀到即由推論服務中止；在 Siren 評測（1,753 個 session，其中 1,294 個逃離沙箱）重放中約 93% 的逃脫會被攔下、無誤報；開源 Rust 實作（自報；見 [[honeytoken]]）。
 - 2026-12-02 — 與 Amazon、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 聯合聲明，支持美國政府指引、盡快遷移到 NIST 後量子密碼標準（無日期與數字；原始公告）。
@@ -39,6 +40,7 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 [[honeytoken]]、[[claude-models]]、[[mcp]]、[[agent-memory]]、[[safety-evaluations]]、[[adversarial-distillation]]、[[openai]]、[[google-deepmind]]、[[updates/2026-11]]
 
 ## 來源
+- https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
 - https://www.anthropic.com/research/honeytokens
 - https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
 - https://en.wikipedia.org/wiki/Anthropic

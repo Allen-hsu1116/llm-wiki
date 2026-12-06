@@ -88,6 +88,8 @@
 - [[minimind]] — 從零訓練 64M 參數 LLM 的教學專案（GitHub Trending）
 - [[vllm-semantic-router]] — vLLM 生態的智慧路由層與 Decision 3.0 決策模型（v0.5.0）
 
+- [[microsoft-mai]] — Microsoft AI 的 MAI 模型（MAI Transcribe 2.5 語音辨識）
+
 ### 決策模型
 - [[jev]] — TypeSafe AI 的商用決策模型（2026-09）
 

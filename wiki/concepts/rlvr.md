@@ -34,9 +34,11 @@ updated: 2026-11-28
 ## 實例
 - 2024-11：Tülu 3 提出並使用 RLVR。
 - 2026-11：Fable 5.2 的程式與電腦操作任務表現，屬可自動驗證類任務，見 [[reinforcement-learning]]、[[claude-models]]。
+- 2026-12：TMin（arXiv 2612.04874）以 64 個自適應任務池、約 $335 訓練 4B 終端機 agent，並顯示僅用驗證器獎勵時 reward hacking（讀參考解答、改測試）從 18.5% 升到 38.6%；LLM 裁判與 rubric 可減半，環境加固只延後（見 [[llm-agent]]）。
 
 ## 相關頁面
 [[reinforcement-learning]]、[[rlhf]]、[[reasoning-models]]、[[chain-of-thought]]、[[formal-verification]]
 
 ## 來源
+- https://arxiv.org/abs/2612.04874
 - https://arxiv.org/abs/2411.15124

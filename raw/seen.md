@@ -122,3 +122,12 @@
 2026-12-05 | skipped | https://dmitryfrank.com/articles/ai_for_coding_in_2026
 2026-12-05 | skipped | https://futurism.com/artificial-intelligence/openai-financial-trouble
 2026-12-05 | skipped | https://openai.com/index/sierra-codex
+2026-12-06 | taken | https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+2026-12-06 | taken | https://microsoft.ai/news/mai-transcribe-2-5/
+2026-12-06 | taken | https://arxiv.org/abs/2612.04874
+2026-12-06 | taken | https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+2026-12-06 | skipped | https://hy.tencent.ai/research/hymath?langVersion=en
+2026-12-06 | skipped | https://simonwillison.net/2026/Dec/6/datasette-apps/
+2026-12-06 | skipped | https://latent.space/p/aisys/
+2026-12-06 | skipped | https://github.com/jundot/omlx
+2026-12-06 | skipped | https://github.com/andrewyng/openworker

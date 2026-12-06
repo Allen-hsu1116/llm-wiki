@@ -50,10 +50,13 @@ C ≈ 6 * N * D        # 訓練 FLOPs ≈ 6 × 參數量 × token 數
 - 2023-02 LLaMA：為推論效率「過度訓練」小模型。arXiv 2302.13971。
 - 2026-11 [[transformers-library]] 紀錄的 Lara Mini（7.2B 總參數、0.6B 啟用）說明現今「總參數」與「啟用參數」已被分開衡量（來自 wiki 既有筆記）。
 
+- 2026-12 Anthropic 公開 pretraining loss 曲線並指出：Sonnet 3.5/3.6/3.7 的 loss 幾乎相同，能力指數（AECI）卻 130→133→140，顯示後訓練 RL 的收益不在 loss 曲線上，單用 loss 或 FLOPs（2026 年多數 Claude 模型 <1e26）衡量能力會失真（自報；見 [[anthropic]]）。
+
 ## 相關頁面
 [[pretraining]]、[[parameters]]、[[token]]、[[mixture-of-experts]]、[[inference]]、[[reasoning-models]]、[[benchmark]]、[[llm-capability-inflection-points]]
 
 ## 來源
+- https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
 - https://arxiv.org/abs/2001.08361 （Scaling Laws for Neural Language Models）
 - https://arxiv.org/abs/2203.15556 （Training Compute-Optimal Large Language Models）
 - https://arxiv.org/abs/2302.13971 （LLaMA）

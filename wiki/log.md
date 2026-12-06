@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-06 — ingest：每日 fetch
+- **抓取 4 篇**：Anthropic〈Measuring model capabilities for pacing the frontier〉（併 Latent Space 報導）、MAI Transcribe 2.5、TMin 論文（讀前 100K 字元）、LLM UI smells 指南（僅讀前半）。
+- **新增頁面**：[[microsoft-mai]]。**更新**：anthropic、scaling-laws、rlvr、rlhf、benchmark、updates/2026-12、index。
+- **Watchlist**：vLLM 0.34.0、transformers 5.26.0、vllm-sr 0.5.0（皆無變化）；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則：TMin；其餘高票多為影片／視覺生成略過） |
+| Anthropic News | 無新項目（pacing 文章來自 Research 頁，已收） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | 無新項目 |
+| Google DeepMind Blog | 無新項目 |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目 |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新項目（Datasette Agent／Apps 略過） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | ok（1 則：pretraining curve，併入 Anthropic 筆記） |
+| Hacker News | ok（2 則：MAI Transcribe 2.5、UI smells；Hy-Math 頁面為 JS 渲染無法讀取） |
+| GitHub Trending | 無新收錄（curl 403，WebFetch 成功；omlx、Strata、openworker 等未收） |
+| Hugging Face Trending | 無新項目 |
+- **待補**：Hy-Math（Tencent）、omlx、Flux 3.1、Qwen4 技術報告、MiniMax-M4 技術報告。
+
 ## 2026-12-06 — lint：每週檢查
 - **連結／孤立／frontmatter**：70 頁無斷連結、無孤立頁面；index 與實際頁面一致（含 updates/）。updates/ 頁無 `sources` 屬月誌性質，維持現狀。
 - **分類／重複／矛盾**：未發現誤開的新聞頁、重複頁或矛盾陳述。
