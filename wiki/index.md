@@ -82,7 +82,7 @@
 ### 工具與函式庫
 - [[vllm]] — 開源 LLM 推論服務引擎（v0.34.0）
 - [[llama-cpp]] — 純 C/C++ 的本機推論函式庫與 GGUF 格式
-- [[transformers-library]] — Hugging Face Transformers（v5.26.0）
+- [[transformers-library]] — Hugging Face Transformers（v5.27.0）
 - [[qwen]] — 阿里 Qwen 系列（Qwen4-35B-A3B：線性＋稀疏注意力混合 MoE）
 - [[ergo]] — Amazon 首個開放權重模型（1.1T MoE，2026-12）
 - [[minimind]] — 從零訓練 64M 參數 LLM 的教學專案（GitHub Trending）

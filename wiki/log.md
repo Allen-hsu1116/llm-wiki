@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-07 — ingest：每日 fetch
+- **抓取 4 篇**：論文 MiniMax Sparse Attention 2（僅讀前 100K 字元）、HN〈Vitalik：AI 數學與次 n·log n 乘法〉（僅讀前 100K 字元，二手整理）、Interconnects〈RSI's human factors〉、Import AI 484（Horizon／CellGemma）。
+- **新增頁面**：無。**更新**：minimax、kv-cache、llm-agent、google-deepmind、openai、anthropic、transformers-library、updates/2026-12、index。
+- **Watchlist**：transformers 5.26.0 → **5.27.0**（Cohere ASR v2 等，已寫入）；vLLM 0.34.0、vllm-sr 0.5.0 無變化；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則：MSA2；其餘高票為影片／世界模型略過） |
+| Anthropic News | 無新項目 |
+| Anthropic Engineering | 無新項目（頁面無可解析項目） |
+| OpenAI News | 無新項目 |
+| Google DeepMind Blog | 無新項目（RSS 無新文） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目 |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新收錄（Cohere Transcribe 2 網頁應用、UI smells 已收） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | ok（1 則：RSI's human factors） |
+| Karpathy | 無新項目 |
+| Import AI | ok（1 則：484） |
+| Latent Space | 無新收錄（Multiply Labs、AI systems、NeurIPS 預覽略過） |
+| Hacker News | ok（1 則：Vitalik AI 數學；其餘非 AI 或已收） |
+| GitHub Trending | 無新收錄（curl 403，WebFetch 成功；Strata、basalt、magnitude、unsloth 等未收） |
+| Hugging Face Trending | 無新項目（頁面為動態內容，僅確認 DeepSeek 組織頁無新模型） |
+- **待補**：Hy-Math、omlx、Flux 3.1、Qwen4 技術報告、MiniMax-M4 技術報告、MSA2 結論章節、Cohere Transcribe 2。
+
 ## 2026-12-06 — ingest：每日 fetch
 - **抓取 4 篇**：Anthropic〈Measuring model capabilities for pacing the frontier〉（併 Latent Space 報導）、MAI Transcribe 2.5、TMin 論文（讀前 100K 字元）、LLM UI smells 指南（僅讀前半）。
 - **新增頁面**：[[microsoft-mai]]。**更新**：anthropic、scaling-laws、rlvr、rlhf、benchmark、updates/2026-12、index。

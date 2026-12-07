@@ -131,3 +131,13 @@
 2026-12-06 | skipped | https://latent.space/p/aisys/
 2026-12-06 | skipped | https://github.com/jundot/omlx
 2026-12-06 | skipped | https://github.com/andrewyng/openworker
+2026-12-07 | taken | https://arxiv.org/abs/2612.07395
+2026-12-07 | taken | https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html
+2026-12-07 | taken | https://www.interconnects.ai/p/rsis-human-factors
+2026-12-07 | taken | https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/
+2026-12-07 | skipped | https://simonwillison.net/2026/Dec/7/transcribe-2/
+2026-12-07 | skipped | https://github.com/Niko1221/Strata
+2026-12-07 | skipped | https://github.com/magnitudedev/magnitude
+2026-12-07 | skipped | https://github.com/unslothai/unsloth
+2026-12-07 | skipped | https://arxiv.org/abs/2612.04464
+2026-12-07 | skipped | https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/

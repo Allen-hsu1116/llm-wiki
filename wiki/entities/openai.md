@@ -19,6 +19,7 @@ OpenAI 是總部在舊金山的 AI 公司，2015 年 12 月以非營利組織成
 - **安全與防禦**：對抗式蒸餾防禦（[[adversarial-distillation]]）。
 
 ## 時間軸
+- 2026-12-07 — HN 上 Vitalik 部落格盤點近期 AI 演算法成果：OpenAI 數學 repo 的次 n·log n 整數乘法預印本（改以非 2 冪、不同質數乘積寬度的 FFT／Walsh 變換，加速幅度極小、屬「galactic」不實用）與 2026-10-02 的 O(n^(9/4)) 矩陣乘法預印本；文章未說明驗證流程，橢圓曲線攻擊僅為傳聞（二手整理，未讀原預印本；見 [[formal-verification]]）。
 - 2026-12-05 — 與 Anthropic 聯合聲明（見 [[anthropic]]）：測試未發布模型時獨立發現部分網際網路密碼學的數學弱點，已通報美國政府，自家後量子密碼遷移提前至 2027 上半年；細節未公開。
 - 2026-12-03 — 發表〈How we measure alignment〉：以靜態評測、訓練／部署觀察（含部署模擬）、對抗式稽核三類方法衡量對齊；指出模型的評測意識（eval awareness）逐代上升（自報、無具體數字；[[safety-evaluations]]）。
 - 2026-12-02 — 經濟研究報告〈The demand for frontier intelligence〉：2026-04-20～11-22，企業用戶每週對前沿（大型推理）模型的請求成長 3.5 倍，整體請求 1.4 倍；技術職能用得更多；GPT-5.6 在各部門 GDPval 的進步與使用占比成長相關係數 0.34（自報，僅 ChatGPT Business／Enterprise；[[reasoning-models]]、[[benchmark]]）。
