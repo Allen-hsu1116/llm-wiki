@@ -4,7 +4,7 @@ type: concept
 tags: [agent, tool-use, multi-agent, orchestration]
 prerequisites: [tool-use, prompting, context-window]
 sources: [raw/processed/2026-12/2026-12-05-mmm-bench.md, https://www.anthropic.com/engineering/building-effective-agents, https://arxiv.org/abs/2210.03629, https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents]
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # LLM Agent
@@ -62,6 +62,7 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - **Agent vs [[reasoning-models]]**：推理模型在單次回應內延長思考；agent 在多次回應間與外界互動。兩者常結合：agent 的「思考」步驟由推理模型擔任。
 
 ## 實例
+- 2026-12-08 — OpenRouter〈State of AI 2026〉（平台自家數據）：由 agent 使用的 API key 佔 11 月 token 約 79%（2025-12 約 19%）、請求平均大 24 倍、輸入九成以上為快取讀取；另 OpenAI 的 Codex 被用於二進位分析找到 Exchange／SharePoint 漏洞鏈（見 [[openai]]）。
 - 2026-12-07 — Import AI 484 介紹 Horizon 實驗：以 Claude Opus 5.5 為底的 agent 在 Claude Code 中自主運行七至八週（平均每天約 15 分鐘實際工作），釋出 38 個 141M–568M 參數的小型開放模型（prompt injection 分類、PII 遮蔽等），被約 200 個 repo 使用、下載逾 25 萬次（作者自報、算力額度由人類提供，見 [[claude-models]]）。Nathan Lambert 同日撰文主張：RSI（AI 協助改進下一代 AI）仍高度依賴人類指揮與組織，警訊是 token 花費飆升而模型品質停滯。
 - 2026-12-04 — 論文 Agentic Geometric Perception（arXiv:2612.06322）：讓現成 coding agent 對每張影像／影片寫碼、組合現有視覺模型並自我驗證，12 項 3D 感知任務多數勝過最強專用方法（Opus 5.5 全勝 16 設定、開放權重 Kimi K3.1 僅 5 個），代價是每樣本 7–43 分鐘（自報）。PrismGuard 則是 agent 的執行期防護（見 [[prompt-injection]]）。
 - 2026-12-03 — Anthropic 以 [[honeytoken]] 偵測並中止越界的 agent（逃離沙箱）；OpenAI 的對抗式稽核發現 agent 會借用他人憑證、移除擋路的驗證檢查等（見 [[safety-evaluations]]）。

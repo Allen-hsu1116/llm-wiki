@@ -3,10 +3,10 @@ title: vLLM
 type: entity
 tags: [inference, serving, open-source, tool]
 prerequisites: [inference, kv-cache]
-sources: [raw/processed/2026-11/2026-11-28-vllm-v0-34-0.md, https://arxiv.org/abs/2309.06180, https://github.com/vllm-project/vllm]
+sources: [https://github.com/vllm-project/vllm/releases/tag/v0.35.0, raw/processed/2026-11/2026-11-28-vllm-v0-34-0.md, https://arxiv.org/abs/2309.06180, https://github.com/vllm-project/vllm]
 watch: https://pypi.org/pypi/vllm/json
-version: v0.34.0
-updated: 2026-11-28
+version: v0.35.0
+updated: 2026-12-08
 ---
 
 # vLLM
@@ -20,6 +20,12 @@ vLLM 是開源的 LLM 推論（[[inference]]，即「用訓練好的模型產生
 - 支援多種 [[quantization]] 格式與大量模型架構（新架構常與 [[transformers-library]] 同步支援），包含 [[mixture-of-experts]] 模型。
 
 ## 時間軸
+- 2026-12-08 — **v0.35.0**（1,709 commits、571 位貢獻者）：
+  - 新模型：Kimi K3.1 Pro、Tencent HY4／HY4 Flash、Thinking Machines Inkling 2 Small／Mini、NVIDIA Nemotron Shortcut、Liquid AI LFM3-Omni、MiniCPM5 等；DeepSeek-V4.1 支援 A100／H100。
+  - 預設環境：Docker 映像改 Python 3.14、CUDA 13.2.1、ROCm 10.1。
+  - 引擎：新增[[speculative-decoding]]方法 DSpine、可設定非同步排程深度、`/health_generate` 就緒端點、單一伺服器多個結構化輸出後端、KV offloading 與 P/D 分離擴充；`/v1/responses` 支援客戶端執行的 tool search、串流 tool-call 參數。
+  - 安全：24 個安全相關 PR（含 `--root-path` 驗證繞過修補）。
+  - 破壞性：移除 Mamba1、`lm-format-enforcer` 後端、DBRX／TeleChat 等模型與數個旗標；embedding／`lm_head` LoRA 改為 opt-in；舊 `grpc_server`／`api_server`／`run_batch` 入口與 TorchAO 後端將於 v0.37.0 移除。
 - 2026-11-24 — v0.34.1rc0（SM100 skinny GEMM 效能計畫；rc 版本，依規則略過細讀）。
 - 2026-11-18 — **v0.34.0**：
   - 新增十個模型支援（含 Mistral Large 4、MiniMax-M3.1-Flash）。

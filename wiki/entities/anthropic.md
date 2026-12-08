@@ -4,7 +4,7 @@ type: entity
 tags: [company, anthropic, claude, safety]
 prerequisites: [llm-agent]
 sources: [raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, raw/processed/2026-12/2026-12-05-ai-ecc-nsa-speculation.md, https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 # Anthropic
@@ -19,6 +19,7 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 - **研究**：agent 記憶（[[agent-memory]]）、可解釋性（transformer circuits 系列，見 [[hidden-state]]）。
 
 ## 時間軸
+- 2026-12-08 — Usage Policy 與網路安全防護更新：禁止使用 Claude 開發新穎或改良的方法來破解廣泛使用的密碼學（Simon Willison 引述 Anthropic changelog；與 12-05 聯合聲明脈絡一致）。
 - 2026-12-07 — Nathan Lambert〈RSI's human factors〉主張組織品質與人類動機是 RSI 預測常忽略的瓶頸，並個人認為 Anthropic 動機最強、安全性不如 OpenAI／Gemini（作者個人意見）；Import AI 484 的 Horizon 實驗以 Claude Opus 5.5 驅動 agent 自主釋出 38 個小模型（見 [[llm-agent]]）。
 - 2026-12-04 — Jared Kaplan〈Measuring model capabilities for pacing the frontier〉：公開 Anthropic 的 pretraining loss 曲線（OpenAI、MAI 之後第三家），但主張 loss 不宜單獨當限速依據：Sonnet 3.5/3.6/3.7 loss 幾乎相同、AECI 卻 130→133→140（RL 後訓練之功）；建議結合整體能力指標、規避監控評測與 AI 加速 AI 研究程度；多數 2026 Claude 模型訓練算力 <1e26 FLOPs；錯誤對齊分數隨預訓練模型變大而下降（Haiku 5.5 3.19→Fable 5.2 2.67，作者稱僅暗示性證據；自報；見 [[pretraining]]、[[scaling-laws]]）。
 - 2026-12-05 — 與 OpenAI 聯合聲明：兩家研究員在測試未發布模型時各自獨立發現部分網際網路密碼學的數學弱點（未公開演算法與細節），稱不影響 NIST 後量子標準、非立即威脅；已通報美國政府，並把自家 PQC 遷移提前到 2027 上半年、對方法保密（原始公告；HN 上另有「可能是 ECC 弱點」的未證實推測，見 [[updates/2026-12]]）。

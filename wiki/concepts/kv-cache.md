@@ -4,7 +4,7 @@ type: concept
 tags: [inference, memory, attention, vllm]
 prerequisites: [attention, token, inference]
 sources: [https://arxiv.org/abs/2309.06180, https://huggingface.co/docs/transformers/main/en/kv_cache, https://huggingface.co/blog/optimize-llm, https://arxiv.org/abs/1706.03762]
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # KV 快取 (KV Cache)
@@ -65,6 +65,7 @@ while not done:                  # decode：每步只新增一筆
 - 與 [[rag]]：RAG 是把外部文件塞進 prompt；KV cache 則是加速「已在 prompt 裡」的內容。
 
 ## 實例
+- 2026-12-08 — LoopMax 讓草稿器重用 looped 目標模型「最後一輪迴圈」的 KV cache 前綴（比用第一輪好 18–48%），見 [[speculative-decoding]]。
 - 2023-09：PagedAttention／vLLM 發表，成為開源推論引擎主流（[[vllm]]）。
 - 2026-11-18：vLLM v0.34.0 block size 16→64、extensible KV cache 預設啟用（[[vllm]]）。
 - 2026-11-21：transformers v5.24.0 把 `past_key_values`、`cache_params` 更名為 `cache`，舊名仍可用但有 deprecation 警告（[[transformers-library]]）。

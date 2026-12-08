@@ -3,8 +3,8 @@ title: Looped Transformer（迴圈式 Transformer）
 type: concept
 tags: [architecture, transformer, recurrence]
 prerequisites: [transformer, parameters, hidden-state, inference]
-sources: [raw/processed/2026-11/2026-11-28-glm-5-4.md, raw/processed/2026-11/2026-11-28-transformers-v5-24-0.md, https://arxiv.org/abs/2409.15647, https://arxiv.org/abs/1807.03819]
-updated: 2026-11-28
+sources: [raw/processed/2026-12/2026-12-08-loopmax.md, raw/processed/2026-11/2026-11-28-glm-5-4.md, raw/processed/2026-11/2026-11-28-transformers-v5-24-0.md, https://arxiv.org/abs/2409.15647, https://arxiv.org/abs/1807.03819]
+updated: 2026-12-08
 ---
 
 # Looped Transformer（迴圈式 Transformer）
@@ -41,6 +41,7 @@ out = head(h)
 - 對比 [[reasoning-models]]：推理模型靠輸出更多文字 token（[[prompting]] 式的思維鏈）來多想；looped 是在內部向量空間多算幾輪，不產生額外文字。
 
 ## 實例
+- 2026-12-08 — LoopMax 論文：專為 looped 模型設計的[[speculative-decoding]]，解決「迴圈多、解碼慢」；自報在 Ouro／Huginn 等三個模型上平均加速 9.90 倍（SGLang 服務最高 14.3 倍），輸出與原模型一致（僅測三個模型、多為 batch size 1）。
 - 2026-11-23 — Z.ai 的 GLM-5.4 是其第一個 looped transformer（[[glm]]）；權重尚未公開，來源文中無參數量與正式 [[benchmark]]。
 - 2026-11-20 — [[thinking-machines-lab]] 的 Inkling 2 Mini 採 looped 設計；2026-11-21 起 NVIDIA Dory 與之一同獲 [[transformers-library]] v5.24.0 支援。
 

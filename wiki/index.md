@@ -32,6 +32,7 @@
 - [[inference]] — 生成回答的過程，與訓練的差別
 - [[kv-cache]] — 重用已算過的 attention 結果（類似 memoization）
 - [[quantization]] — 用較少位元表示權重
+- [[speculative-decoding]] — 小草稿先猜、大模型一次驗證的無損加速
 - [[mixture-of-experts]] — 稀疏啟用的專家混合架構
 - [[open-weights]] — 公開權重的模型與授權
 - [[multimodal]] — 同時處理文字、圖片、音訊等
@@ -80,7 +81,7 @@
 - [[glm]] — Z.ai 的 GLM 系列（GLM-5.4 為首個 looped transformer）
 
 ### 工具與函式庫
-- [[vllm]] — 開源 LLM 推論服務引擎（v0.34.0）
+- [[vllm]] — 開源 LLM 推論服務引擎（v0.35.0）
 - [[llama-cpp]] — 純 C/C++ 的本機推論函式庫與 GGUF 格式
 - [[transformers-library]] — Hugging Face Transformers（v5.27.0）
 - [[qwen]] — 阿里 Qwen 系列（Qwen4-35B-A3B：線性＋稀疏注意力混合 MoE）

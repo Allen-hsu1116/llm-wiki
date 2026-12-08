@@ -4,7 +4,7 @@ type: entity
 tags: [company, google, deepmind, gemini]
 prerequisites: [multimodal, reinforcement-learning]
 sources: [https://deepmind.google/blog/introducing-alphaproof-code/, https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/, https://en.wikipedia.org/wiki/Google_DeepMind, https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/]
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Google DeepMind
@@ -18,6 +18,7 @@ Google DeepMind 是 Google 旗下的 AI 研究與產品團隊。DeepMind 於 201
 - 與 Google Quantum AI 等團隊合作做 AI for science。
 
 ## 時間軸
+- 2026-12-08 — 發表圖像模型 Nano Banana 3（精確編輯、圖層、SVG 輸出；詳見 [[gemini]]）。
 - 2026-12-07 — Import AI 484 補充 CellGemma 細節：以 10 個資料集（15,905 種擾動、235 株細胞）微調，自報在 32 個分佈外評測中以前代 27B 模型約六分之一大小捕捉 49% 真實訊號（群體平均基線 33%），單張工作站 GPU 可跑。
 - 2026-12-01 — 發表 **CellGemma**：以 Gemma 4 E4B 架構、Apache 2.0 開放的細胞反應預測模型，訓練於 5.64 億個細胞狀態，可預測藥物／cytokine／CRISPR 擾動；在 GPNMB 的 CAR T 概念驗證中，預測藥物於甲狀腺癌細胞株增加標靶表現（自報，單一癌種）。
 - 2026-11-24 — Mass Spec Skills for Google Antigravity：用 agent 工作流程註解質譜「暗物質」，並提供 1 萬名科學家六個月最高用量方案（[[gemini]]、[[llm-agent]]）。

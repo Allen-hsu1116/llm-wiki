@@ -141,3 +141,13 @@
 2026-12-07 | skipped | https://github.com/unslothai/unsloth
 2026-12-07 | skipped | https://arxiv.org/abs/2612.04464
 2026-12-07 | skipped | https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/
+2026-12-08 | taken | https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+2026-12-08 | taken | https://arxiv.org/abs/2612.11533
+2026-12-08 | taken | https://openai.com/index/vulnerability-response-with-ai
+2026-12-08 | taken | https://openrouter.ai/state-of-ai/2026
+2026-12-08 | taken | https://simonwillison.net/2026/Dec/8/anthropic/
+2026-12-08 | skipped | https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
+2026-12-08 | skipped | https://simonwillison.net/2026/Dec/8/earshot/
+2026-12-08 | skipped | https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/
+2026-12-08 | skipped | https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
+2026-12-08 | skipped | https://arxiv.org/abs/2612.10884

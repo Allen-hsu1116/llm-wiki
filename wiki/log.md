@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-08 — ingest：每日 fetch
+- **抓取 4 篇**：Nano Banana 3（DeepMind）、論文 LoopMax、OpenAI〈Vulnerability response with AI〉（併 Simon Willison 引述的 Anthropic 密碼學使用政策）、OpenRouter〈State of AI 2026〉（HN）。
+- **新增頁面**：[[speculative-decoding]]。**更新**：vllm、gemini、google-deepmind、openai、anthropic、looped-transformer、kv-cache、llm-agent、multimodal、updates/2026-12、index。
+- **Watchlist**：vLLM 0.34.0 → **0.35.0**（已寫入）；transformers 5.27.0、vllm-sr 0.5.0 無變化；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則：LoopMax；其餘高票為駕駛／機器人／視覺略過） |
+| Anthropic News | 無新項目（政策更新經 Simon Willison 引述收錄） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | ok（1 則：vulnerability response） |
+| Google DeepMind Blog | ok（1 則：Nano Banana 3） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目（頁面無可解析項目） |
+| DeepSeek | 無新項目 |
+| Mistral News | 無新項目 |
+| Simon Willison | ok（1 則：Quoting Anthropic；Earshot 略過） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新收錄（Top 100 papers、Apify 等略過） |
+| Hacker News | ok（1 則：OpenRouter State of AI） |
+| GitHub Trending | 失敗（curl HTTP 403；本次未再以 WebFetch 補查，無新收錄） |
+| Hugging Face Trending | 無新項目（僅確認 DeepSeek 組織頁無新模型） |
+- **待補**：Hy-Math、omlx、Flux 3.1、Qwen4／MiniMax-M4 技術報告、Cohere Transcribe 2、Earshot、GitHub Trending 補查。
+
 ## 2026-12-07 — ingest：每日 fetch
 - **抓取 4 篇**：論文 MiniMax Sparse Attention 2（僅讀前 100K 字元）、HN〈Vitalik：AI 數學與次 n·log n 乘法〉（僅讀前 100K 字元，二手整理）、Interconnects〈RSI's human factors〉、Import AI 484（Horizon／CellGemma）。
 - **新增頁面**：無。**更新**：minimax、kv-cache、llm-agent、google-deepmind、openai、anthropic、transformers-library、updates/2026-12、index。
