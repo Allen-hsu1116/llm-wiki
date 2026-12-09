@@ -151,3 +151,16 @@
 2026-12-08 | skipped | https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/
 2026-12-08 | skipped | https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
 2026-12-08 | skipped | https://arxiv.org/abs/2612.10884
+2026-12-09 | taken | https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+2026-12-09 | taken | https://weightspacelabs.ai/theta/
+2026-12-09 | taken | https://arxiv.org/abs/2612.05657
+2026-12-09 | taken | https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+2026-12-09 | taken | https://arxiv.org/abs/2612.09310
+2026-12-09 | skipped | https://arxiv.org/abs/2612.11567
+2026-12-09 | skipped | https://arxiv.org/abs/2612.12838
+2026-12-09 | skipped | https://openai.com/index/how-much-water-and-electricity-does-ai-use
+2026-12-09 | skipped | https://openai.com/index/violence-interventions-in-chatgpt
+2026-12-09 | skipped | https://openai.com/index/mazda-openai-automotive-design-astra
+2026-12-09 | skipped | https://github.com/hindsightai/hindsight
+2026-12-09 | skipped | https://github.com/magnitudedev/magnitude
+2026-12-09 | skipped | https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/

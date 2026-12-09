@@ -62,6 +62,7 @@
 - [[agent-harness]] — harness 與 context 自管理：Freehand、Self-Context
 - [[honeytoken]] — 誘餌資料兼拒絕字串：偵測並中止越界的 AI agent
 - [[llm-as-judge]] — 用另一個 LLM 依 rubric 評分開放式輸出
+- [[weight-space-models]] — 以神經網路權重當資料的模型（Theta）
 
 ## Entities
 
@@ -89,6 +90,8 @@
 - [[minimind]] — 從零訓練 64M 參數 LLM 的教學專案（GitHub Trending）
 - [[vllm-semantic-router]] — vLLM 生態的智慧路由層與 Decision 3.0 決策模型（v0.5.0）
 
+- [[kimi]] — Moonshot AI 的 Kimi 系列（K3.1 Pro 開放權重、AISI 資安評測）
+- [[github-copilot]] — GitHub Copilot 與多模型 agent Fusion
 - [[microsoft-mai]] — Microsoft AI 的 MAI 模型（MAI Transcribe 2.5 語音辨識）
 
 ### 決策模型

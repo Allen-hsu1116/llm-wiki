@@ -1,0 +1,29 @@
+---
+title: Kimi（Moonshot AI）
+type: entity
+tags: [model, open-weights, moonshot, kimi]
+prerequisites: [open-weights, llm-agent]
+sources: [raw/processed/2026-12/2026-12-09-aisi-kimi-k3-1-cyber-ranges.md, raw/processed/2026-12/2026-12-09-harnesstax-coding-agent-harness.md, https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges]
+updated: 2026-12-09
+---
+
+# Kimi（Moonshot AI）
+
+## 是什麼
+Kimi 是中國公司 Moonshot AI（月之暗面）的大型語言模型系列，近代版本以[[open-weights]]（公開權重，可自行下載執行）釋出，主打 agent 與程式任務。本 wiki 目前只有零散記錄，資料不足處待補。
+
+## 核心特色
+- 開放權重但能力接近封閉前沿：英國 AISI 的測試顯示 Kimi K3.1 Pro 在資安攻擊模擬上與封閉的 [[claude-models]] Mythos 5 相當（見 [[safety-evaluations]]）。
+- 被 vLLM v0.35.0 列為新支援模型（[[vllm]]）；Artificial Analysis 指數中被 [[ergo]] 頁面稱為最高的開放權重模型之一。
+- 學術研究常拿 Kimi K3 當「開放權重」代表，與 Claude、GPT 對照（如 HarnessTax，見 [[agent-harness]]）。
+
+## 時間軸
+- 2026-12-08 — AISI 發布：Kimi K3.1 Pro（2026-10 發布、11 月釋出權重）在 Doing Life 資安 range 3/10 次完整攻破（Mythos 5 為 2/10）；最難的 Zero Energy 兩者皆未攻破；不拒絕資安任務，成功 run 平均 API 費用約 $42。AISI 認為封閉模型與開放權重的差距約 4.5 個月，落在先前估計的 4–7 個月內。
+- 2026-12-08 — vLLM v0.35.0 新增支援 Kimi K3.1 Pro。
+
+## 相關頁面
+- [[open-weights]]、[[safety-evaluations]]、[[claude-models]]、[[vllm]]、[[ergo]]、[[updates/2026-12]]
+
+## 來源
+- raw/processed/2026-12/2026-12-09-aisi-kimi-k3-1-cyber-ranges.md
+- https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges

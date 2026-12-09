@@ -47,6 +47,7 @@ for x in data:
 - 2025-01 DeepSeek-R1：以 R1 產生的推理資料蒸餾出基於 Qwen 與 Llama 的小型推理模型並開放權重。arXiv 2501.12948。
 - 2026-11-20 OpenAI 討論對抗式蒸餾的防禦（廠商單方說法）→ [[adversarial-distillation]]、[[gpt]]。
 - 小型混合專家模型等小模型的訓練也常借助大模型產出的資料（[[mixture-of-experts]]）。
+- 2026-12 ECOS（arXiv 2612.09310）：on-policy self-distillation（學生對自己取樣的輸出學習，老師為看得到正確答案的自己）加 reward extrapolation 會出現「探索崩潰」（輸出變短、熵近 0）；ECOS 在更新前限制熵減幅度，Qwen3 1.7B/4B/8B 平均準確率 62.5／69.1／70.3，勝過 ExOPSD 2.3／1.6／3.2 點（自報；多數增益在 2 點內）→ [[rlvr]]。
 
 ## 相關頁面
 [[adversarial-distillation]]、[[fine-tuning]]、[[quantization]]、[[inference]]、[[reinforcement-learning]]、[[open-weights]]、[[safety-evaluations]]

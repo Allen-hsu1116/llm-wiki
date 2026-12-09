@@ -33,6 +33,7 @@ Harness 是包住模型的那層程式：把 context 送給模型、執行它要
 
 ## 實例
 - 2026-12-01 — Freehand、Self-Context 論文（見上）。
+- 2026-12 HarnessTax（arXiv 2612.05657）：固定模型換 harness（Claude Code／Codex CLI／極簡 Pi），成功率標準差僅 1.8 點（換模型為 15.9 點），但成本中位差 1.33×、最高 5.1×；subagent 使成本 3–14× 卻無顯著增益；工具輸出截 2,000 token 省 14–26%。→ [[github-copilot]]（Fusion 以多模型調度降成本）、[[kimi]]。
 
 ## 相關頁面
 - [[llm-agent]]、[[agent-memory]]、[[context-window]]、[[tool-use]]、[[prompting]]

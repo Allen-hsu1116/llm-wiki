@@ -41,6 +41,7 @@ updated: 2026-11-30
 - 2026-11-13 — Anthropic 發表此指南；其發布的 Fable 5.2 安全數據（如誤擋合法請求比 5.1 少約 55%）多屬自評（見 [[claude-models]]）。
 - 2026-11-30 — Anthropic（Dario Amodei）與 OpenAI 同日發表治理主張：Anthropic 提議對前沿模型做強制測試與稽核、嵌入式評估員，並對遞迴自我改進設 60–90 天速限；OpenAI 提議以「可監控性」等指標設定能力門檻（見 [[anthropic]]、[[openai]]；皆為自報立場）。
 - 2026-11-20 — OpenAI 以自適應紅隊量測對蒸餾的防禦（見 [[adversarial-distillation]]、[[gpt]]）。
+- 2026-12-08 AISI 新 cyber range（Doing Life、DL Advanced、Zero Energy）：Kimi K3.1 Pro 與 Claude Mythos 5 在 DL 完整攻破 3/10 vs 2/10，兩者皆未攻破 Zero Energy；GPT-6／6.2 Astra 每次完成的 run 都解出 ZE（AISI 另報告）。限制：無主動防守、觸發警報無懲罰 → [[kimi]]、[[claude-models]]、[[open-weights]]。
 
 ## 相關頁面
 - [[honeytoken]]
