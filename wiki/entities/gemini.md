@@ -4,7 +4,7 @@ type: entity
 tags: [google-deepmind, model-family, gemini]
 prerequisites: [llm-agent, multimodal]
 sources: [raw/processed/2026-12/2026-12-05-mmm-bench.md, raw/processed/2026-11/2026-11-28-gemini-quantum-agents.md, https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/, https://ai.google.dev/gemini-api/docs/changelog, https://blog.google/intl/en-mena/company-news/technology/gemini-4-argon-our-next-era-of-frontier-intelligence/, https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/, https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/, https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/, https://blog.google/technology/ai/google-gemini-ai/, https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/, https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/]
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 # Gemini（Google DeepMind 模型系列）
@@ -27,6 +27,7 @@ Gemini 是 Google（主要由 Google DeepMind 團隊）開發的大型語言模�
 - 早期世代主打長 [[context-window]] 與 [[mixture-of-experts]] 架構（Gemini 1.5 Pro，2024-02，第三方整理）。
 
 ## 時間軸
+- 2026-12-10 — **Gemini Transcribe 1／Transcribe Live 1**（語音轉文字，新命名規則首批）：Live 1 做串流與 8kHz 電話音質（88 語言），Transcribe 1 做最長 8 小時批次、逐字時間戳、15 分鐘內最多 8 位說話者分離（93 語言）；皆支援 1,000 個自訂詞彙。自報 Artificial Analysis 非串流 WER 2.2%（前代 2.6%）、串流 2.6%；於 Gemini API、AI Studio、Gemini app 與 YouTube 自動字幕上線，無價格資訊（[[multimodal]]）。
 - 2026-12-08 — **Nano Banana 3**（圖像模型）：點選／塗鴉選取物件只改該物件、圖層拆分並補全被遮區域、hex 色碼與字體控制、透明背景、可編輯 SVG 輸出；原生 1K／2K、可升至 4K／8K；所有圖含 SynthID 與 C2PA 標記。於 Gemini app、Search、Gemini API（付費）、AI Studio、Flow、Adobe／Figma Weave／Comfy 分階段開放（自報、無基準分數；[[multimodal]]）。
 - 2026-12-05 — MMM-Bench：Gemini 4 Neon 平均 −$256、1 筆銷售，兩次捏造生日、承諾未提供服務；見 [[benchmark]]。
 - 2026-12-01 — DeepMind 的開源 CellGemma（基於 Gemma 4 E4B，非 Gemini 本體）發表，把基因當 token、預測細胞對治療的反應；詳見 [[google-deepmind]]。
@@ -55,6 +56,8 @@ Gemini 是 Google（主要由 Google DeepMind 團隊）開發的大型語言模�
 - [[tool-use]]
 
 ## 來源
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+- raw/processed/2026-12/2026-12-10-gemini-transcribe-1.md
 - https://blog.google/intl/en-mena/company-news/technology/gemini-4-argon-our-next-era-of-frontier-intelligence/
 - https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
 - https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/

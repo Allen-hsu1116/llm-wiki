@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-10 — ingest：每日 fetch
+- **抓取 5 篇**：Google Gemini Transcribe 1（HN）、Latent Space〈Decision Models for Security〉、論文 Action Decision Models（讀全文前 10 萬／11.9 萬字元）、論文 The Erasure Index（讀前 10 萬／14.2 萬字元）、OpenAI〈Reconstructing molecular structures with AI〉。
+- **新增頁面**：unlearning。**更新**：decision-model、jev、gemini、openai、safety-evaluations、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、transformers 5.27.0、vllm-sr 0.5.0 皆無新版（PyPI）；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（2 則：ADM、Erasure Index；MiniMax Code、Looped LM scaling 等略過） |
+| Anthropic News | 無新項目（列表頁無日期） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | ok（1 則：分子結構；其餘政策／公益略過） |
+| Google DeepMind Blog | 無新項目（RSS 無可解析項目） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF 最新 V4.1-Flash-1017） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新收錄（Quoting Claude Model 4、Datasette 本機 LLM 略過） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | ok（1 則：Decision Models for Security；Lovable、AINews 略過） |
+| Hacker News | ok（1 則：Gemini Transcribe；House 法案為推文略過） |
+| GitHub Trending | 失敗（curl HTTP 403；本次未補查 WebFetch） |
+| Hugging Face Trending | 無新項目（Qwen4、Ergo、Nanbeige4.3 等；未深入） |
+- **待補**：Hy-Math、omlx、Flux 3.1、Qwen4／MiniMax-M4 技術報告、MiniMax Code、GitHub Trending 補查、House 開放權重法案（待可靠來源）。
+
 ## 2026-12-09 — ingest：每日 fetch
 - **抓取 5 篇**：英國 AISI〈Kimi K3.1 Pro vs Claude Mythos 5 cyber ranges〉（HN）、Theta 權重空間基礎模型（HN）、論文 HarnessTax、GitHub Copilot Fusion（HN）、論文 ECOS。
 - **新增頁面**：kimi、github-copilot、weight-space-models。**更新**：distillation、agent-harness、open-weights、safety-evaluations、updates/2026-12、index。

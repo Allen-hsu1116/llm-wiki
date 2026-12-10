@@ -164,3 +164,13 @@
 2026-12-09 | skipped | https://github.com/hindsightai/hindsight
 2026-12-09 | skipped | https://github.com/magnitudedev/magnitude
 2026-12-09 | skipped | https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/
+2026-12-10 | taken | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+2026-12-10 | taken | https://latent.space/p/decision-models-security/
+2026-12-10 | taken | https://arxiv.org/abs/2612.11711
+2026-12-10 | taken | https://arxiv.org/abs/2612.05870
+2026-12-10 | taken | https://openai.com/index/reconstructing-molecular-structures-with-ai
+2026-12-10 | skipped | https://arxiv.org/abs/2612.13801
+2026-12-10 | skipped | https://arxiv.org/abs/2612.13385
+2026-12-10 | skipped | https://latent.space/p/lovable/
+2026-12-10 | skipped | https://simonwillison.net/2026/Dec/10/
+2026-12-10 | skipped | https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf

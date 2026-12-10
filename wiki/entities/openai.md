@@ -4,7 +4,7 @@ type: entity
 tags: [company, openai, gpt]
 prerequisites: [pretraining, reasoning-models]
 sources: [raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, https://en.wikipedia.org/wiki/OpenAI, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, https://openai.com/index/new-tools-for-building-agents/]
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 # OpenAI
@@ -19,6 +19,7 @@ OpenAI 是總部在舊金山的 AI 公司，2015 年 12 月以非營利組織成
 - **安全與防禦**：對抗式蒸餾防禦（[[adversarial-distillation]]）。
 
 ## 時間軸
+- 2026-12-10 — 〈Reconstructing molecular structures with AI〉：與 Ligo Biosciences 推出 CryoAnalysisBench（100 個冷凍電子顯微鏡任務）；GPT-6.2 Astra 在 Codex harness 中（常自寫 GPU 工具）三個標準樣本解析度與公布值差 0.1 Å 內，80% 以上複合體模型 lDDT ≥0.85；多在較簡單複合體達專家水準，失敗多因早期決策累積（自報、精選案例；[[llm-agent]]、[[agent-harness]]）。
 - 2026-12-08 — 發表〈Vulnerability response with AI〉：Searchlight Cyber 用 Codex 與 Daybreak 模型分析二進位檔，找到影響 Microsoft Exchange／SharePoint 的漏洞鏈 NemesIIS（Exchange 可免登入遠端執行程式碼），Microsoft 已修補；10 月另有模型發現 PHP 嚴重漏洞；Daybreak 擴大開放給受信任資安研究者與開源維護者（廠商自述，無量化數據；[[llm-agent]]）。
 - 2026-12-08 — OpenRouter 年度報告顯示 Anthropic、OpenAI、Google 輪流領先封閉模型支出（見 [[llm-agent]]）。
 - 2026-12-07 — HN 上 Vitalik 部落格盤點近期 AI 演算法成果：OpenAI 數學 repo 的次 n·log n 整數乘法預印本（改以非 2 冪、不同質數乘積寬度的 FFT／Walsh 變換，加速幅度極小、屬「galactic」不實用）與 2026-10-02 的 O(n^(9/4)) 矩陣乘法預印本；文章未說明驗證流程，橢圓曲線攻擊僅為傳聞（二手整理，未讀原預印本；見 [[formal-verification]]）。
@@ -41,6 +42,8 @@ OpenAI 是總部在舊金山的 AI 公司，2015 年 12 月以非營利組織成
 [[gpt]]、[[adversarial-distillation]]、[[anthropic]]、[[google-deepmind]]、[[updates/2026-11]]
 
 ## 來源
+- https://openai.com/index/reconstructing-molecular-structures-with-ai
+- raw/processed/2026-12/2026-12-10-openai-cryoem.md
 - https://openai.com/index/how-we-measure-alignment
 - https://en.wikipedia.org/wiki/OpenAI
 - https://openai.com/index/openai-api/
