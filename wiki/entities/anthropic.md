@@ -4,7 +4,7 @@ type: entity
 tags: [company, anthropic, claude, safety]
 prerequisites: [llm-agent]
 sources: [raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, raw/processed/2026-12/2026-12-05-ai-ecc-nsa-speculation.md, https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 # Anthropic
@@ -19,6 +19,7 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 - **研究**：agent 記憶（[[agent-memory]]）、可解釋性（transformer circuits 系列，見 [[hidden-state]]）。
 
 ## 時間軸
+- 2026-12-09 — 對齊團隊〈Pretraining data can play a large role in misalignment〉：從頭預訓練的研究模型顯示，過濾高風險預訓練資料（窄 0.15%／寬 3% token）可降低自發性錯位（最大尺寸 1–2%→0.3–0.9%）但無法消除，後訓練後差距縮小；生產模型旗標率隨能力由 <1% 升至約 25%（自報）。詳見 [[pretraining-misalignment]]。
 - 2026-12-08 — Usage Policy 與網路安全防護更新：禁止使用 Claude 開發新穎或改良的方法來破解廣泛使用的密碼學（Simon Willison 引述 Anthropic changelog；與 12-05 聯合聲明脈絡一致）。
 - 2026-12-07 — Nathan Lambert〈RSI's human factors〉主張組織品質與人類動機是 RSI 預測常忽略的瓶頸，並個人認為 Anthropic 動機最強、安全性不如 OpenAI／Gemini（作者個人意見）；Import AI 484 的 Horizon 實驗以 Claude Opus 5.5 驅動 agent 自主釋出 38 個小模型（見 [[llm-agent]]）。
 - 2026-12-04 — Jared Kaplan〈Measuring model capabilities for pacing the frontier〉：公開 Anthropic 的 pretraining loss 曲線（OpenAI、MAI 之後第三家），但主張 loss 不宜單獨當限速依據：Sonnet 3.5/3.6/3.7 loss 幾乎相同、AECI 卻 130→133→140（RL 後訓練之功）；建議結合整體能力指標、規避監控評測與 AI 加速 AI 研究程度；多數 2026 Claude 模型訓練算力 <1e26 FLOPs；錯誤對齊分數隨預訓練模型變大而下降（Haiku 5.5 3.19→Fable 5.2 2.67，作者稱僅暗示性證據；自報；見 [[pretraining]]、[[scaling-laws]]）。
@@ -39,7 +40,7 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 > ⚠️ 待確認：Wikipedia 提及的融資額度與估值、上市等財務事件，本 wiki 未以第一手來源核對，故不收錄數字。
 
 ## 相關頁面
-[[honeytoken]]、[[claude-models]]、[[mcp]]、[[agent-memory]]、[[safety-evaluations]]、[[adversarial-distillation]]、[[openai]]、[[google-deepmind]]、[[updates/2026-11]]
+[[pretraining-misalignment]]、[[honeytoken]]、[[claude-models]]、[[mcp]]、[[agent-memory]]、[[safety-evaluations]]、[[adversarial-distillation]]、[[openai]]、[[google-deepmind]]、[[updates/2026-11]]
 
 ## 來源
 - https://www.anthropic.com/research/measuring-capabilities-pacing-frontier

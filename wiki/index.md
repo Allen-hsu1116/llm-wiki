@@ -64,6 +64,8 @@
 - [[llm-as-judge]] — 用另一個 LLM 依 rubric 評分開放式輸出
 - [[unlearning]] — 讓訓練完的模型忘掉特定知識；壓抑 vs 抹除與 Erasure Index
 - [[weight-space-models]] — 以神經網路權重當資料的模型（Theta）
+- [[pretraining-misalignment]] — 預訓練資料造成的自發性錯位與資料過濾（Anthropic）
+- [[latent-knowledge]] — 模型學過但取不到／用不上的知識：probe 與干預的證據強弱
 
 ## Entities
 
@@ -78,7 +80,7 @@
 
 ### 模型系列
 - [[claude-models]] — Anthropic 的 Claude 系列（含 Fable／Mythos 5.2）
-- [[gpt]] — OpenAI 的 GPT 系列（含 GPT-6 蛋白質設計、對抗式蒸餾防禦）
+- [[gpt]] — OpenAI 的 GPT 系列（含 GPT-6.3 Astra、蛋白質設計、對抗式蒸餾防禦）
 - [[gemini]] — Google DeepMind 的 Gemini 系列（含 Gemini 4 Argon／Carbon／Neon／Hydrogen、量子演算法 agent、Transcribe 1）
 - [[glm]] — Z.ai 的 GLM 系列（GLM-5.4 為首個 looped transformer）
 
@@ -88,6 +90,7 @@
 - [[transformers-library]] — Hugging Face Transformers（v5.27.0）
 - [[qwen]] — 阿里 Qwen 系列（Qwen4-35B-A3B：線性＋稀疏注意力混合 MoE）
 - [[ergo]] — Amazon 首個開放權重模型（1.1T MoE，2026-12）
+- [[context-mode]] — coding agent 外掛：大量工具輸出留本機沙箱、省 context（GitHub Trending）
 - [[minimind]] — 從零訓練 64M 參數 LLM 的教學專案（GitHub Trending）
 - [[vllm-semantic-router]] — vLLM 生態的智慧路由層與 Decision 3.0 決策模型（v0.5.0）
 

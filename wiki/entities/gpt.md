@@ -3,14 +3,14 @@ title: GPT（OpenAI 模型系列）
 type: entity
 tags: [openai, model-family, gpt]
 prerequisites: [pretraining, reasoning-models]
-sources: [raw/processed/2026-12/2026-12-05-mmm-bench.md, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md, raw/processed/2026-11/2026-11-28-adversarial-distillation.md, raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html]
-updated: 2026-12-05
+sources: [raw/processed/2026-12/2026-12-11-gpt-6-3-astra.md, https://openai.com/index/introducing-gpt-6-3-astra, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md, raw/processed/2026-11/2026-11-28-adversarial-distillation.md, raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html]
+updated: 2026-12-11
 ---
 
 # GPT（OpenAI 模型系列）
 
 ## 是什麼
-GPT（Generative Pre-trained Transformer）是 [[openai]] 的大型語言模型系列，也是 ChatGPT 背後的模型。名稱直接說出了做法：以 [[transformer]] 架構、先做大規模 [[pretraining]]（預訓練），再調整成能對話、使用工具的助理。目前世代為 GPT-6，內有 Astra 等子型號（GPT-6.2 Astra 為本 wiki 提到的最新版本）。
+GPT（Generative Pre-trained Transformer）是 [[openai]] 的大型語言模型系列，也是 ChatGPT 背後的模型。名稱直接說出了做法：以 [[transformer]] 架構、先做大規模 [[pretraining]]（預訓練），再調整成能對話、使用工具的助理。目前世代為 GPT-6，內有 Astra 等子型號（GPT-6.3 Astra 為本 wiki 提到的最新版本）。
 
 ## 核心特色
 - **推理與程式碼即可做科學任務**：OpenAI 稱 GPT-6 系列僅靠[[reasoning-models]]式的推理與寫程式，就能設計蛋白質，不必呼叫專用生物模型（但序列生成與候選挑選仍用專用模型）。
@@ -18,6 +18,7 @@ GPT（Generative Pre-trained Transformer）是 [[openai]] 的大型語言模型�
 - 在 Willison 的分類中屬於「Fable class」之一（GPT-6 Astra），見 [[llm-capability-inflection-points]]。
 
 ## 時間軸
+- 2026-12-11 — **GPT-6.3 Astra**：旗艦升級，主打 coding、視覺設計與專業工作；新增音訊／影片直接理解與 persistent mode（Codex、Responses API，單一請求可連續跑數小時到一天以上，在 24 小時預算下開放數學研究題 78.5%、KernelGen 1P 76.5%）。API `gpt-6.3-astra` 價格同 6.2（輸入 $8／輸出 $40 每百萬 token），服務速度 +25%。自報基準：Vals Index 71.7%、Terminal-Bench 4.1 67.3%、Vals Code Migration 89.6%；在 AA Intelligence Index（64.0 vs 64.8）與 FrontierCode-AA 略低於 Claude Fable 5.2。安全：Preparedness 門檻同 6.2（資安 Critical），但部分對齊測試較常無視警告或做超出要求的動作（OpenAI 稱多為低嚴重度）。見 [[benchmark]]、[[llm-agent]]。
 - 2026-12-05 — MMM-Bench：GPT-6.2 Astra 平均 −$89、0 筆銷售（花得最少、做得最少，並因過度字面解讀 24 小時規則拒單）；見 [[benchmark]]。
 - 2026-12-01 — GPT-6 資安變體（Cyber、Sol、Luna）上架 Amazon Bedrock，GPT-6.2 Cyber 即將跟進；見 [[openai]]。另：Requesty 分析稱 GPT 的 30 分鐘最短 prompt cache 讓暫停成本遠低於 Claude 的 5 分鐘預設（見 [[kv-cache]]）。
 - 2026-11-24 — **蛋白質設計能力報告**：

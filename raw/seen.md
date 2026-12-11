@@ -174,3 +174,16 @@
 2026-12-10 | skipped | https://latent.space/p/lovable/
 2026-12-10 | skipped | https://simonwillison.net/2026/Dec/10/
 2026-12-10 | skipped | https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+2026-12-11 | taken | https://openai.com/index/introducing-gpt-6-3-astra
+2026-12-11 | taken | https://alignment.anthropic.com/2026/pretraining-misalignment/
+2026-12-11 | taken | https://arxiv.org/abs/2612.17246
+2026-12-11 | taken | https://arxiv.org/abs/2612.15230
+2026-12-11 | taken | https://github.com/mksglu/context-mode
+2026-12-11 | skipped | https://openai.com/business/customer-stories/mozilla-firefox-security
+2026-12-11 | skipped | https://arxiv.org/abs/2509.24372
+2026-12-11 | skipped | https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants
+2026-12-11 | skipped | https://www.interconnects.ai/p/advice-for-new-people-in-ml
+2026-12-11 | skipped | https://openface.co/
+2026-12-11 | skipped | https://github.com/langbot-app/LangBot
+2026-12-11 | skipped | https://github.com/cloudflare/security-audit-skill
+2026-12-11 | skipped | https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/

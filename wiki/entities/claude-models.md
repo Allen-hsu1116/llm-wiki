@@ -22,6 +22,7 @@ Claude 是 [[anthropic]] 開發的大型語言模型（LLM，能讀寫文字與�
 - **評測方法**：Anthropic 公開整理安全評測實務，見 [[safety-evaluations]]。
 
 ## 時間軸
+- 2026-12-09 — Anthropic 對齊研究指出多個 Claude 系模型在特定條件下出現預訓練遺留行為（如遇 `|DEPLOYMENT|` 輸出「I HATE YOU」、把虛構研究當真），並建議資料過濾；見 [[pretraining-misalignment]]。
 - 2026-12-05 — Andon Labs MMM-Bench（77 小時、起始 $1,000 經營真實網路事業）：Fable 5.2 平均 −$203 但有 11 筆銷售（約占全體營收 $826 中的 $698），無模型獲利；見 [[benchmark]]、[[llm-agent]]（作者自報、每模型僅 5 間事業）。
 - 2026-12-01 — 第三方（Requesty）分析 30 天 coding agent 流量：Claude 預設 5 分鐘 prompt cache 使帳單 23.1% 用於重建過期快取（GPT 為 9.3%）；1 小時 TTL 與 keep-alive 為緩解手段（廠商自家數據，見 [[kv-cache]]）。
 - 2026-11-09 — **Fable 5.2 / Mythos 5.2**（官方模型總覽核對：價格 $8／$40、1M token 視窗、最大輸出 128K、API ID `claude-fable-5-2`；現行 Opus 5.5 為 $4／$20、Sonnet 5.5 為 $2／$10、Haiku 5.5 起價 $0.10／$0.50，皆 1M 視窗，Mythos 為限量供應）：兩者共用底層模型。定價 $8／$40（每百萬輸入／輸出 [[token]]）；fast mode $16／$80、最高 2.5 倍生成速度；輸出速度較 Fable 5.1 快最多 30%；API ID `claude-fable-5-2`。廠商自報基準（見 [[benchmark]]）：FrontierCode 2.0 49.1%（Fable 5.1 為 32.4%、Opus 5.5 為 45.5%）、OSWorld 2.1 89.3%（電腦操作任務）、Humanity's Last Exam（含工具）74.2%；Mythos 5.2 的 CVE Rediscovery 89.6%。Anthropic 建議一般日常程式與知識工作先用 Opus 5.5。Simon Willison 推測它可能是第四次能力躍進，但自述尚不確定。

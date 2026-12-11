@@ -94,6 +94,7 @@ h = h + feed_forward(norm(h))
 - 2021：Anthropic 的 transformer circuits 研究（Elhage 等）提出以 residual stream 分析模型：模型由 token embedding、一串殘差區塊、token unembedding 組成；attention 與 MLP 各自透過線性投影從 residual stream「讀」，再把結果以線性投影「加」回去，所有元件靠讀寫 stream 的不同子空間互相溝通（官方文章，已對照）。
 - 2023-02：LLaMA-7B 為 32 層、4096 維（見 [[parameters]]）。
 - 2026-11：Z.ai GLM-5.4 被報導為首個 looped transformer（權重未公開），核心就是在 hidden state 上重複套用同一組層 → [[glm]]、[[looped-transformer]]。
+- 2026-12 綜述整理如何用 probe 與干預判斷內部向量是否存有知識 → [[latent-knowledge]]。
 
 ## 相關頁面
 

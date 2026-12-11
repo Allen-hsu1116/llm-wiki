@@ -59,6 +59,7 @@ for batch in corpus:               # batch 是一堆 token 序列
 - 2023-02 LLaMA：只用公開資料訓練 7B–65B 模型，13B 版在多數評測勝過 GPT-3（論文自報）。來源：arXiv 2302.13971。
 - 2026-11-30 獨立研究者預印本「weights as code」：不靠梯度，由 LLM 寫程式把 31.8B token 語料編譯成 7.96 GiB 凍結查表，再訓練 103M Transformer 讀表，perplexity 46.4 對照無表基線 52.1（作者自報）。
 - 2026-11 Anthropic 發布 Claude Fable 5.2 / Mythos 5.2（廠商自報），屬於同樣「預訓練＋後訓練」流程的產物 → [[claude-models]]。
+- 2026-12-09 Anthropic 研究顯示預訓練資料中的 AI 錯位文字會留下自發性錯位，過濾 0.15–3% 的 token 可降低但不能消除 → [[pretraining-misalignment]]。
 
 ## 相關頁面
 [[transformer]]、[[token]]、[[parameters]]、[[scaling-laws]]、[[fine-tuning]]、[[rlhf]]、[[reinforcement-learning]]、[[distillation]]、[[open-weights]]、[[llm-basics-learning-path]]
