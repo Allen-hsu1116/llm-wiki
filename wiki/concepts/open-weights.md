@@ -3,8 +3,8 @@ title: 開放權重 (Open Weights)
 type: concept
 tags: [licensing, ecosystem, open-source]
 prerequisites: [parameters, pretraining]
-sources: [https://opensource.org/ai/open-source-ai-definition, https://arxiv.org/abs/2302.13971, https://arxiv.org/abs/2307.09288, https://ai.meta.com/llama/license/, https://huggingface.co/deepseek-ai/DeepSeek-R1, https://huggingface.co/Qwen/Qwen2.5-7B-Instruct, https://arxiv.org/abs/2508.06471]
-updated: 2026-11-29
+sources: [raw/processed/2026-12/2026-12-12-trace-act-open-weights.md, https://opensource.org/ai/open-source-ai-definition, https://arxiv.org/abs/2302.13971, https://arxiv.org/abs/2307.09288, https://ai.meta.com/llama/license/, https://huggingface.co/deepseek-ai/DeepSeek-R1, https://huggingface.co/Qwen/Qwen2.5-7B-Instruct, https://arxiv.org/abs/2508.06471]
+updated: 2026-12-12
 ---
 
 # 開放權重 (Open Weights)
@@ -59,6 +59,7 @@ updated: 2026-11-29
 - 「權重待公開」：廠商有時先以 API 發表、之後再釋出權重，或始終不釋出。
 
 ## 實例
+- 2026-12-09～11 — 美國國會 TRACE Act（Gottheimer、Moolenaar）與 SAFE AI Act 討論稿：前者要求平台對下載特定（外國實體相關或超過規模門檻）權重者驗證身分、罰款平台最高 5 萬／使用者 1 萬美元；後者擬在 CAISI 發出調查結果函後禁止權重釋出，並把量化、蒸餾、微調視同前沿模型。門檻以總參數計，4-bit 量化或 MoE 只啟用 3B 皆不降低（例：[[qwen]] Qwen4-35B-A3B）。兩案尚非法律，許多細節來自社群轉述、立場爭議大（Latent Space 彙整）。
 - 2026-12-04 — Qwen4-35B-A3B（35B／3B active，Apache-2.0，1M context）釋出，當日 transformers、llama.cpp、vLLM 皆支援（[[qwen]]）。
 - 2026-12-03 — MiniMax-M4（2.74T MoE）宣布「即將」釋出權重，授權未載明（[[minimax]]）；Mistral 預計 2027-01 釋出 Crashtral 開放權重（[[mistral]]）。
 - 2026-12-01 — Amazon Ergo：首個 Amazon 開放權重模型，商用允許但 MaaS 超過 2,000 萬美元營收需另簽（[[ergo]]）。

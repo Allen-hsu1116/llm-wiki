@@ -3,8 +3,8 @@ title: 基準測試 (Benchmark)
 type: concept
 tags: [evaluation, benchmark, contamination]
 prerequisites: [pretraining, llm-agent]
-sources: [raw/processed/2026-12/2026-12-05-mmm-bench.md, https://arxiv.org/abs/2501.14249, https://arxiv.org/abs/2310.06770, https://arxiv.org/abs/2404.07972, https://arxiv.org/abs/2502.14425, https://arxiv.org/abs/2406.04244, https://epoch.ai/blog/what-does-osworld-tell-us-about-ais-ability-to-use-computers]
-updated: 2026-12-05
+sources: [raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://arxiv.org/abs/2501.14249, https://arxiv.org/abs/2310.06770, https://arxiv.org/abs/2404.07972, https://arxiv.org/abs/2502.14425, https://arxiv.org/abs/2406.04244, https://epoch.ai/blog/what-does-osworld-tell-us-about-ais-ability-to-use-computers]
+updated: 2026-12-12
 ---
 
 # 基準測試 (Benchmark)
@@ -59,6 +59,7 @@ score = passed_count / total
 - **Benchmark vs 自家評測 (evals)**：針對你自己應用情境寫的測試集，通常比公開 benchmark 更能預測上線表現。
 
 ## 實例
+- 2026-12-10 — Search-Engine Bench（arXiv:2612.16984）：47 個容器化任務測 coding agent 能否建出搜尋引擎；兩階段評測（公開驗證集開發、私有查詢＋合規稽核計分），14 組合中 Fable 5.2＋Claude Code 52.7 最高、開放權重皆 <30；四瓶頸含「對公開驗證集過擬合」，正是基準設計要防的問題（自報；見 [[claude-models]]、[[kimi]]）。
 - 2026-12-04：Artificial Analysis 發布 Intelligence Index v5，約 60% 權重來自私有測試集或隱藏答案的評測（防止實驗室針對公開基準優化），分 coding／science／knowledge work／general 四領域等權重；強調 agent 評測須同時看輪數、context 重用與總成本，且比較模型要控制 harness（節目說明頁，無具體分數）。見 [[ergo]]。
 - 2026-11-09，Anthropic 發表 Claude Fable 5.2 / Mythos 5.2，自報 FrontierCode 2.0 49.1%、OSWorld 2.1 89.3%、HLE（含工具）74.2%；這些為廠商自報，條件（尤其是「含工具」）會影響可比性。見 [[claude-models]]。
 - 2025-01-24 HLE 發表時，前沿模型準確率偏低；HLE 論文頁面到 2026 年仍持續修訂版本。

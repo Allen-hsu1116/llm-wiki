@@ -187,3 +187,11 @@
 2026-12-11 | skipped | https://github.com/langbot-app/LangBot
 2026-12-11 | skipped | https://github.com/cloudflare/security-audit-skill
 2026-12-11 | skipped | https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/
+2026-12-12 | taken | https://arxiv.org/abs/2612.16984
+2026-12-12 | taken | https://latent.space/p/ainews-template-substack-style-02ee96225573512b/
+2026-12-12 | skipped | https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
+2026-12-12 | skipped | https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/
+2026-12-12 | skipped | https://arxiv.org/abs/2612.17181
+2026-12-12 | skipped | https://arxiv.org/abs/2612.17346
+2026-12-12 | skipped | https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
+2026-12-12 | skipped | https://simonwillison.net/2026/Dec/11/gpt-63-astra/

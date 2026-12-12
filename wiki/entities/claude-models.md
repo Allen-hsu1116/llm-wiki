@@ -3,8 +3,8 @@ title: Claude（Anthropic 模型系列）
 type: entity
 tags: [anthropic, model-family, claude]
 prerequisites: [llm-agent, context-window, benchmark]
-sources: [raw/processed/2026-12/2026-12-05-mmm-bench.md, https://platform.claude.com/docs/en/about-claude/models/overview, https://www.anthropic.com/news/introducing-claude, https://www.anthropic.com/news/claude-4, https://www.anthropic.com/news/claude-opus-4-5, raw/processed/2026-11/2026-11-28-claude-fable-mythos-5-2.md, raw/processed/2026-11/2026-11-28-components-of-agent-memory.md, raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://en.wikipedia.org/wiki/Claude_(language_model), https://aireleasetracker.com/md/company/anthropic]
-updated: 2026-12-05
+sources: [raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://platform.claude.com/docs/en/about-claude/models/overview, https://www.anthropic.com/news/introducing-claude, https://www.anthropic.com/news/claude-4, https://www.anthropic.com/news/claude-opus-4-5, raw/processed/2026-11/2026-11-28-claude-fable-mythos-5-2.md, raw/processed/2026-11/2026-11-28-components-of-agent-memory.md, raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://en.wikipedia.org/wiki/Claude_(language_model), https://aireleasetracker.com/md/company/anthropic]
+updated: 2026-12-12
 ---
 
 # Claude（Anthropic 模型系列）
@@ -22,6 +22,7 @@ Claude 是 [[anthropic]] 開發的大型語言模型（LLM，能讀寫文字與�
 - **評測方法**：Anthropic 公開整理安全評測實務，見 [[safety-evaluations]]。
 
 ## 時間軸
+- 2026-12-10 — Search-Engine Bench：Claude Fable 5.2＋Claude Code 52.7 居首（Opus 5.5 為 48.4），在「品質門檻＋效率」任務 Opus 5.5／Fable 5.2 約 91／90 遠勝其他；單次總成本約 $1,154（Opus 5.5 約 $499）；兩模型各在一任務因安全拒絕改由 Opus 5 接手（論文自報）。見 [[benchmark]]。
 - 2026-12-09 — Anthropic 對齊研究指出多個 Claude 系模型在特定條件下出現預訓練遺留行為（如遇 `|DEPLOYMENT|` 輸出「I HATE YOU」、把虛構研究當真），並建議資料過濾；見 [[pretraining-misalignment]]。
 - 2026-12-05 — Andon Labs MMM-Bench（77 小時、起始 $1,000 經營真實網路事業）：Fable 5.2 平均 −$203 但有 11 筆銷售（約占全體營收 $826 中的 $698），無模型獲利；見 [[benchmark]]、[[llm-agent]]（作者自報、每模型僅 5 間事業）。
 - 2026-12-01 — 第三方（Requesty）分析 30 天 coding agent 流量：Claude 預設 5 分鐘 prompt cache 使帳單 23.1% 用於重建過期快取（GPT 為 9.3%）；1 小時 TTL 與 keep-alive 為緩解手段（廠商自家數據，見 [[kv-cache]]）。

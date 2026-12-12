@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-12 — ingest：每日 fetch
+- **抓取 2 篇**：論文 Search-Engine Bench（HF Papers，讀 arXiv HTML 全文前段與結果）、Latent Space AINews〈TRACE Act tracks Open Weights Downloads〉。其餘候選（Raschka〈How US and Chinese LLMs Build on Each Other〉為付費文章，僅見前段，略過）。
+- **新增頁面**：無。**更新**：benchmark、llm-agent、claude-models、gpt、kimi、open-weights、qwen、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、vllm-sr 0.5.0 無新版；transformers 5.27.1（patch，略過）；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則：Search-Engine Bench；3D Coding、影片／機器人類略過） |
+| Anthropic News | 無新項目（列表頁無日期，皆為已見） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | 無新項目（僅 Mozilla 案例已略過；其餘為政策／在地公告） |
+| Google DeepMind Blog | 無新項目（RSS 無可解析項目） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF 頁 200；GitHub org 頁 HTTP 403） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新收錄（Datasette GraphQL、GPT-6.3 Astra 已收） |
+| Lilian Weng | 無新項目（最新 2026-07） |
+| Sebastian Raschka | 無新收錄（12-12 新文為付費牆，略過） |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目（最新 484） |
+| Latent Space | ok（1 則：TRACE Act；GPT-6.3 Astra 週報已收原文） |
+| Hacker News | 無新收錄（皆已見或非主題） |
+| GitHub Trending | 失敗（curl HTTP 403，daily 與 python 兩頁皆是；本次未用 WebFetch 補抓） |
+| Hugging Face Trending | ok（curl 200：Qwen4-35B-A3B 系列、Ideogram 4.6 等，無新收錄） |
+- **待補**：GitHub Trending 改用 WebFetch、Raschka 全文、Hy-Math、omlx、Flux 3.1、Qwen4／MiniMax-M4 技術報告、Evolution strategies 微調論文。
+
 ## 2026-12-11 — ingest：每日 fetch
 - **抓取 5 篇**：OpenAI〈GPT-6.3 Astra〉、Anthropic 對齊〈Pretraining data can play a large role in misalignment〉（HN）、論文綜述 Latent Knowledge（讀前 10 萬／35 萬字元）、論文 SearchEvo（HF Papers）、GitHub Trending 第 1 Context Mode（讀 README 頁）。
 - **新增頁面**：pretraining-misalignment、latent-knowledge、context-mode。**更新**：gpt、openai、anthropic、claude-models、agent-harness、pretraining、safety-evaluations、hidden-state、updates/2026-12、index。
