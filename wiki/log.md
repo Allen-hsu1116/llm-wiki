@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-13 — ingest：每日 fetch
+- **抓取 3 篇**：論文 Qwen-SVG（HF Papers，arXiv HTML 全文）、SID〈AI is writing the equivalent of the public internet every 15 days〉（HN）、Simon Willison〈GPT-6.3 Astra is a beast at video creation and 3D modeling〉。
+- **新增頁面**：無。**更新**：gpt、qwen、multimodal、token、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、vllm-sr 0.5.0 無新版；transformers 5.27.1（patch，略過）；llama.cpp 週一般由 Lint 處理（12-13 已更新）。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則：Qwen-SVG；其餘 3D Coding 已略過、機器人／影片類略過） |
+| Anthropic News | 無新項目（最新為 12-05 密碼學聯合聲明，已有紀錄） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | 無新項目（Astra 已收；其餘為政策／案例） |
+| Google DeepMind Blog | 無新項目（Canos 電網、AlphaFold Kinome 為非 LLM 主題略過） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目（頁面無可解析項目） |
+| DeepSeek | 無新項目（HF 頁 200；GitHub org 頁 HTTP 403） |
+| Mistral News | 無新項目 |
+| Simon Willison | ok（1 則：Astra 影片／3D） |
+| Lilian Weng | 無新項目（最新 2026-07） |
+| Sebastian Raschka | 無新項目（12-12 文章為付費牆，已略過） |
+| Nathan Lambert | 無新項目（最新 12-11，已見） |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目（最新 484） |
+| Latent Space | 無新項目（皆已見） |
+| Hacker News | ok（1 則：SID token 論文） |
+| GitHub Trending | 失敗（curl HTTP 403，daily 與 python 兩頁皆是；未改用 WebFetch） |
+| Hugging Face Trending | 無新收錄（curl 200：Qwen4 衍生、Ideogram 4.6、Cohere Transcribe 2.0、LTX-2.5 等） |
+- **待補**：GitHub Trending 改用 WebFetch、Hy-Math、omlx、Flux 3.1、Cohere Transcribe 2.0、Qwen4／MiniMax-M4 技術報告。
+
 ## 2026-12-13 — lint：每週檢查
 - **連結／孤立／index／frontmatter**：腳本全頁檢查，無斷連、無孤立頁、index 與實際頁面一致；各頁必要段落齊全（updates 頁依規則不含 sources）。
 - **分類檢查**：無誤開的新聞頁；無重複頁面。

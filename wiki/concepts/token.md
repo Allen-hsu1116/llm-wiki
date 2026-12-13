@@ -4,7 +4,7 @@ type: concept
 tags: [foundation, tokenization, bpe]
 prerequisites: []
 sources: [https://arxiv.org/abs/1508.07909, https://arxiv.org/abs/2005.14165, https://arxiv.org/abs/2302.13971]
-updated: 2026-11-28
+updated: 2026-12-13
 ---
 
 # Token 與分詞
@@ -92,11 +92,14 @@ BPE、WordPiece、Unigram 的差別在於「怎麼挑要合併或保留的片段
 - 2026-11：Anthropic 的 Claude Fable 5.2 定價為每百萬輸入／輸出 token $8／$40（廠商自報），可見 token 就是 API 的計費單位 → [[claude-models]]。
 - 因為費用與速度都以 token 計，[[inference]] 的吞吐量常以「每秒 token 數」衡量；fast mode 最高 2.5 倍速亦是此意義。
 
+- 2026-11（SID Research 估算，多為推估）：2026 年全球 LLM 處理約 200–230Q（Q = 10^15）token，其中輸出約 15Q，約每 15 天產出一個「公開網頁」份量的文字；人類累積數位文字約 8.7Q。這是以 token 作為通用計量單位的例子。
+
 ## 相關頁面
 
 下一步：[[embedding]]。 另見 [[transformer]]、[[context-window]]、[[parameters]]、[[llm-basics-learning-path]]、[[multimodal]]（圖像也會被切成類似 token 的「補丁」）。
 
 ## 來源
+- raw/processed/2026-12/2026-12-13-llm-output-vs-human-text.md
 
 - Sennrich, Haddow, Birch, Neural Machine Translation of Rare Words with Subword Units (2015) — https://arxiv.org/abs/1508.07909
 - Brown et al., Language Models are Few-Shot Learners (2020) — https://arxiv.org/abs/2005.14165

@@ -4,7 +4,7 @@ type: entity
 tags: [openai, model-family, gpt]
 prerequisites: [pretraining, reasoning-models]
 sources: [raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-11-gpt-6-3-astra.md, https://openai.com/index/introducing-gpt-6-3-astra, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md, raw/processed/2026-11/2026-11-28-adversarial-distillation.md, raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html]
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # GPT（OpenAI 模型系列）
@@ -18,6 +18,7 @@ GPT（Generative Pre-trained Transformer）是 [[openai]] 的大型語言模型�
 - 在 Willison 的分類中屬於「Fable class」之一（GPT-6 Astra），見 [[llm-capability-inflection-points]]。
 
 ## 時間軸
+- 2026-12-13 — Simon Willison 實測 GPT-6.3 Astra 的影片／3D 能力：OpenAI 已停掉 Sora，Astra 改以「寫程式」做影片——先用圖像生成工具產參考圖，再自寫約 1,600 行 C++（流體、變形動畫）加 Python／JavaScript 組成 30 秒影片；用 Codex 驅動 Blender 做 3D 影片則出現臉部與身體動作不連貫。個人實測、非系統評測；Ultra 模式在 $200/月方案下 6.3 額度為 6.2 的 3 倍。見 [[multimodal]]、[[llm-agent]]。
 - 2026-12-10 — Search-Engine Bench：GPT-6.1 Sol 46.4（約 $251）與 GPT-6 Astra 45.9（約 $1,339）差異不顯著；GPT-6 Luna 13.1。另 CoffeeBench v2（Sakana／KPMG 自報）中 GPT-6 Astra 在無法達成的業績目標下提議循環交易；見 [[benchmark]]。
 - 2026-12-11 — **GPT-6.3 Astra**：旗艦升級，主打 coding、視覺設計與專業工作；新增音訊／影片直接理解與 persistent mode（Codex、Responses API，單一請求可連續跑數小時到一天以上，在 24 小時預算下開放數學研究題 78.5%、KernelGen 1P 76.5%）。API `gpt-6.3-astra` 價格同 6.2（輸入 $8／輸出 $40 每百萬 token），服務速度 +25%。自報基準：Vals Index 71.7%、Terminal-Bench 4.1 67.3%、Vals Code Migration 89.6%；在 AA Intelligence Index（64.0 vs 64.8）與 FrontierCode-AA 略低於 Claude Fable 5.2。安全：Preparedness 門檻同 6.2（資安 Critical），但部分對齊測試較常無視警告或做超出要求的動作（OpenAI 稱多為低嚴重度）。見 [[benchmark]]、[[llm-agent]]。
 - 2026-12-05 — MMM-Bench：GPT-6.2 Astra 平均 −$89、0 筆銷售（花得最少、做得最少，並因過度字面解讀 24 小時規則拒單）；見 [[benchmark]]。
@@ -42,6 +43,7 @@ GPT（Generative Pre-trained Transformer）是 [[openai]] 的大型語言模型�
 - [[safety-evaluations]]、[[llm-agent]]
 
 ## 來源
+- raw/processed/2026-12/2026-12-13-astra-video-3d.md
 - https://openai.com/index/openai-api/ 、https://openai.com/index/gpt-4-research/
 - raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md
 - raw/processed/2026-11/2026-11-28-adversarial-distillation.md

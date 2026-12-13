@@ -195,3 +195,11 @@
 2026-12-12 | skipped | https://arxiv.org/abs/2612.17346
 2026-12-12 | skipped | https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
 2026-12-12 | skipped | https://simonwillison.net/2026/Dec/11/gpt-63-astra/
+2026-12-13 | taken | https://arxiv.org/abs/2612.15631
+2026-12-13 | taken | https://www.sid.ai/research/llm-output-vs-human-text
+2026-12-13 | taken | https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+2026-12-13 | skipped | https://arxiv.org/abs/2612.17172
+2026-12-13 | skipped | https://arxiv.org/abs/2612.14777
+2026-12-13 | skipped | https://openai.com/index/vulnerability-response-with-ai
+2026-12-13 | skipped | https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+2026-12-13 | skipped | https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
