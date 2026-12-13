@@ -5,8 +5,8 @@ tags: [inference, local, open-source, tool, gguf]
 prerequisites: [inference, quantization]
 sources: [https://github.com/ggml-org/llama.cpp, https://en.wikipedia.org/wiki/Llama.cpp, https://github.com/ggml-org/llama.cpp/releases.atom]
 watch: https://github.com/ggml-org/llama.cpp/releases
-version: b13023
-updated: 2026-12-06
+version: b13171
+updated: 2026-12-13
 ---
 
 # llama.cpp

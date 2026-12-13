@@ -2,6 +2,15 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-13 — lint：每週檢查
+- **連結／孤立／index／frontmatter**：腳本全頁檢查，無斷連、無孤立頁、index 與實際頁面一致；各頁必要段落齊全（updates 頁依規則不含 sources）。
+- **分類檢查**：無誤開的新聞頁；無重複頁面。
+- **深度檢查**：未發現缺少必要段落的頁面，本次無補強。
+- **過期檢查**：有 watch 的 entity（vllm、vllm-semantic-router、transformers-library、llama-cpp）updated 皆在 30 天內，無需重查。
+- **llama.cpp 週整理**：b13023 → b13171（12-06 至 12-11）；近期多為後端優化與修正（Vulkan／CUDA／RISC-V kernel、DeepSeek41 與 qwen4exp 相關優化），無重大新功能，時間軸不新增；`version:` 更新為 b13171。
+- **矛盾檢查**：未發現。**seen.md**：最舊紀錄 2026-11-28，無超過 90 天者。
+- **待處理**：延續每日待補清單（Hy-Math、omlx、Flux 3.1、Qwen4／MiniMax-M4 技術報告、GitHub Trending 改用 WebFetch）。
+
 ## 2026-12-12 — ingest：每日 fetch
 - **抓取 2 篇**：論文 Search-Engine Bench（HF Papers，讀 arXiv HTML 全文前段與結果）、Latent Space AINews〈TRACE Act tracks Open Weights Downloads〉。其餘候選（Raschka〈How US and Chinese LLMs Build on Each Other〉為付費文章，僅見前段，略過）。
 - **新增頁面**：無。**更新**：benchmark、llm-agent、claude-models、gpt、kimi、open-weights、qwen、updates/2026-12、index。
