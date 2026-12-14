@@ -4,7 +4,7 @@ type: concept
 tags: [agent, tool-use, multi-agent, orchestration]
 prerequisites: [tool-use, prompting, context-window]
 sources: [raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://www.anthropic.com/engineering/building-effective-agents, https://arxiv.org/abs/2210.03629, https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents]
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 
 # LLM Agent
@@ -62,6 +62,7 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - **Agent vs [[reasoning-models]]**：推理模型在單次回應內延長思考；agent 在多次回應間與外界互動。兩者常結合：agent 的「思考」步驟由推理模型擔任。
 
 ## 實例
+- 2026-12-14 — OpenAI Skydive：ChatGPT macOS 的即時電腦操作，改用桌面影片串流取代「截圖—動作」迴圈，自報 OSWorld 2.1 每題約 2 分鐘（舊 11 分鐘）；DeepSeek-V4.1-Flash-1214 則以平行工具呼叫縮短 agent 耗時。見 [[openai]]、[[deepseek]]。
 - 2026-12-10 — Search-Engine Bench 顯示 coding agent 在需要同時兼顧品質與延遲／記憶體限制、並善用驗證回饋的長任務上仍弱：多數零分 run 是未達品質門檻或超時，且對公開驗證集過擬合；GPT-6.1 Sol 以約 $251 追平 GPT-6 Astra 約 $1,339 的成績（自報）。見 [[benchmark]]、[[agent-harness]]。
 - 2026-12-08 — OpenRouter〈State of AI 2026〉（平台自家數據）：由 agent 使用的 API key 佔 11 月 token 約 79%（2025-12 約 19%）、請求平均大 24 倍、輸入九成以上為快取讀取；另 OpenAI 的 Codex 被用於二進位分析找到 Exchange／SharePoint 漏洞鏈（見 [[openai]]）。
 - 2026-12-07 — Import AI 484 介紹 Horizon 實驗：以 Claude Opus 5.5 為底的 agent 在 Claude Code 中自主運行七至八週（平均每天約 15 分鐘實際工作），釋出 38 個 141M–568M 參數的小型開放模型（prompt injection 分類、PII 遮蔽等），被約 200 個 repo 使用、下載逾 25 萬次（作者自報、算力額度由人類提供，見 [[claude-models]]）。Nathan Lambert 同日撰文主張：RSI（AI 協助改進下一代 AI）仍高度依賴人類指揮與組織，警訊是 token 花費飆升而模型品質停滯。

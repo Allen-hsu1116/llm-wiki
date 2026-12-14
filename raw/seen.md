@@ -203,3 +203,13 @@
 2026-12-13 | skipped | https://openai.com/index/vulnerability-response-with-ai
 2026-12-13 | skipped | https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 2026-12-13 | skipped | https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+2026-12-14 | taken | https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+2026-12-14 | taken | https://openai.com/index/meet-skydive
+2026-12-14 | skipped | https://openai.com/index/is-insurance-the-answer
+2026-12-14 | skipped | https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek
+2026-12-14 | skipped | https://arxiv.org/abs/2612.16318
+2026-12-14 | skipped | https://arxiv.org/abs/2612.18943
+2026-12-14 | skipped | https://github.com/openai/skills
+2026-12-14 | skipped | https://github.com/NousResearch/hermes-agent
+2026-12-14 | skipped | https://github.com/AlexsJones/llmfit
+2026-12-14 | skipped | https://github.com/heygen-com/hyperframes

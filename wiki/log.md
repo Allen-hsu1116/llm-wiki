@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-14 — ingest：每日 fetch
+- **抓取 2 篇**：DeepSeek-V4.1-Flash-1214 模型卡（HF；輔以 Interconnects 內文）、OpenAI〈Meet Skydive〉。
+- **新增頁面**：deepseek（entity）。**更新**：openai、gpt、kimi、minimax、thinking-machines-lab、llm-agent、mixture-of-experts、open-weights、tool-use、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、vllm-sr 0.5.0 無新版；transformers 5.27.1（patch，略過）；llama.cpp 留待週 Lint（curl 403）。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | 無新收錄（高票多為機器人／醫療；Qwen-Image-2.1 略過） |
+| Anthropic News | 無新項目 |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | ok（1 則：Skydive；Dean Ball 保險文略過） |
+| Google DeepMind Blog | 無新項目（最新 12-11，已見） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | ok（1 則：V4.1-Flash-1214；GitHub org 頁 HTTP 403） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新收錄（shot-scraper video 等 Datasette 系列略過） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | ok（付費文，僅讀前段作 DeepSeek 背景） |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新項目 |
+| Hacker News | 無新項目（皆已見或非 AI） |
+| GitHub Trending | 部分（curl 403；改用 WebFetch 成功，openai/skills、hermes-agent、llmfit 等未收） |
+| Hugging Face Trending | ok（DeepSeek 新模型） |
+- **待補**：hermes-agent、llmfit、openai/skills、Hy-Math、omlx、Flux 3.1、Qwen-Image-2.1、V4.1 KV cache 壓縮技術報告、GitHub Trending 一律改用 WebFetch。
+
 ## 2026-12-13 — ingest：每日 fetch
 - **抓取 3 篇**：論文 Qwen-SVG（HF Papers，arXiv HTML 全文）、SID〈AI is writing the equivalent of the public internet every 15 days〉（HN）、Simon Willison〈GPT-6.3 Astra is a beast at video creation and 3D modeling〉。
 - **新增頁面**：無。**更新**：gpt、qwen、multimodal、token、updates/2026-12、index。

@@ -4,7 +4,7 @@ type: concept
 tags: [tool-use, function-calling, mcp, api]
 prerequisites: [prompting, token]
 sources: [https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview, https://developers.openai.com/api/docs/guides/function-calling, https://modelcontextprotocol.io/docs/getting-started/intro, https://arxiv.org/abs/2302.04761, https://arxiv.org/abs/2210.03629, https://www.anthropic.com/news/model-context-protocol, https://openai.com/index/new-tools-for-building-agents/]
-updated: 2026-11-28
+updated: 2026-12-14
 ---
 
 # 工具使用 (Tool Use / Function Calling)
@@ -69,6 +69,7 @@ OpenAI 於 2025-03-11 推出 Responses API，結合 Chat Completions 的簡潔�
 - **Tool use vs [[rag]]**：RAG 可視為一種專門用於檢索的工具。
 
 ## 實例
+- 2026-12-14 — DeepSeek-V4.1-Flash-1214 以 parallel tool calling（一回合同時發多個互不相依的呼叫）減少 round trip，自報在耗時—分數曲線上前移（[[deepseek]]）。
 - 2023-02：Toolformer。
 - 2024-11-25：MCP 發布。
 - 2025-03-11：OpenAI Responses API 與內建工具。
