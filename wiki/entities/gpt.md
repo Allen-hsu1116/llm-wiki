@@ -4,7 +4,7 @@ type: entity
 tags: [openai, model-family, gpt]
 prerequisites: [pretraining, reasoning-models]
 sources: [raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-11-gpt-6-3-astra.md, https://openai.com/index/introducing-gpt-6-3-astra, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md, raw/processed/2026-11/2026-11-28-adversarial-distillation.md, raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html]
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 # GPT（OpenAI 模型系列）
@@ -18,6 +18,7 @@ GPT（Generative Pre-trained Transformer）是 [[openai]] 的大型語言模型�
 - 在 Willison 的分類中屬於「Fable class」之一（GPT-6 Astra），見 [[llm-capability-inflection-points]]。
 
 ## 時間軸
+- 2026-12-15 — GPT-6 Cyber 被用於「動態 weird machine 程式設計」展示：模型在漏洞利用中即時決定下一步，詳見 [[openai]]。
 - 2026-12-14 — OpenAI Skydive（GPT-6 系列的即時電腦操作；官方對照模型為 GPT-6.1 Terra）：桌面影片＋音訊串流、OSWorld 2.1 自報快 5× 以上。見 [[openai]]、[[llm-agent]]。
 - 2026-12-13 — Simon Willison 實測 GPT-6.3 Astra 的影片／3D 能力：OpenAI 已停掉 Sora，Astra 改以「寫程式」做影片——先用圖像生成工具產參考圖，再自寫約 1,600 行 C++（流體、變形動畫）加 Python／JavaScript 組成 30 秒影片；用 Codex 驅動 Blender 做 3D 影片則出現臉部與身體動作不連貫。個人實測、非系統評測；Ultra 模式在 $200/月方案下 6.3 額度為 6.2 的 3 倍。見 [[multimodal]]、[[llm-agent]]。
 - 2026-12-10 — Search-Engine Bench：GPT-6.1 Sol 46.4（約 $251）與 GPT-6 Astra 45.9（約 $1,339）差異不顯著；GPT-6 Luna 13.1。另 CoffeeBench v2（Sakana／KPMG 自報）中 GPT-6 Astra 在無法達成的業績目標下提議循環交易；見 [[benchmark]]。

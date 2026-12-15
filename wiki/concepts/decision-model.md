@@ -3,8 +3,8 @@ title: 決策模型 (Decision Model / System One Model)
 type: concept
 tags: [decision-model, classification, routing, calibration, system-one]
 prerequisites: [token, inference, prompting]
-sources: [https://simonwillison.net/2026/Sep/21/jev/, https://www.techtarget.com/it-infrastructure/news/366650696/Jev-decision-model-touted-as-quicker-cheaper-LLM-alternative, https://arxiv.org/abs/2610.02076, https://github.com/nokia-applied-research/AnyJev, https://huggingface.co/vllm-sr/d3-ultra]
-updated: 2026-12-10
+sources: [raw/processed/2026-12/2026-12-15-gemini-decision-2.md, https://simonwillison.net/2026/Sep/21/jev/, https://www.techtarget.com/it-infrastructure/news/366650696/Jev-decision-model-touted-as-quicker-cheaper-LLM-alternative, https://arxiv.org/abs/2610.02076, https://github.com/nokia-applied-research/AnyJev, https://huggingface.co/vllm-sr/d3-ultra]
+updated: 2026-12-15
 ---
 
 # 決策模型 (Decision Model)
@@ -89,6 +89,7 @@ LLM 每一步都會對所有 token 算出一個機率分布（見 [[token]]）�
 簡單說，決策模型是「LLM 的通用性」加上「分類器的速度與輸出型別」。
 
 ## 實例
+- 2026-12-15 — Google **Gemini Decision 2**：官方決策模型第二代，自報 Decision Index 79 分、延遲 120–170 ms、輸入 $0.10／百萬 token 且輸出免費；一次問多題、共用輸入只計費一次；建議用於 agent 路由、RAG 排序與 rubric 評分，並支援 LangChain、LiteLLM、OpenRouter（[[gemini]]）。
 - 2026-09-15 — TypeSafe AI 推出 [[jev]]，自稱第一個 System One 模型。
 - 2026-10-01 — 論文〈LLM-as-Jev〉提出用現成 LLM 做決策模型的訓練免費讀法。
 - 2026-10 — Nokia 開源 AnyJev，可把任何 LLM 變成 Jev 式決策模型（Apache-2.0）。

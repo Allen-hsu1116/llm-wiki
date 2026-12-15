@@ -4,7 +4,7 @@ type: concept
 tags: [multimodal, vision, audio, vlm]
 prerequisites: [transformer, token, embedding]
 sources: [https://arxiv.org/abs/2010.11929, https://arxiv.org/abs/2103.00020, https://arxiv.org/abs/2304.08485, https://arxiv.org/abs/2212.04356, https://arxiv.org/abs/2511.09690, https://huggingface.co/blog/vision_language_pretraining]
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 # 多模態 (Multimodal)
@@ -59,6 +59,7 @@ LLaVA（2023-04）是這種「ViT + 投影 + LLM」簡單配方的代表，用�
 - **生成式多模態**（輸出圖片/語音）與**理解式**（只輸出文字）是不同任務；前者還涉及擴散模型等本頁未涵蓋的技術。
 
 ## 實例
+- 2026-12-15 — Google Lyria 4 音樂模型：先規劃再生成、可用哼唱或分軌當輸入、局部重寫與換曲風，輸出帶 SynthID（[[gemini]]）。
 - 2026-12-13 — GPT-6.3 Astra 的影片能力不靠影片生成模型：先用圖像工具產參考圖，再寫 C++／Python 程式組裝動畫、語音與配樂（Simon Willison 實測，見 [[gpt]]）。
 - 2026-12-09 — Qwen-SVG：不用像素或潛在向量，改讓模型直接寫 SVG／CodeAudio 程式碼來生成圖像、影片與音訊（見 [[qwen]]）。
 - 2026-12-08 — Google Nano Banana 3 圖像模型：圖層拆分、hex 色碼控制、可編輯 SVG 輸出（見 [[gemini]]）。

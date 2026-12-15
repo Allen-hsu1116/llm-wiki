@@ -3,8 +3,8 @@ title: 開放權重 (Open Weights)
 type: concept
 tags: [licensing, ecosystem, open-source]
 prerequisites: [parameters, pretraining]
-sources: [raw/processed/2026-12/2026-12-12-trace-act-open-weights.md, https://opensource.org/ai/open-source-ai-definition, https://arxiv.org/abs/2302.13971, https://arxiv.org/abs/2307.09288, https://ai.meta.com/llama/license/, https://huggingface.co/deepseek-ai/DeepSeek-R1, https://huggingface.co/Qwen/Qwen2.5-7B-Instruct, https://arxiv.org/abs/2508.06471]
-updated: 2026-12-14
+sources: [raw/processed/2026-12/2026-12-15-interconnects-hf-downloads.md, raw/processed/2026-12/2026-12-12-trace-act-open-weights.md, https://opensource.org/ai/open-source-ai-definition, https://arxiv.org/abs/2302.13971, https://arxiv.org/abs/2307.09288, https://ai.meta.com/llama/license/, https://huggingface.co/deepseek-ai/DeepSeek-R1, https://huggingface.co/Qwen/Qwen2.5-7B-Instruct, https://arxiv.org/abs/2508.06471]
+updated: 2026-12-15
 ---
 
 # 開放權重 (Open Weights)
@@ -59,6 +59,7 @@ updated: 2026-12-14
 - 「權重待公開」：廠商有時先以 API 發表、之後再釋出權重，或始終不釋出。
 
 ## 實例
+- 2026-12-15 — Nathan Lambert 指出 Hugging Face 下載數不再可靠：vLLM（8/10）、Transformers（9/30）、Diffusers v0.41.0 起，命中本機快取的載入不再計數，他追蹤的約 1,900 個核心模型下載量自 7 月起大幅下滑，但 GGUF／MLX 等本機格式採用度今年快速上升；結論是開放模型使用仍在成長、下載放緩主要是量測變更（付費文，僅讀前段；[[quantization]]、[[transformers-library]]、[[vllm]]）。
 - 2026-12-14 — DeepSeek-V4.1-Flash-1214（MIT）：參數量據報約 550B 的 MoE；以平行工具呼叫縮短 agent 任務耗時，自報 Terminal-Bench 4.1 61.1，科學／數學仍落後封閉模型（[[deepseek]]）。
 - 2026-12-09～11 — 美國國會 TRACE Act（Gottheimer、Moolenaar）與 SAFE AI Act 討論稿：前者要求平台對下載特定（外國實體相關或超過規模門檻）權重者驗證身分、罰款平台最高 5 萬／使用者 1 萬美元；後者擬在 CAISI 發出調查結果函後禁止權重釋出，並把量化、蒸餾、微調視同前沿模型。門檻以總參數計，4-bit 量化或 MoE 只啟用 3B 皆不降低（例：[[qwen]] Qwen4-35B-A3B）。兩案尚非法律，許多細節來自社群轉述、立場爭議大（Latent Space 彙整）。
 - 2026-12-04 — Qwen4-35B-A3B（35B／3B active，Apache-2.0，1M context）釋出，當日 transformers、llama.cpp、vLLM 皆支援（[[qwen]]）。

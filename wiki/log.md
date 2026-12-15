@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-15 — ingest：每日 fetch
+- **抓取 4 篇**：Gemini Decision 2、Lyria 4（DeepMind）、Interconnects〈Can you trust Hugging Face downloads〉、OpenAI〈Dynamic Weird Machine Programming〉。另把 12-13 殘留在 inbox 的 3 份筆記移入 raw/processed/2026-12/。
+- **新增頁面**：無。**更新**：gemini、google-deepmind、decision-model、multimodal、open-weights、openai、gpt、safety-evaluations、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、vllm-sr 0.5.0 無新版；transformers 5.27.1（patch，略過）；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | 無新收錄（OpenPhysics-Bench 等略過） |
+| Anthropic News | 無新項目 |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | ok（1 則：Dynamic Weird Machine Programming；其餘企業／案例文略過） |
+| Google DeepMind Blog | ok（2 則：Gemini Decision 2、Lyria 4；「Gemini 4 accelerating science」全文讀取被拒，未收錄） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF 200；GitHub org 頁 HTTP 403） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新項目 |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | ok（1 則：HF 下載數；付費文僅讀前段） |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新項目（Skydive 已收；Harbor 訪談略過） |
+| Hacker News | 無新項目（Go／LLM、Grad 等略過） |
+| GitHub Trending | 部分（curl HTTP 403；WebFetch 成功，皆已見或略過） |
+| Hugging Face Trending | 無新收錄（curl 200） |
+- **待補**：Gemini 4 科學應用文、Harbor（agent eval）、hermes-agent、Decepticon、superpowers、Grad。
+
 ## 2026-12-14 — ingest：每日 fetch
 - **抓取 2 篇**：DeepSeek-V4.1-Flash-1214 模型卡（HF；輔以 Interconnects 內文）、OpenAI〈Meet Skydive〉。
 - **新增頁面**：deepseek（entity）。**更新**：openai、gpt、kimi、minimax、thinking-machines-lab、llm-agent、mixture-of-experts、open-weights、tool-use、updates/2026-12、index。

@@ -58,7 +58,7 @@
 - [[formal-verification]] — 形式化驗證與 Lean：用機械檢查取代信任模型
 - [[prompt-injection]] — 把惡意指令藏進模型讀到的內容
 - [[flash-attention]] — 精確且更省記憶體搬運的 attention 實作
-- [[decision-model]] — 不生成文字、直接回傳選項機率的決策模型（System One／Jev 式）
+- [[decision-model]] — 不生成文字、直接回傳選項機率的決策模型（System One／Jev 式；Gemini Decision 2）
 - [[agent-harness]] — harness 與 context 自管理：Freehand、Self-Context
 - [[honeytoken]] — 誘餌資料兼拒絕字串：偵測並中止越界的 AI agent
 - [[llm-as-judge]] — 用另一個 LLM 依 rubric 評分開放式輸出
@@ -81,7 +81,7 @@
 ### 模型系列
 - [[claude-models]] — Anthropic 的 Claude 系列（含 Fable／Mythos 5.2）
 - [[gpt]] — OpenAI 的 GPT 系列（含 GPT-6.3 Astra、蛋白質設計、對抗式蒸餾防禦）
-- [[gemini]] — Google DeepMind 的 Gemini 系列（含 Gemini 4 Argon／Carbon／Neon／Hydrogen、量子演算法 agent、Transcribe 1）
+- [[gemini]] — Google DeepMind 的 Gemini 系列（含 Gemini Decision 2、Lyria 4、 Gemini 4 Argon／Carbon／Neon／Hydrogen、量子演算法 agent、Transcribe 1）
 - [[glm]] — Z.ai 的 GLM 系列（GLM-5.4 為首個 looped transformer）
 
 ### 工具與函式庫

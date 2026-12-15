@@ -213,3 +213,17 @@
 2026-12-14 | skipped | https://github.com/NousResearch/hermes-agent
 2026-12-14 | skipped | https://github.com/AlexsJones/llmfit
 2026-12-14 | skipped | https://github.com/heygen-com/hyperframes
+2026-12-15 | taken | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+2026-12-15 | taken | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
+2026-12-15 | taken | https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads
+2026-12-15 | taken | https://openai.com/index/dynamic-weird-machine-programming
+2026-12-15 | skipped | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/ (全文讀取被拒)
+2026-12-15 | skipped | https://openai.com/index/the-judgement-bubble
+2026-12-15 | skipped | https://openai.com/index/enterprise-ai-in-2027
+2026-12-15 | skipped | https://latent.space/p/harbor/
+2026-12-15 | skipped | https://go.dev/blog/llm-era
+2026-12-15 | skipped | https://github.com/gradiated/grad
+2026-12-15 | skipped | https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/
+2026-12-15 | skipped | https://arxiv.org/abs/2612.18501
+2026-12-15 | skipped | https://github.com/BitterSecurity/Decepticon
+2026-12-15 | skipped | https://github.com/obra/superpowers

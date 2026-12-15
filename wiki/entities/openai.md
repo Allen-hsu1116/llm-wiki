@@ -3,8 +3,8 @@ title: OpenAI
 type: entity
 tags: [company, openai, gpt]
 prerequisites: [pretraining, reasoning-models]
-sources: [raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, https://en.wikipedia.org/wiki/OpenAI, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, https://openai.com/index/new-tools-for-building-agents/]
-updated: 2026-12-14
+sources: [raw/processed/2026-12/2026-12-15-dynamic-weird-machine-programming.md, raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, https://en.wikipedia.org/wiki/OpenAI, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, https://openai.com/index/new-tools-for-building-agents/]
+updated: 2026-12-15
 ---
 
 # OpenAI
@@ -19,6 +19,7 @@ OpenAI 是總部在舊金山的 AI 公司，2015 年 12 月以非營利組織成
 - **安全與防禦**：對抗式蒸餾防禦（[[adversarial-distillation]]）。
 
 ## 時間軸
+- 2026-12-15 — 〈Dynamic Weird Machine Programming〉（Dave Aitel）：讓 GPT-6 Cyber 在攻擊執行中根據記憶體讀取原語與 NGINX 原始碼即時決定下一步；對 NGINX HTTP/2 堆積溢位（CVE-2026-123007，已修於 1.31.9／1.30.7），高負載 Rocky Linux 上固定腳本每次中斷、模型驅動每次達成程式碼執行（未載明試驗次數，單一漏洞單一環境；廠商自報）。OpenAI 稱仍在研究如何限制此能力，建議防守者把 AI 輔助測試納入漏洞分級（[[llm-agent]]、[[safety-evaluations]]）。同日另有企業 AI 使用差距與 Meesho 案例等文章，未收錄。
 - 2026-12-14 — **Skydive**：ChatGPT macOS app 內的語音／文字電腦操作介面，模型接收整個桌面的即時影片與音訊串流（非截圖迴圈）；自報回應 17×（Default）／26×（Fastest）快於既有 computer use，OSWorld 2.1 每題約 2 分鐘 vs 11 分鐘、準確度相近。Pro（EEA／英／瑞士除外）與全球 Business Premium 先行，Windows 稍後；不保存螢幕影像與音訊，寄訊息、刪檔前會暫停確認。同日 Dean Ball 個人觀點文〈Is insurance the answer?〉討論以保險機制配合第三方評估治理前沿 AI（作者聲明不代表 OpenAI，未深讀）。見 [[llm-agent]]、[[gpt]]。
 - 2026-12-11 — 發布 GPT-6.3 Astra（persistent mode、音訊／影片理解、價格不變；細節見 [[gpt]]）；另有 Mozilla 客戶案例：GPT-6 Cyber 協助找到 146 個 Firefox 漏洞（僅見標題，未讀內文）。
 - 2026-12-10 — 〈Reconstructing molecular structures with AI〉：與 Ligo Biosciences 推出 CryoAnalysisBench（100 個冷凍電子顯微鏡任務）；GPT-6.2 Astra 在 Codex harness 中（常自寫 GPU 工具）三個標準樣本解析度與公布值差 0.1 Å 內，80% 以上複合體模型 lDDT ≥0.85；多在較簡單複合體達專家水準，失敗多因早期決策累積（自報、精選案例；[[llm-agent]]、[[agent-harness]]）。

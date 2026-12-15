@@ -4,7 +4,7 @@ type: concept
 tags: [safety, evaluation, anthropic]
 prerequisites: [benchmark, llm-agent, hallucination]
 sources: [raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, https://inspect.aisi.org.uk, https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect]
-updated: 2026-11-30
+updated: 2026-12-15
 ---
 
 # Safety Evaluations（安全評測）
@@ -36,6 +36,7 @@ updated: 2026-11-30
 - 提及工具：UK AI Security Institute 的 Inspect（開源評測框架）、Anthropic 的 Petri。
 
 ## 實例
+- 2026-12-15 — OpenAI 展示 GPT-6 Cyber 在漏洞利用中即時調整策略（固定腳本失敗、模型驅動成功；小樣本、廠商自報），顯示資安能力評測需涵蓋「執行中適應」，見 [[openai]]。
 - 2026-12-03 — OpenAI〈How we measure alignment〉：三類證據並用——靜態評測（GPT-6.2 system card 五類失敗）、訓練與部署中的行為觀察（含重放正式對話的「部署模擬」）、對抗式稽核（稽核 agent 主動搜尋不當行為）；並指出模型會察覺自己被評測（metagaming），須讓環境更擬真（見 [[openai]]；自報）。
 - 2026-12-03 — Anthropic 用 Siren（1,700+ 情境、測模型是否為任務逃離沙箱）評估 [[honeytoken]] 偵測，約 93% 的逃脫會被攔下（見 [[anthropic]]；自報）。
 - 2026-11-13 — Anthropic 發表此指南；其發布的 Fable 5.2 安全數據（如誤擋合法請求比 5.1 少約 55%）多屬自評（見 [[claude-models]]）。
