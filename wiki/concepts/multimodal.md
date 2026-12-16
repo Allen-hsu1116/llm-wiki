@@ -74,6 +74,8 @@ LLaVA（2023-04）是這種「ViT + 投影 + LLM」簡單配方的代表，用�
 - 2026-11-25：論文「Solve Vision with Code」在 VBVR-Pro-Bench（500 題）上，coding agent 以寫程式渲染答案（Codex+gpt-6-astra 0.923、Claude Code+Fable 5.1 0.894、Gemini CLI+Gemini 3.1 Pro 0.893）比最強影片生成模型高 0.22 以上；開放權重最佳 GLM-5 為 0.572（論文自報，僅讀摘要）→ [[llm-agent]]。
 - 2026-11-28：Simon Willison 主張讓文字模型寫 SVG／HTML／Blender 腳本產圖，比點陣影像模型更易編輯、不漂移；範例用 Gemini 4 Neon 做 Kakapo 保育海報（個人觀點，照片級寫實仍宜用影像模型）。
 - 2026-11-26：「When Does Temporal Grounding Help Video Reasoning?」（arXiv:2611.37452）發現「先指出影片證據片段再回答」的模型，答案常不真正依賴所指片段（刪除標註證據後仍保有約 90% 準確率）；提出 ReliaNeedle 基準與 ReGAP 依賴度指標，以認證過的證據資料 EviCe（2 萬筆）訓練可顯著提高依賴度，並建議 SFT 後以只含 grounding 的獎勵做 GRPO（見 [[benchmark]]、[[reinforcement-learning]]）。
+- 2026-12-16：Gemini Live Duplex 1 是 Google 首個全雙工模型，同時處理使用者影像、使用者音訊與模型語音三條串流，可邊聽邊應聲、插話；Live 1 支援 70+ 語言（自報，見 [[gemini]]）。
+- 2026-12-14：360°-JEPA 以自監督方式讓一般視覺 Transformer 適應 360° 全景圖（見 [[jepa]]）。
 
 ## 相關頁面
 [[transformer]]、[[embedding]]、[[token]]、[[attention]]、[[context-window]]、[[inference]]、[[llm-agent]]、[[transformers-library]]、[[benchmark]]

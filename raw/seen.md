@@ -227,3 +227,15 @@
 2026-12-15 | skipped | https://arxiv.org/abs/2612.18501
 2026-12-15 | skipped | https://github.com/BitterSecurity/Decepticon
 2026-12-15 | skipped | https://github.com/obra/superpowers
+2026-12-16 | taken | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+2026-12-16 | taken | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+2026-12-16 | taken | https://arxiv.org/abs/2612.22573
+2026-12-16 | taken | https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/
+2026-12-16 | skipped | https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
+2026-12-16 | skipped | https://arxiv.org/abs/2612.22951
+2026-12-16 | skipped | https://arxiv.org/abs/2612.22396
+2026-12-16 | skipped | https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+2026-12-16 | skipped | https://www.allstate.com/serviceupdate
+2026-12-16 | skipped | https://github.com/openai/plugins
+2026-12-16 | skipped | https://github.com/vllm-project/vllm-ascend
+2026-12-16 | skipped | https://github.com/mattpocock/skills

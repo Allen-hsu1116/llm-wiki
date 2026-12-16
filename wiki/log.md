@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-16 — ingest：每日 fetch
+- **抓取 4 篇**：Gemini Live 1／Live Duplex 1、Gemini Titanium、論文 360°-JEPA（arXiv HTML 全文前 100K 字元）、Voyage AI ilogs（HN）。
+- **新增頁面**：jepa、llm-compression（concept）。**更新**：gemini、google-deepmind、multimodal、speculative-decoding、safety-evaluations、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、vllm-sr 0.5.0 無新版；transformers 5.27.1（patch，略過）；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則：360°-JEPA；Just-in-Time Worlds、HiDream Video 略過） |
+| Anthropic News | 無新項目（最新 12-05） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | 無新項目（僅企業案例文） |
+| Google DeepMind Blog | ok（2 則：Live Duplex 1、Titanium；「Gemini 4 科學」全文本次未讀，略過） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF 200；GitHub org 頁 HTTP 403） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新項目（Datasette 系列略過） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新項目（GPT-6.3 彙整略過） |
+| Hacker News | ok（1 則：ilogs；Allstate、ChatGPT 用量等略過） |
+| GitHub Trending | 部分（curl HTTP 403；WebFetch 成功，皆略過） |
+| Hugging Face Trending | 無新收錄（curl 200） |
+- **待補**：Gemini 4 科學應用文、Harbor、hermes-agent、Decepticon、openai/plugins、vllm-ascend。
+
 ## 2026-12-15 — ingest：每日 fetch
 - **抓取 4 篇**：Gemini Decision 2、Lyria 4（DeepMind）、Interconnects〈Can you trust Hugging Face downloads〉、OpenAI〈Dynamic Weird Machine Programming〉。另把 12-13 殘留在 inbox 的 3 份筆記移入 raw/processed/2026-12/。
 - **新增頁面**：無。**更新**：gemini、google-deepmind、decision-model、multimodal、open-weights、openai、gpt、safety-evaluations、updates/2026-12、index。

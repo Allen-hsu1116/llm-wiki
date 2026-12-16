@@ -18,6 +18,7 @@ Google DeepMind 是 Google 旗下的 AI 研究與產品團隊。DeepMind 於 201
 - 與 Google Quantum AI 等團隊合作做 AI for science。
 
 ## 時間軸
+- 2026-12-16 — 發表 Gemini Live 1／Live Duplex 1（全雙工語音視訊）與資安模型 Gemini Titanium（Fairwind Beacon 限定），細節見 [[gemini]]。
 - 2026-12-15 — 發表 Gemini Decision 2（決策模型）與 Lyria 4（音樂模型），細節見 [[gemini]]；同日另有〈How Gemini 4 is helping scientists accelerate their research〉未能讀取全文，未收錄。
 - 2026-12-08 — 發表圖像模型 Nano Banana 3（精確編輯、圖層、SVG 輸出；詳見 [[gemini]]）。
 - 2026-12-07 — Import AI 484 補充 CellGemma 細節：以 10 個資料集（15,905 種擾動、235 株細胞）微調，自報在 32 個分佈外評測中以前代 27B 模型約六分之一大小捕捉 49% 真實訊號（群體平均基線 33%），單張工作站 GPU 可跑。

@@ -39,6 +39,7 @@ while 未結束:
 ## 實例
 - 2026-12-08 — LoopMax：針對 [[looped-transformer]] 的推測式解碼，草稿器共用目標模型最後一輪迴圈的 KV 並一次猜 16 個位置，再以淺層迴圈閘門過濾；自報在三個 looped 模型上貪婪解碼平均加速 9.90 倍（約為 DFlash 的 1.85 倍）、取樣 7.67 倍，且輸出無損。
 - 2026-12-08 — [[vllm]] v0.35.0 新增推測式解碼方法 DSpine 與可設定的非同步排程深度。
+- 2026-12-15 — ilogs（Voyage AI）把推測式解碼用於無損壓縮的「解壓」：重複指令出現時預先草擬最多 8 個 token，GPU 一次驗證（見 [[llm-compression]]）。
 
 ## 相關頁面
 - [[inference]]、[[kv-cache]]、[[looped-transformer]]、[[vllm]]
