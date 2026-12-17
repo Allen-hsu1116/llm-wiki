@@ -75,7 +75,7 @@
 - [[anthropic]] — Claude 與 MCP 的開發公司
 - [[openai]] — GPT／ChatGPT 的開發公司
 - [[google-deepmind]] — Gemini 與 AlphaFold 的開發團隊
-- [[mistral]] — Mistral AI：開放權重模型、Forged 物理模型（Crashtral）、Voxtral
+- [[mistral]] — Mistral AI：Mistral 5 Nano／Flash 開放權重 MoE、Forged 物理模型（Crashtral）、Voxtral
 - [[minimax]] — MiniMax：MiniMax-M4（2.74T MoE）
 - [[z-ai]] — GLM 系列開發者（智譜 AI）
 - [[thinking-machines-lab]] — Inkling 系列與 Tinker
@@ -97,6 +97,7 @@
 - [[minimind]] — 從零訓練 64M 參數 LLM 的教學專案（GitHub Trending）
 - [[vllm-semantic-router]] — vLLM 生態的智慧路由層與 Decision 3.0 決策模型（v0.5.0）
 
+- [[meta-muse]] — Meta 的 Muse 系列（Muse Ember 1.1 小型多模態 agent 模型）
 - [[kimi]] — Moonshot AI 的 Kimi 系列（K3.1 Pro 開放權重、AISI 資安評測）
 - [[github-copilot]] — GitHub Copilot 與多模型 agent Fusion
 - [[microsoft-mai]] — Microsoft AI 的 MAI 模型（MAI Transcribe 2.5 語音辨識）

@@ -4,7 +4,7 @@ type: concept
 tags: [architecture, moe, efficiency]
 prerequisites: [transformer, parameters, inference]
 sources: [https://arxiv.org/abs/1701.06538, https://arxiv.org/abs/2101.03961, https://arxiv.org/abs/2401.04088, https://huggingface.co/blog/moe, https://arxiv.org/abs/2412.19437]
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 # 混合專家模型 (Mixture of Experts, MoE)
@@ -61,6 +61,7 @@ y = sum(scores[i] * expert[i](x) for i in top)
 - [[looped-transformer]]：另一條路，反覆重用同一組參數增加運算深度，而非增加參數。
 
 ## 實例
+- 2026-12-17 — Mistral 5：Nano（約 95B 總參數、7B 啟用，單張 Hopper GPU 可跑）與 Flash（約 422B 總參數、24B 啟用）兩個開放權重 MoE 預覽版（自報；見 [[mistral]]）。
 - 2026-12-14 — DeepSeek-V4.1-Flash-1214（MIT）：參數量據報約 550B 的 MoE；以平行工具呼叫縮短 agent 任務耗時，自報 Terminal-Bench 4.1 61.1，科學／數學仍落後封閉模型（[[deepseek]]）。
 - 2026-12-03 — MiniMax-M4：2.74T 總參數、66B active、1M context 的原生多模態 MoE，宣稱權重即將開放（見 [[minimax]]；自報）。
 - 2026-12-01 — Amazon Ergo：1.1T 總參數、55B active、1M context 的開放權重 MoE（[[ergo]]）。

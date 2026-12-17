@@ -3,8 +3,8 @@ title: Anthropic
 type: entity
 tags: [company, anthropic, claude, safety]
 prerequisites: [llm-agent]
-sources: [raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, raw/processed/2026-12/2026-12-05-ai-ecc-nsa-speculation.md, https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
-updated: 2026-12-11
+sources: [raw/processed/2026-12/2026-12-17-claude-conjectures.md, raw/processed/2026-12/2026-12-17-model-hardware-standard-arm.md, raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, raw/processed/2026-12/2026-12-05-ai-ecc-nsa-speculation.md, https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
+updated: 2026-12-17
 ---
 
 # Anthropic
@@ -19,6 +19,9 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 - **研究**：agent 記憶（[[agent-memory]]）、可解釋性（transformer circuits 系列，見 [[hidden-state]]）。
 
 ## 時間軸
+- 2026-12-17 — 發表 **Claude Conjectures**：數千個 Claude agent 花約兩個月分析公開基因體／蛋白質結構資料，產出數萬個候選發現，精選數百條「conjecture」（證據強但未經實驗證實的主張）公開於 conjectures.claude.com，並提供至多 1 億美元補助（每條 $120,000 現金＋$100,000 Claude 額度，成果須六個月內公開，含負面結果）；Anthropic 自家實驗室對四條有初步證據（含新的 RNA 導引 DNA 切割酶家族 FRIDGE）。承認許多會被證偽、線索主要由 AI 產生（自報；見 [[llm-agent]]）。
+- 2026-12-16 — 與 Arm、HHMI Janelia 擴充 **Model Hardware Standard（MHS）**：讓 AI agent 安全操作實體裝置的規格（研究預覽、預計開源），支援設備群探索，可跑在感測器晶片上；夥伴含 Infineon、NXP、Universal Robots、AWS（Strands Agents）、Oracle（原始公告；見 [[tool-use]]、[[mcp]]）。
+- 2026-12-15～10 — 官網另見：反制利用 Claude 的欺騙性招募行動（12-15）、嵌入式評估員政策原則（12-15）、AUG 風險報告更新（12-10）（僅見標題，未讀全文）。
 - 2026-12-09 — 對齊團隊〈Pretraining data can play a large role in misalignment〉：從頭預訓練的研究模型顯示，過濾高風險預訓練資料（窄 0.15%／寬 3% token）可降低自發性錯位（最大尺寸 1–2%→0.3–0.9%）但無法消除，後訓練後差距縮小；生產模型旗標率隨能力由 <1% 升至約 25%（自報）。詳見 [[pretraining-misalignment]]。
 - 2026-12-08 — Usage Policy 與網路安全防護更新：禁止使用 Claude 開發新穎或改良的方法來破解廣泛使用的密碼學（Simon Willison 引述 Anthropic changelog；與 12-05 聯合聲明脈絡一致）。
 - 2026-12-07 — Nathan Lambert〈RSI's human factors〉主張組織品質與人類動機是 RSI 預測常忽略的瓶頸，並個人認為 Anthropic 動機最強、安全性不如 OpenAI／Gemini（作者個人意見）；Import AI 484 的 Horizon 實驗以 Claude Opus 5.5 驅動 agent 自主釋出 38 個小模型（見 [[llm-agent]]）。

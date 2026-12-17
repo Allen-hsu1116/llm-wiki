@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-17 — ingest：每日 fetch
+- **抓取 4 篇**：Mistral 5 Nano／Flash、Anthropic Claude Conjectures、Anthropic／Arm Model Hardware Standard、Meta Muse Ember 1.1（HN）。
+- **新增頁面**：meta-muse（entity）。**更新**：mistral、anthropic、mixture-of-experts、open-weights、llm-agent、multimodal、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、vllm-sr 0.5.0 無新版；transformers 5.27.1（patch，略過）；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | 無新收錄（Embodied-SafeWorld 等略過） |
+| Anthropic News | ok（2 則：Conjectures、Model Hardware Standard；欺騙性招募、嵌入式評估員政策僅記標題） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | 無新項目（僅選舉報告、企業案例） |
+| Google DeepMind Blog | 無新項目（皆已收） |
+| Meta AI Blog | 無新項目（Muse Ember 由 HN 發現） |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF 200；GitHub org 頁 HTTP 403） |
+| Mistral News | ok（1 則：Mistral 5） |
+| Simon Willison | 無新項目（Datasette Advent 系列略過） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新項目（Titanium 已收；LangChain 訪談、年度趨勢略過） |
+| Hacker News | ok（2 則：Mistral 5、Muse Ember；opencode 等略過） |
+| GitHub Trending | 部分（curl HTTP 403；WebFetch 成功，皆已見或略過） |
+| Hugging Face Trending | 無新收錄（curl 200） |
+- **待補**：Anthropic 欺騙性招募與嵌入式評估員政策全文、Decepticon、superpowers、Harbor。
+
 ## 2026-12-16 — ingest：每日 fetch
 - **抓取 4 篇**：Gemini Live 1／Live Duplex 1、Gemini Titanium、論文 360°-JEPA（arXiv HTML 全文前 100K 字元）、Voyage AI ilogs（HN）。
 - **新增頁面**：jepa、llm-compression（concept）。**更新**：gemini、google-deepmind、multimodal、speculative-decoding、safety-evaluations、updates/2026-12、index。

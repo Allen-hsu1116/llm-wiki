@@ -239,3 +239,16 @@
 2026-12-16 | skipped | https://github.com/openai/plugins
 2026-12-16 | skipped | https://github.com/vllm-project/vllm-ascend
 2026-12-16 | skipped | https://github.com/mattpocock/skills
+2026-12-17 | taken | https://mistral.ai/news/mistral-5/
+2026-12-17 | taken | https://www.anthropic.com/conjectures
+2026-12-17 | taken | https://www.anthropic.com/news/model-hardware-standard-arm
+2026-12-17 | taken | https://dev.meta.ai/models/muse-ember
+2026-12-17 | skipped | https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+2026-12-17 | skipped | https://www.anthropic.com/news/policy-principles-embedded-evaluators
+2026-12-17 | skipped | https://openai.com/index/global-post-election-report
+2026-12-17 | skipped | https://latent.space/p/top-5-ai-dev-trends-2026/
+2026-12-17 | skipped | https://latent.space/p/langchain-agents/
+2026-12-17 | skipped | https://opencode.ai/changelog/v2.6.0
+2026-12-17 | skipped | https://arxiv.org/abs/2612.21936
+2026-12-17 | skipped | https://github.com/shanraisshan/claude-code-best-practice
+2026-12-17 | skipped | https://github.com/google-gemini/gemini-skills
