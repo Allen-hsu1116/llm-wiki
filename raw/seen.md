@@ -252,3 +252,15 @@
 2026-12-17 | skipped | https://arxiv.org/abs/2612.21936
 2026-12-17 | skipped | https://github.com/shanraisshan/claude-code-best-practice
 2026-12-17 | skipped | https://github.com/google-gemini/gemini-skills
+2026-12-18 | taken | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+2026-12-18 | taken | https://openai.com/index/introducing-gpt-live-1-2
+2026-12-18 | taken | https://openai.com/index/faster-inference-with-etched
+2026-12-18 | taken | https://openai.com/index/human-oversight-of-ai-research
+2026-12-18 | taken | https://hamel.dev/blog/posts/benchmarks/
+2026-12-18 | skipped | https://openai.com/index/how-we-built-intelligent-ui
+2026-12-18 | skipped | https://openai.com/index/market-beyond-your-means
+2026-12-18 | skipped | https://latent.space/p/databricks-unity-ontology/
+2026-12-18 | skipped | https://latent.space/p/atlassian/
+2026-12-18 | skipped | https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
+2026-12-18 | skipped | https://arxiv.org/abs/2612.28817
+2026-12-18 | skipped | https://arxiv.org/abs/2612.29160

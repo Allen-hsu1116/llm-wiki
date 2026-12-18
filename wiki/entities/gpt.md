@@ -3,8 +3,8 @@ title: GPT（OpenAI 模型系列）
 type: entity
 tags: [openai, model-family, gpt]
 prerequisites: [pretraining, reasoning-models]
-sources: [raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-11-gpt-6-3-astra.md, https://openai.com/index/introducing-gpt-6-3-astra, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md, raw/processed/2026-11/2026-11-28-adversarial-distillation.md, raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html]
-updated: 2026-12-15
+sources: [raw/processed/2026-12/2026-12-18-gpt-live-1-2.md, raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-11-gpt-6-3-astra.md, https://openai.com/index/introducing-gpt-6-3-astra, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md, raw/processed/2026-11/2026-11-28-adversarial-distillation.md, raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html]
+updated: 2026-12-18
 ---
 
 # GPT（OpenAI 模型系列）
@@ -18,6 +18,7 @@ GPT（Generative Pre-trained Transformer）是 [[openai]] 的大型語言模型�
 - 在 Willison 的分類中屬於「Fable class」之一（GPT-6 Astra），見 [[llm-capability-inflection-points]]。
 
 ## 時間軸
+- 2026-12-18 — **GPT-Live-1.2**：語音模型新增原生全雙工視訊（同時處理語音與鏡頭／螢幕畫面，自行決定何時開口、何時把複雜推理交給前沿模型），為 ChatGPT 付費方案預設語音模型（Free／Go 用 Quip 版），API 同步開放（新參數 `speech_eagerness`）；ChatGPT 聲音增至 41 種、API 40 種；自報 4／5 項視訊與語音基準領先；已知限制：漏看快速動作、誤認步驟完成。Advanced Voice 本月稍早退役。見 [[multimodal]]。
 - 2026-12-15 — GPT-6 Cyber 被用於「動態 weird machine 程式設計」展示：模型在漏洞利用中即時決定下一步，詳見 [[openai]]。
 - 2026-12-14 — OpenAI Skydive（GPT-6 系列的即時電腦操作；官方對照模型為 GPT-6.1 Terra）：桌面影片＋音訊串流、OSWorld 2.1 自報快 5× 以上。見 [[openai]]、[[llm-agent]]。
 - 2026-12-13 — Simon Willison 實測 GPT-6.3 Astra 的影片／3D 能力：OpenAI 已停掉 Sora，Astra 改以「寫程式」做影片——先用圖像生成工具產參考圖，再自寫約 1,600 行 C++（流體、變形動畫）加 Python／JavaScript 組成 30 秒影片；用 Codex 驅動 Blender 做 3D 影片則出現臉部與身體動作不連貫。個人實測、非系統評測；Ultra 模式在 $200/月方案下 6.3 額度為 6.2 的 3 倍。見 [[multimodal]]、[[llm-agent]]。

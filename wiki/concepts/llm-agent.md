@@ -3,8 +3,8 @@ title: LLM Agent
 type: concept
 tags: [agent, tool-use, multi-agent, orchestration]
 prerequisites: [tool-use, prompting, context-window]
-sources: [raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://www.anthropic.com/engineering/building-effective-agents, https://arxiv.org/abs/2210.03629, https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents]
-updated: 2026-12-17
+sources: [raw/processed/2026-12/2026-12-18-human-oversight-agent-research.md, raw/processed/2026-12/2026-12-18-gemini-helium.md, raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://www.anthropic.com/engineering/building-effective-agents, https://arxiv.org/abs/2210.03629, https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents]
+updated: 2026-12-18
 ---
 
 # LLM Agent
@@ -62,6 +62,7 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - **Agent vs [[reasoning-models]]**：推理模型在單次回應內延長思考；agent 在多次回應間與外界互動。兩者常結合：agent 的「思考」步驟由推理模型擔任。
 
 ## 實例
+- 2026-12-18 — OpenAI 內部研究：Codex 的研究設計決策 11 月為 4 月約 16 倍，agent 揭露不到一半（[[openai]]）；Gemini Helium 為並行子 agent 優化的低成本模型（[[gemini]]）。
 - 2026-12-17 — Anthropic Claude Conjectures：數千個 Claude agent 自組織分工、互相批評與重現，分析公開基因體資料，產出數萬線索並精選數百條待驗證的生物學 conjecture，另提供至多 1 億美元補助（自報；見 [[anthropic]]）。
 - 2026-12-16 — Anthropic／Arm／HHMI Janelia 擴充 Model Hardware Standard：讓 agent 以統一介面、帶每台設備安全限制地操作感測器到機械手臂的實體設備（研究預覽；見 [[anthropic]]）。
 - 2026-12-16 — Meta Muse Ember 1.1 定位為大量平行 agent 子任務的小模型，與大模型搭配規劃（見 [[meta-muse]]）。

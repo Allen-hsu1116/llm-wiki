@@ -3,8 +3,8 @@ title: 多模態 (Multimodal)
 type: concept
 tags: [multimodal, vision, audio, vlm]
 prerequisites: [transformer, token, embedding]
-sources: [https://arxiv.org/abs/2010.11929, https://arxiv.org/abs/2103.00020, https://arxiv.org/abs/2304.08485, https://arxiv.org/abs/2212.04356, https://arxiv.org/abs/2511.09690, https://huggingface.co/blog/vision_language_pretraining]
-updated: 2026-12-17
+sources: [raw/processed/2026-12/2026-12-18-gpt-live-1-2.md, https://arxiv.org/abs/2010.11929, https://arxiv.org/abs/2103.00020, https://arxiv.org/abs/2304.08485, https://arxiv.org/abs/2212.04356, https://arxiv.org/abs/2511.09690, https://huggingface.co/blog/vision_language_pretraining]
+updated: 2026-12-18
 ---
 
 # 多模態 (Multimodal)
@@ -59,6 +59,7 @@ LLaVA（2023-04）是這種「ViT + 投影 + LLM」簡單配方的代表，用�
 - **生成式多模態**（輸出圖片/語音）與**理解式**（只輸出文字）是不同任務；前者還涉及擴散模型等本頁未涵蓋的技術。
 
 ## 實例
+- 2026-12-18 — OpenAI GPT-Live-1.2：全雙工語音加鏡頭／螢幕視訊，邊聽邊看邊說（見 [[gpt]]）；與 12-16 Gemini Live Duplex 1 同類（見 [[gemini]]）。
 - 2026-12-16 — Meta Muse Ember 1.1：原生處理文字、圖片、音訊、影片的小型模型，1M context，輸入 $0.07／百萬 token（自報；見 [[meta-muse]]）。
 - 2026-12-15 — Google Lyria 4 音樂模型：先規劃再生成、可用哼唱或分軌當輸入、局部重寫與換曲風，輸出帶 SynthID（[[gemini]]）。
 - 2026-12-13 — GPT-6.3 Astra 的影片能力不靠影片生成模型：先用圖像工具產參考圖，再寫 C++／Python 程式組裝動畫、語音與配樂（Simon Willison 實測，見 [[gpt]]）。

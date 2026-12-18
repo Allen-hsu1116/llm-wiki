@@ -3,8 +3,8 @@ title: 推論 (Inference)
 type: concept
 tags: [inference, serving, latency, throughput]
 prerequisites: [transformer, token, parameters]
-sources: [https://huggingface.co/blog/optimize-llm, https://huggingface.co/docs/transformers/main/en/llm_tutorial_optimization, https://arxiv.org/abs/2309.06180, https://arxiv.org/abs/2005.14165]
-updated: 2026-11-28
+sources: [raw/processed/2026-12/2026-12-18-openai-etched-kernels.md, https://huggingface.co/blog/optimize-llm, https://huggingface.co/docs/transformers/main/en/llm_tutorial_optimization, https://arxiv.org/abs/2309.06180, https://arxiv.org/abs/2005.14165]
+updated: 2026-12-18
 ---
 
 # 推論 (Inference)
@@ -67,6 +67,7 @@ while not done:
 - 本機推論（[[llama-cpp]]）：單人使用、低記憶體，常配合量化模型。
 
 ## 實例
+- 2026-12-18 — OpenAI × Etched：模型自寫新晶片 kernel，自報 Gated MLA kernel 達 roofline 97%、DeepSeek-V3.1 decode 並行度 256 提速 116%（prefill＝處理輸入提示階段，decode＝逐 token 生成階段；見 [[openai]]）。
 - 2020-05：GPT-3 以 API 形式提供，推論服務化成為商業模式的起點（見 [[gpt]]）。
 - 2023-09：PagedAttention／vLLM 論文以分頁方式管理 KV cache，大幅提升吞吐（見 [[kv-cache]]）。
 - 2026-11-09：Anthropic Claude Fable 5.2 的 fast mode 號稱最高 2.5 倍速，定價 $8/$40 每百萬輸入/輸出 token（廠商自報；見 [[claude-models]]）。可看出輸入與輸出 token 分開計價，反映 prefill 與 decode 成本不同。

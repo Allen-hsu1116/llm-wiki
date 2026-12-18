@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-18 — ingest：每日 fetch
+- **抓取 5 篇**：Gemini Helium（HN）、OpenAI GPT-Live-1.2、OpenAI×Etched kernel、OpenAI 人類監督 agent 研究、Hamel Husain 基準稽核（HN）。
+- **新增頁面**：無。**更新**：gemini、gpt、openai、multimodal、benchmark、safety-evaluations、inference、llm-agent、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、vllm-sr 0.5.0 無新版；transformers 5.27.1（patch，略過）；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | 無新收錄（API 200；ARC-AGI-3D、ESPA 等略過） |
+| Anthropic News | 無新項目（最新 12-17 Conjectures 已收） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | ok（3 則：GPT-Live-1.2、Etched、人類監督；Intelligent UI 等略過） |
+| Google DeepMind Blog | 無新項目（皆已收；Helium 由 HN 發現） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF 200；GitHub org 頁 HTTP 403） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新項目（Datasette Advent、llm-openai-via-codex 略過） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新項目（Unity Ontology、Atlassian 訪談略過） |
+| Hacker News | ok（2 則：Gemini Helium、Hamel 基準文） |
+| GitHub Trending | 失敗（curl HTTP 403；本次未改用 WebFetch） |
+| Hugging Face Trending | 無新收錄（curl 200） |
+- **待補**：Anthropic 欺騙性招募與嵌入式評估員政策全文、Gemini 4 科學應用文、GitHub Trending（WebFetch 重試）。
+
 ## 2026-12-17 — ingest：每日 fetch
 - **抓取 4 篇**：Mistral 5 Nano／Flash、Anthropic Claude Conjectures、Anthropic／Arm Model Hardware Standard、Meta Muse Ember 1.1（HN）。
 - **新增頁面**：meta-muse（entity）。**更新**：mistral、anthropic、mixture-of-experts、open-weights、llm-agent、multimodal、updates/2026-12、index。
