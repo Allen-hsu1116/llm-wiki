@@ -3,8 +3,8 @@ title: Qwen（通義千問）
 type: entity
 tags: [model, open-weights, alibaba, moe]
 prerequisites: [mixture-of-experts, linear-attention, open-weights]
-sources: [raw/processed/2026-12/2026-12-12-trace-act-open-weights.md, raw/processed/2026-12/2026-12-04-qwen4-35b-a3b.md, https://huggingface.co/Qwen/Qwen4-35B-A3B, https://github.com/huggingface/transformers/releases, https://github.com/ggml-org/llama.cpp/releases]
-updated: 2026-12-13
+sources: [raw/processed/2026-12/2026-12-19-raschka-roundup-looped-qwen4.md, raw/processed/2026-12/2026-12-12-trace-act-open-weights.md, raw/processed/2026-12/2026-12-04-qwen4-35b-a3b.md, https://huggingface.co/Qwen/Qwen4-35B-A3B, https://github.com/huggingface/transformers/releases, https://github.com/ggml-org/llama.cpp/releases]
+updated: 2026-12-19
 ---
 
 # Qwen（通義千問）
@@ -18,6 +18,7 @@ Qwen 是阿里巴巴 Qwen 團隊開發的模型系列，涵蓋語言、視覺語
 - **原生 1M token [[context-window]]**，內建視覺編碼器（[[multimodal]]），推論時可用 `reasoning_effort` 調整思考量（[[reasoning-models]]）。
 
 ## 時間軸
+- 2026-12-19 — Raschka 本機實測 Qwen4-35B-A3B（DGX Spark、llama.cpp Q4_K_M、8K context）：約 55 tokens/s vs 稠密 Qwen3.8-27B 的 11.5；prefill 快 2.5 倍；峰值 RAM 32.5 vs 20.2 GiB，主因是 20B 的 n-gram 表；用 `--lazy-mode` 降到 10.9 GiB、速度僅慢約 3.5–5%。見 [[linear-attention]]。
 - 2026-12-09 — **Qwen-SVG**（Qwen-Image 團隊論文）：把文字、圖像、影片、音訊全部當「程式碼」生成——SVG（向量圖形）做圖像與動畫、字型／路徑做文字與書法、新的 CodeAudio（MDCT 餘弦係數＋JavaScript 渲染）做音訊；九種任務以示範呈現，未見統一量化基準。見 [[multimodal]]。
 - 2026-12-11 — TRACE Act 討論以 Qwen4-35B-A3B 為例說明「總參數」計法：名稱的 35B 還不含 20B n-gram embedding 與 2B 多 token 預測；量化與 MoE 只啟用 3B 都不改變參數數（Latent Space 彙整；法案尚未成法）。見 [[open-weights]]。
 - 2026-12-04 — **Qwen4-35B-A3B** 釋出（Apache-2.0）：自報 GPQA Diamond 86.9、Deep-SWE 61.8、Terminal-Bench 4.1 21.2；HN 962 分、HF Trending 第 1；[[transformers-library]] v5.26.0、[[llama-cpp]]（v1.1.1）、vLLM／SGLang 同日支援。前代為 Qwen3.8-Flash-Next。（模型卡數字，多為自報；未公開訓練細節。）

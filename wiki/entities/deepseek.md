@@ -3,8 +3,8 @@ title: DeepSeek
 type: entity
 tags: [company, model-family, open-weights, moe, china]
 prerequisites: [mixture-of-experts, open-weights, tool-use]
-sources: [raw/processed/2026-12/2026-12-14-deepseek-v41-flash-1214.md, https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214, https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek]
-updated: 2026-12-14
+sources: [raw/processed/2026-12/2026-12-19-raschka-roundup-looped-qwen4.md, raw/processed/2026-12/2026-12-14-deepseek-v41-flash-1214.md, https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214, https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek]
+updated: 2026-12-19
 ---
 
 # DeepSeek
@@ -19,6 +19,7 @@ DeepSeek（深度求索）是中國的 AI 公司，以高品質的[[open-weights
 - 輸入支援文字＋圖片，權重為 FP8（8 位元浮點，見 [[quantization]]）。
 
 ## 時間軸
+- 2026-12-19 — Raschka：V4.1 Flash 1214 Intelligence Index 40.6（Kimi K3.1 Pro 46.6），每任務 $0.86、約 208k 輸出 token；約 41% 的 Terminal-Bench-Science 嘗試撞 1M token 上限，改用自報分數估計約 44；Coding Agent Index 兩者約 49（見 [[kimi]]）。
 - 2026-12-14 — **DeepSeek-V4.1-Flash-1214**（MIT）：升級自 V4.1-Flash 與 1017 版。自報（agent 類用 Claude Code harness 評測）：Terminal-Bench 4.1 61.1（前版 39.2；Kimi K3.1 Pro 68.2、Claude Opus 5.5 66.4、GPT 6.2 Sol 61.5）、Terminal-Bench Science 46.5（前版 11.3，GPT 6.2 Sol 67.1）、SWE-sweep 13.1、OSWorld V2.1 83.3（離線子集）、THU-ResearchMath（私有 65 題）65.7（GPT 6.2 Sol 86.2）。輸出長度與前版相當但耗時大減；建議 max_tokens ≥ 256K、context 1M。同時釋出 prompt 編碼參考實作與 Rust 函式庫 deepseek-recipe。仍落後頂尖封閉模型，科學／數學差距尤大。見 [[benchmark]]。
 - 2026-10-17 — V4.1-Flash-1017（前一版；日期由命名推測）。
 - 背景：美國 DoD 承包商禁用 DeepSeek 模型的動向被 Interconnects 視為可能擴大到所有中國模型的滑坡；TRACE Act 擬對開放權重下載做 KYC，見 [[open-weights]]。

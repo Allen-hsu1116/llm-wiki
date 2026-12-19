@@ -264,3 +264,10 @@
 2026-12-18 | skipped | https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
 2026-12-18 | skipped | https://arxiv.org/abs/2612.28817
 2026-12-18 | skipped | https://arxiv.org/abs/2612.29160
+2026-12-19 | taken | https://www.anthropic.com/news/expanding-safeguards-ai-research
+2026-12-19 | taken | https://dev.meta.ai/models/muse-glimmer
+2026-12-19 | taken | https://www.interconnects.ai/p/anthropics-guardrails-against-open
+2026-12-19 | taken | https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4
+2026-12-19 | skipped | https://arxiv.org/abs/2612.25628
+2026-12-19 | skipped | https://arxiv.org/abs/2612.29132
+2026-12-19 | skipped | https://twitter.com/NeelNanda5/status/2134011578966216936

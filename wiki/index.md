@@ -97,7 +97,7 @@
 - [[minimind]] — 從零訓練 64M 參數 LLM 的教學專案（GitHub Trending）
 - [[vllm-semantic-router]] — vLLM 生態的智慧路由層與 Decision 3.0 決策模型（v0.5.0）
 
-- [[meta-muse]] — Meta 的 Muse 系列（Muse Ember 1.1 小型多模態 agent 模型）
+- [[meta-muse]] — Meta 的 Muse 系列（Muse Ember 1.1 小型 agent 模型；Glimmer 1.5 為 30B 本機開放權重）
 - [[kimi]] — Moonshot AI 的 Kimi 系列（K3.1 Pro 開放權重、AISI 資安評測）
 - [[github-copilot]] — GitHub Copilot 與多模型 agent Fusion
 - [[microsoft-mai]] — Microsoft AI 的 MAI 模型（MAI Transcribe 2.5 語音辨識）

@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-19 — ingest：每日 fetch
+- **抓取 4 篇**：Anthropic 擴大 AI 研究防護（HN）、Meta Muse Glimmer 1.5（HN）、Interconnects〈Anthropic 的防護〉、Raschka 12 月月報。
+- **新增頁面**：無。**更新**：anthropic、claude-models、meta-muse、qwen、kimi、deepseek、open-weights、looped-transformer、linear-attention、safety-evaluations、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、vllm-sr 0.5.0 無新版；transformers 5.27.1（patch，略過）；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | 無新收錄（API 200；FEAL、Recurva、ARC-AGI-3D 略過） |
+| Anthropic News | ok（1 則：研究防護；欺騙性招募、嵌入式評估員政策等僅見標題） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | 無新項目（皆已收） |
+| Google DeepMind Blog | 無新項目 |
+| Meta AI Blog | 無新項目（Glimmer 1.5 由 HN 發現） |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF 200；GitHub org 頁 HTTP 403） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新項目（Datasette Advent 系列等略過） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | ok（1 則：月報） |
+| Nathan Lambert | ok（1 則：Anthropic 防護評論） |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新項目（AINews 彙整已有原文） |
+| Hacker News | ok（2 則：Anthropic 防護、Muse Glimmer；Neel Nanda 離職推文等略過） |
+| GitHub Trending | 失敗（curl HTTP 403；本次未改用 WebFetch） |
+| Hugging Face Trending | 無新收錄（curl 200） |
+- **待補**：GitHub Trending（WebFetch 重試）、Anthropic 欺騙性招募與嵌入式評估員政策全文。
+
 ## 2026-12-18 — ingest：每日 fetch
 - **抓取 5 篇**：Gemini Helium（HN）、OpenAI GPT-Live-1.2、OpenAI×Etched kernel、OpenAI 人類監督 agent 研究、Hamel Husain 基準稽核（HN）。
 - **新增頁面**：無。**更新**：gemini、gpt、openai、multimodal、benchmark、safety-evaluations、inference、llm-agent、updates/2026-12、index。

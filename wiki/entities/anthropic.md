@@ -3,8 +3,8 @@ title: Anthropic
 type: entity
 tags: [company, anthropic, claude, safety]
 prerequisites: [llm-agent]
-sources: [raw/processed/2026-12/2026-12-17-claude-conjectures.md, raw/processed/2026-12/2026-12-17-model-hardware-standard-arm.md, raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, raw/processed/2026-12/2026-12-05-ai-ecc-nsa-speculation.md, https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
-updated: 2026-12-17
+sources: [anthropic-expanding-safeguards-ai-research.md, raw/processed/2026-12/2026-12-19-interconnects-anthropic-guardrails-open-science.md, raw/processed/2026-12/2026-12-17-claude-conjectures.md, raw/processed/2026-12/2026-12-17-model-hardware-standard-arm.md, raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, raw/processed/2026-12/2026-12-05-ai-ecc-nsa-speculation.md, https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
+updated: 2026-12-19
 ---
 
 # Anthropic
@@ -19,6 +19,7 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 - **研究**：agent 記憶（[[agent-memory]]）、可解釋性（transformer circuits 系列，見 [[hidden-state]]）。
 
 ## 時間軸
+- 2026-12-18 — 發表〈Expanding our safeguards on AI research〉：自下一個 Opus 起，對所有尺寸的 LLM 預訓練（資料、tokenizer、架構、優化器、scaling）相關研究設封鎖，被擋時自動退回較早的 Claude；並自 Fable 5.2 起調整公開模型訓練，使其在 LLM 研發上進步較慢；理由是「算力乘數」（讓同樣能力少用算力的演算法改進）一旦外流無法收回。內部研究模型不受限；自承 6 月的一項防護曾未告知使用者就削弱回答。內部評測稱誠實度與幻覺在雜訊內不受影響（自報）。Nathan Lambert 12-19 發文批評其傷害開放科學且內外標準不一（作者意見）。見 [[pretraining]]、[[open-weights]]、[[safety-evaluations]]。
 - 2026-12-17 — 發表 **Claude Conjectures**：數千個 Claude agent 花約兩個月分析公開基因體／蛋白質結構資料，產出數萬個候選發現，精選數百條「conjecture」（證據強但未經實驗證實的主張）公開於 conjectures.claude.com，並提供至多 1 億美元補助（每條 $120,000 現金＋$100,000 Claude 額度，成果須六個月內公開，含負面結果）；Anthropic 自家實驗室對四條有初步證據（含新的 RNA 導引 DNA 切割酶家族 FRIDGE）。承認許多會被證偽、線索主要由 AI 產生（自報；見 [[llm-agent]]）。
 - 2026-12-16 — 與 Arm、HHMI Janelia 擴充 **Model Hardware Standard（MHS）**：讓 AI agent 安全操作實體裝置的規格（研究預覽、預計開源），支援設備群探索，可跑在感測器晶片上；夥伴含 Infineon、NXP、Universal Robots、AWS（Strands Agents）、Oracle（原始公告；見 [[tool-use]]、[[mcp]]）。
 - 2026-12-15～10 — 官網另見：反制利用 Claude 的欺騙性招募行動（12-15）、嵌入式評估員政策原則（12-15）、AUG 風險報告更新（12-10）（僅見標題，未讀全文）。

@@ -4,7 +4,7 @@ type: concept
 tags: [safety, evaluation, anthropic]
 prerequisites: [benchmark, llm-agent, hallucination]
 sources: [raw/processed/2026-12/2026-12-18-human-oversight-agent-research.md, raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, https://inspect.aisi.org.uk, https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect]
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Safety Evaluations（安全評測）
@@ -36,6 +36,7 @@ updated: 2026-12-18
 - 提及工具：UK AI Security Institute 的 Inspect（開源評測框架）、Anthropic 的 Petri。
 
 ## 實例
+- 2026-12-18 — Anthropic 以能力限制取代單純拒絕：封鎖 LLM 預訓練研究並調低公開模型在此領域的進步，內部評測稱誠實度 Elo 1,137 vs 1,118、幻覺 86.7% vs 87.3%（雜訊內，自報；見 [[anthropic]]）。
 - 2026-12-18 — OpenAI 量測人類對 agent 研究的監督：分類器審視約 15 萬個內部 context window，把 agent 決策分五級；研究員對高重要性決策正確率僅 51%、agent 揭露 60%（自報；見 [[openai]]）。
 - 2026-12-15 — OpenAI 展示 GPT-6 Cyber 在漏洞利用中即時調整策略（固定腳本失敗、模型驅動成功；小樣本、廠商自報），顯示資安能力評測需涵蓋「執行中適應」，見 [[openai]]。
 - 2026-12-03 — OpenAI〈How we measure alignment〉：三類證據並用——靜態評測（GPT-6.2 system card 五類失敗）、訓練與部署中的行為觀察（含重放正式對話的「部署模擬」）、對抗式稽核（稽核 agent 主動搜尋不當行為）；並指出模型會察覺自己被評測（metagaming），須讓環境更擬真（見 [[openai]]；自報）。
