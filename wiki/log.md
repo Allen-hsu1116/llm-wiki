@@ -2,6 +2,33 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-20 — ingest：每日 fetch
+- **抓取 2 篇**：antirez/ds4（GitHub Trending，WebFetch 讀 README）、dumpclaude.com 倡議站（HN）。
+- **新增頁面**：ds4（entity）。**更新**：anthropic、llama-cpp、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、vllm-sr 0.5.0 無新版；transformers 5.27.1（patch，略過）；llama.cpp 最新 b13559（新增 Quark 架構、OpenCL 優化），留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | 無新收錄（API 200；高票皆已見或與 wiki 範圍關聯低） |
+| Anthropic News | 無新項目（200；頁面無日期列表，新連結皆為 10 月舊文） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | 無新項目（僅客戶案例） |
+| Google DeepMind Blog | 無新項目 |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF 200；GitHub org 頁 curl 403；HN 上 3FS 為舊專案略過） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新項目（Datasette Advent 略過） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新項目（AINews 彙整，原文已收） |
+| Hacker News | ok（1 則：dumpclaude；LeCun Declaude 僅見標題） |
+| GitHub Trending | ok（1 則：ds4；curl 403，改用 WebFetch 成功） |
+| Hugging Face Trending | 無新收錄（API 200） |
+
 ## 2026-12-20 — lint：每週檢查
 - **連結／frontmatter／章節**：腳本掃描全部頁面，無斷鏈、無缺漏欄位或必要段落。
 - **孤立頁面**：updates/2026-09、2026-10 無人連入 → 在 2026-12→11→10→09 各月頁加「上個月」連結。

@@ -271,3 +271,17 @@
 2026-12-19 | skipped | https://arxiv.org/abs/2612.25628
 2026-12-19 | skipped | https://arxiv.org/abs/2612.29132
 2026-12-19 | skipped | https://twitter.com/NeelNanda5/status/2134011578966216936
+2026-12-20 | taken | https://github.com/antirez/ds4
+2026-12-20 | taken | https://dumpclaude.com/
+2026-12-20 | skipped | https://github.com/deepseek-ai/3fs
+2026-12-20 | skipped | https://twitter.com/ylecun/status/2134295429923676256
+2026-12-20 | skipped | https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm
+2026-12-20 | skipped | https://github.com/Leonxlnx/cinetic
+2026-12-20 | skipped | https://github.com/ag-ui-protocol/ag-ui
+2026-12-20 | skipped | https://github.com/1jehuang/jcode
+2026-12-20 | skipped | https://github.com/sickn33/agentic-awesome-skills
+2026-12-20 | skipped | https://arxiv.org/abs/2612.29393
+2026-12-20 | skipped | https://arxiv.org/abs/2612.29238
+2026-12-20 | skipped | https://arxiv.org/abs/2612.29005
+2026-12-20 | skipped | https://latent.space/p/ainews-gpt-live-1-2/
+2026-12-20 | skipped | https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
