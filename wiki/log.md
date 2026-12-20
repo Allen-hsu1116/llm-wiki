@@ -2,6 +2,17 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-20 — lint：每週檢查
+- **連結／frontmatter／章節**：腳本掃描全部頁面，無斷鏈、無缺漏欄位或必要段落。
+- **孤立頁面**：updates/2026-09、2026-10 無人連入 → 在 2026-12→11→10→09 各月頁加「上個月」連結。
+- **重複／分類**：未發現重疊頁面，也無誤開成頁的新聞事件。
+- **index**：與實際頁面一致（含 updates/）；Transformers 註記 5.27.1 為 patch。
+- **Watchlist／過期**：PyPI——transformers 5.27.1（patch，略過）、vllm 0.35.0、vllm-sr 0.5.0 皆無新 minor；各 watch entity 的 updated 均在 30 天內。
+- **llama.cpp 週整理**：version b13171 → b13526；時間軸新增 b13075（Metal F8 KV 稀疏 flash attention）、b13521/13522（Vulkan command buffer 重用、MoE 融合 kernel）等重點。中段版本未逐一細讀。
+- **seen.md**：最舊紀錄 2026-11-28，無超過 90 天者，未刪除。
+- **深度檢查**：本次未補強頁面。篇幅最短者（microsoft-mai、z-ai、minimind、thinking-machines-lab）結構完整，僅內容偏簡，列為待補。
+- **待處理**：上述短頁面可擴充；GitHub Trending 持續 curl 403，需 WebFetch 重試；Anthropic 欺騙性招募與嵌入式評估員政策全文。
+
 ## 2026-12-19 — ingest：每日 fetch
 - **抓取 4 篇**：Anthropic 擴大 AI 研究防護（HN）、Meta Muse Glimmer 1.5（HN）、Interconnects〈Anthropic 的防護〉、Raschka 12 月月報。
 - **新增頁面**：無。**更新**：anthropic、claude-models、meta-muse、qwen、kimi、deepseek、open-weights、looped-transformer、linear-attention、safety-evaluations、updates/2026-12、index。
