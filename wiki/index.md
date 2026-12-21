@@ -82,7 +82,7 @@
 
 ### 模型系列
 - [[claude-models]] — Anthropic 的 Claude 系列（含 Fable／Mythos 5.2）
-- [[gpt]] — OpenAI 的 GPT 系列（含 GPT-6.3 Astra、GPT-Live-1.2、蛋白質設計、對抗式蒸餾防禦）
+- [[gpt]] — OpenAI 的 GPT 系列（含 GPT-6.3 Astra、GPT-Ada／Voyager、GPT-6.2 Cyber、GPT-Live-1.2、蛋白質設計、對抗式蒸餾防禦）
 - [[gemini]] — Google DeepMind 的 Gemini 系列（含 Gemini Decision 2、Lyria 4、Live Duplex 1、Titanium 資安模型、 Gemini 4 Argon／Carbon／Neon／Hydrogen／Helium、量子演算法 agent、Transcribe 1）
 - [[glm]] — Z.ai 的 GLM 系列（GLM-5.4 為首個 looped transformer）
 

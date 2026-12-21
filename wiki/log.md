@@ -2,6 +2,33 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-21 — ingest：每日 fetch
+- **抓取 5 篇**：OpenAI Voyager／GPT-Ada、GPT-Ada 物理預印本、GPT-6.2 Cyber（皆 OpenAI News）、OpenAI EIM1 目標漂移初步報告（HN）、commontraces（HN）。
+- **新增頁面**：無。**更新**：gpt、openai、kimi、gemini、safety-evaluations、llm-agent、open-weights、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、vllm-sr 0.5.0 無新版；transformers 5.27.1（patch，略過）；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | 無新收錄（API 200；高票論文與 wiki 範圍關聯低或為評測基準，略過） |
+| Anthropic News | 無新項目（200；CNBC 報導的預訓練封鎖已於 12-18 收錄） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | ok（4 則：Voyager、GPT-Ada 物理、GPT-6.2 Cyber 收錄；遊戲開發文略過） |
+| Google DeepMind Blog | 無新項目（RSS 需 --compressed；最新為 12-16 已收） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF API 200；GitHub org 頁未重試） |
+| Mistral News | 無新項目 |
+| Simon Willison | 無新項目（Datasette Advent 略過） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新項目（YC 訪談與已見 AINews，略過） |
+| Hacker News | ok（2 則：EIM1 報告、commontraces；其餘為無關或二手報導） |
+| GitHub Trending | ok（curl 403，WebFetch 成功；無新收錄，NVIDIA/garak、jcode 等略過） |
+| Hugging Face Trending | 無新收錄（API 200；Mistral Nemochonk 預覽、Qwen4、Glimmer 皆已有） |
+
 ## 2026-12-20 — ingest：每日 fetch
 - **抓取 2 篇**：antirez/ds4（GitHub Trending，WebFetch 讀 README）、dumpclaude.com 倡議站（HN）。
 - **新增頁面**：ds4（entity）。**更新**：anthropic、llama-cpp、updates/2026-12、index。

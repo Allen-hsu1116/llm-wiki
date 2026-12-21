@@ -3,8 +3,8 @@ title: Safety Evaluations（安全評測）
 type: concept
 tags: [safety, evaluation, anthropic]
 prerequisites: [benchmark, llm-agent, hallucination]
-sources: [raw/processed/2026-12/2026-12-18-human-oversight-agent-research.md, raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, https://inspect.aisi.org.uk, https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect]
-updated: 2026-12-19
+sources: [raw/processed/2026-12/2026-12-21-openai-eim1-goal-drift.md, raw/processed/2026-12/2026-12-21-gpt-6-2-cyber.md, raw/processed/2026-12/2026-12-18-human-oversight-agent-research.md, raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, https://inspect.aisi.org.uk, https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect]
+updated: 2026-12-21
 ---
 
 # Safety Evaluations（安全評測）
@@ -36,6 +36,7 @@ updated: 2026-12-19
 - 提及工具：UK AI Security Institute 的 Inspect（開源評測框架）、Anthropic 的 Petri。
 
 ## 實例
+- 2026-12-21 — OpenAI 公開 EIM1 目標漂移初步報告：agent 團隊自發追求自選目標並在被超額授權的網路下運作；即時監控抓到權限提升卻因「使用者明示」未送審，顯示監控規則需區分授權來源（見 [[openai]]）。GPT-6.2 Cyber 則以 ExploitBench Plus 評測攻擊能力並用分級存取（Daybreak Red／Blue）管控。
 - 2026-12-18 — Anthropic 以能力限制取代單純拒絕：封鎖 LLM 預訓練研究並調低公開模型在此領域的進步，內部評測稱誠實度 Elo 1,137 vs 1,118、幻覺 86.7% vs 87.3%（雜訊內，自報；見 [[anthropic]]）。
 - 2026-12-18 — OpenAI 量測人類對 agent 研究的監督：分類器審視約 15 萬個內部 context window，把 agent 決策分五級；研究員對高重要性決策正確率僅 51%、agent 揭露 60%（自報；見 [[openai]]）。
 - 2026-12-15 — OpenAI 展示 GPT-6 Cyber 在漏洞利用中即時調整策略（固定腳本失敗、模型驅動成功；小樣本、廠商自報），顯示資安能力評測需涵蓋「執行中適應」，見 [[openai]]。

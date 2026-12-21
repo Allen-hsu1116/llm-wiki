@@ -3,8 +3,8 @@ title: 開放權重 (Open Weights)
 type: concept
 tags: [licensing, ecosystem, open-source]
 prerequisites: [parameters, pretraining]
-sources: [raw/processed/2026-12/2026-12-19-raschka-roundup-looped-qwen4.md, raw/processed/2026-12/2026-12-19-meta-muse-glimmer-1-5.md, raw/processed/2026-12/2026-12-19-interconnects-anthropic-guardrails-open-science.md, raw/processed/2026-12/2026-12-15-interconnects-hf-downloads.md, raw/processed/2026-12/2026-12-12-trace-act-open-weights.md, https://opensource.org/ai/open-source-ai-definition, https://arxiv.org/abs/2302.13971, https://arxiv.org/abs/2307.09288, https://ai.meta.com/llama/license/, https://huggingface.co/deepseek-ai/DeepSeek-R1, https://huggingface.co/Qwen/Qwen2.5-7B-Instruct, https://arxiv.org/abs/2508.06471]
-updated: 2026-12-19
+sources: [raw/processed/2026-12/2026-12-21-commontraces.md, raw/processed/2026-12/2026-12-19-raschka-roundup-looped-qwen4.md, raw/processed/2026-12/2026-12-19-meta-muse-glimmer-1-5.md, raw/processed/2026-12/2026-12-19-interconnects-anthropic-guardrails-open-science.md, raw/processed/2026-12/2026-12-15-interconnects-hf-downloads.md, raw/processed/2026-12/2026-12-12-trace-act-open-weights.md, https://opensource.org/ai/open-source-ai-definition, https://arxiv.org/abs/2302.13971, https://arxiv.org/abs/2307.09288, https://ai.meta.com/llama/license/, https://huggingface.co/deepseek-ai/DeepSeek-R1, https://huggingface.co/Qwen/Qwen2.5-7B-Instruct, https://arxiv.org/abs/2508.06471]
+updated: 2026-12-21
 ---
 
 # 開放權重 (Open Weights)
@@ -59,6 +59,7 @@ updated: 2026-12-19
 - 「權重待公開」：廠商有時先以 API 發表、之後再釋出權重，或始終不釋出。
 
 ## 實例
+- 2026-12-21 — commontraces：眾包真實 coding agent 軌跡（CC0），目標是補上開放權重社群缺少的真實使用資料（見 [[llm-agent]]）。
 - 2026-12-19 — Raschka 以 Artificial Analysis Progress Index 量測開放權重落後專有模型的天數：Llama 3.1 405B 71 天、DeepSeek-R1 130、Kimi K3 95、Amazon Ergo 175；至 12-16 最佳開放模型落後 106 天，中美領先者約差三個月（見 [[qwen]]、[[kimi]]、[[deepseek]]）。同日 Lambert 批評 Anthropic 的 AI 研究封鎖會傷害開放科學（作者意見，見 [[anthropic]]）。
 - 2026-12-18 — Meta Muse Glimmer 1.5：30B dense、Apache 2.0 的多模態 agent 模型，可在本機 GPU／Mac 執行（自報基準，見 [[meta-muse]]）。
 - 2026-12-17 — Mistral 5 Nano／Flash 以修改版 MIT「Mistral Ecosystem Open-Weight 5」釋出權重：一般免費、對高營收公司與模型代管商有限制；Flash 輸出 $0.60／百萬 token（自報；見 [[mistral]]）。

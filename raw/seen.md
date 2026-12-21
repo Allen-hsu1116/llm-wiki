@@ -285,3 +285,16 @@
 2026-12-20 | skipped | https://arxiv.org/abs/2612.29005
 2026-12-20 | skipped | https://latent.space/p/ainews-gpt-live-1-2/
 2026-12-20 | skipped | https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
+2026-12-21 | taken | https://openai.com/index/voyager
+2026-12-21 | taken | https://openai.com/index/gpt-ada-physics
+2026-12-21 | taken | https://openai.com/index/introducing-gpt-6-2-cyber
+2026-12-21 | taken | https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+2026-12-21 | taken | https://commontraces.org/
+2026-12-21 | skipped | https://openai.com/index/next-generation-game-development
+2026-12-21 | skipped | https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+2026-12-21 | skipped | https://danclark.org/blog/anthropic-verified-ai-guardrails
+2026-12-21 | skipped | https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/
+2026-12-21 | skipped | https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/
+2026-12-21 | skipped | https://arxiv.org/abs/2612.12272
+2026-12-21 | skipped | https://github.com/NVIDIA/garak
+2026-12-21 | skipped | https://simonwillison.net/2026/Dec/21/datasette-files/
