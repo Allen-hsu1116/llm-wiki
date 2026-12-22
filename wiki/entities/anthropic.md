@@ -3,8 +3,8 @@ title: Anthropic
 type: entity
 tags: [company, anthropic, claude, safety]
 prerequisites: [llm-agent]
-sources: [raw/processed/2026-12/2026-12-20-dumpclaude-campaign.md, anthropic-expanding-safeguards-ai-research.md, raw/processed/2026-12/2026-12-19-interconnects-anthropic-guardrails-open-science.md, raw/processed/2026-12/2026-12-17-claude-conjectures.md, raw/processed/2026-12/2026-12-17-model-hardware-standard-arm.md, raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, raw/processed/2026-12/2026-12-05-ai-ecc-nsa-speculation.md, https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
-updated: 2026-12-20
+sources: [raw/processed/2026-12/2026-12-22-claude-opus-sonnet-5-6.md, raw/processed/2026-12/2026-12-20-dumpclaude-campaign.md, anthropic-expanding-safeguards-ai-research.md, raw/processed/2026-12/2026-12-19-interconnects-anthropic-guardrails-open-science.md, raw/processed/2026-12/2026-12-17-claude-conjectures.md, raw/processed/2026-12/2026-12-17-model-hardware-standard-arm.md, raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, raw/processed/2026-12/2026-12-05-ai-ecc-nsa-speculation.md, https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
+updated: 2026-12-22
 ---
 
 # Anthropic
@@ -19,6 +19,7 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 - **研究**：agent 記憶（[[agent-memory]]）、可解釋性（transformer circuits 系列，見 [[hidden-state]]）。
 
 ## 時間軸
+- 2026-12-21 — 發布 **Claude Opus 5.6／Sonnet 5.6**（價格同 5.5；Opus 5.6 起實際啟用 LLM 預訓練研究分類器，被擋時改派 Opus 5.5；Sonnet 5.6 成免費版預設），細節見 [[claude-models]]。同日 HN 有「Anthropic is speedrunning the trust problem」等批評討論（僅見標題）。
 - 2026-12-19 — 研究防護政策引發社群反彈：倡議網站 dumpclaude.com（HN 約 275 分）呼籲取消訂閱，內容含盜版書訴訟、閉源與「內部模型不受限」等主張（網站自述，未查證）；Yann LeCun 同日發文呼應（僅見標題）。
 - 2026-12-18 — 發表〈Expanding our safeguards on AI research〉：自下一個 Opus 起，對所有尺寸的 LLM 預訓練（資料、tokenizer、架構、優化器、scaling）相關研究設封鎖，被擋時自動退回較早的 Claude；並自 Fable 5.2 起調整公開模型訓練，使其在 LLM 研發上進步較慢；理由是「算力乘數」（讓同樣能力少用算力的演算法改進）一旦外流無法收回。內部研究模型不受限；自承 6 月的一項防護曾未告知使用者就削弱回答。內部評測稱誠實度與幻覺在雜訊內不受影響（自報）。Nathan Lambert 12-19 發文批評其傷害開放科學且內外標準不一（作者意見）。見 [[pretraining]]、[[open-weights]]、[[safety-evaluations]]。
 - 2026-12-17 — 發表 **Claude Conjectures**：數千個 Claude agent 花約兩個月分析公開基因體／蛋白質結構資料，產出數萬個候選發現，精選數百條「conjecture」（證據強但未經實驗證實的主張）公開於 conjectures.claude.com，並提供至多 1 億美元補助（每條 $120,000 現金＋$100,000 Claude 額度，成果須六個月內公開，含負面結果）；Anthropic 自家實驗室對四條有初步證據（含新的 RNA 導引 DNA 切割酶家族 FRIDGE）。承認許多會被證偽、線索主要由 AI 產生（自報；見 [[llm-agent]]）。

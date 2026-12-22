@@ -298,3 +298,14 @@
 2026-12-21 | skipped | https://arxiv.org/abs/2612.12272
 2026-12-21 | skipped | https://github.com/NVIDIA/garak
 2026-12-21 | skipped | https://simonwillison.net/2026/Dec/21/datasette-files/
+2026-12-22 | taken | https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+2026-12-22 | taken | https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+2026-12-22 | taken | https://mistral.ai/news/mistral-discovery/
+2026-12-22 | taken | https://www.kimi.ai/blog/kimi-k3-2-flash
+2026-12-22 | taken | https://openai.com/index/openai-safety-cases-update
+2026-12-22 | skipped | https://simonwillison.net/2026/Dec/21/claude-5-6/
+2026-12-22 | skipped | https://openai.com/index/chatgpt-financial-services-updates
+2026-12-22 | skipped | https://openai.com/index/opening-an-openai-office-in-canada
+2026-12-22 | skipped | https://arxiv.org/abs/2612.34628
+2026-12-22 | skipped | https://openrouter.ai/blog/announcements/verified-zdr/
+2026-12-22 | skipped | https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42

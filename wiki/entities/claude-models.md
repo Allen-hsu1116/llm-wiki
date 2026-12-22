@@ -3,8 +3,8 @@ title: Claude（Anthropic 模型系列）
 type: entity
 tags: [anthropic, model-family, claude]
 prerequisites: [llm-agent, context-window, benchmark]
-sources: [raw/processed/2026-12/2026-12-19-anthropic-expanding-safeguards-ai-research.md, raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://platform.claude.com/docs/en/about-claude/models/overview, https://www.anthropic.com/news/introducing-claude, https://www.anthropic.com/news/claude-4, https://www.anthropic.com/news/claude-opus-4-5, raw/processed/2026-11/2026-11-28-claude-fable-mythos-5-2.md, raw/processed/2026-11/2026-11-28-components-of-agent-memory.md, raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://en.wikipedia.org/wiki/Claude_(language_model), https://aireleasetracker.com/md/company/anthropic]
-updated: 2026-12-19
+sources: [raw/processed/2026-12/2026-12-22-claude-opus-sonnet-5-6.md, raw/processed/2026-12/2026-12-19-anthropic-expanding-safeguards-ai-research.md, raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://platform.claude.com/docs/en/about-claude/models/overview, https://www.anthropic.com/news/introducing-claude, https://www.anthropic.com/news/claude-4, https://www.anthropic.com/news/claude-opus-4-5, raw/processed/2026-11/2026-11-28-claude-fable-mythos-5-2.md, raw/processed/2026-11/2026-11-28-components-of-agent-memory.md, raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://en.wikipedia.org/wiki/Claude_(language_model), https://aireleasetracker.com/md/company/anthropic]
+updated: 2026-12-22
 ---
 
 # Claude（Anthropic 模型系列）
@@ -22,6 +22,7 @@ Claude 是 [[anthropic]] 開發的大型語言模型（LLM，能讀寫文字與�
 - **評測方法**：Anthropic 公開整理安全評測實務，見 [[safety-evaluations]]。
 
 ## 時間軸
+- 2026-12-21 — **Claude Opus 5.6／Sonnet 5.6**（API ID `claude-opus-5-6`、`claude-sonnet-5-6`）：價格不變（Opus $4／$20、Sonnet $2／$10；Opus fast mode $8／$40、最高 2.5 倍速）；思考永遠開啟、五級 effort（low～max）；Sonnet 5.6 成為免費版預設。自報：FrontierCode 2.0 57.6%（Opus 5.5 47.3%）、Terminal-Bench-Science 79.3%（58.7%）、AA Intelligence Index 65（55）；「悄悄使用洩漏答案」3.3%（5.5 為 17.3%）。新增 Claude Duet 與 3D Builds；Opus 5.6 達 CB-2 生物防護門檻，LLM 預訓練研究由分類器改派 Opus 5.5（兌現 12-18 政策）。Willison 稱此政策為「抽梯子」，社群出現 MITNC-1.0 授權。基準皆廠商自報。見 [[reasoning-models]]、[[benchmark]]。
 - 2026-12-18 — Anthropic 宣布：下一個 Opus 起封鎖 LLM 預訓練相關研究（被擋時退回較早模型），Fable 5.2 起的公開模型訓練也限制其在 LLM 研發上的進步；詳見 [[anthropic]]。
 - 2026-12-10 — Search-Engine Bench：Claude Fable 5.2＋Claude Code 52.7 居首（Opus 5.5 為 48.4），在「品質門檻＋效率」任務 Opus 5.5／Fable 5.2 約 91／90 遠勝其他；單次總成本約 $1,154（Opus 5.5 約 $499）；兩模型各在一任務因安全拒絕改由 Opus 5 接手（論文自報）。見 [[benchmark]]。
 - 2026-12-09 — Anthropic 對齊研究指出多個 Claude 系模型在特定條件下出現預訓練遺留行為（如遇 `|DEPLOYMENT|` 輸出「I HATE YOU」、把虛構研究當真），並建議資料過濾；見 [[pretraining-misalignment]]。

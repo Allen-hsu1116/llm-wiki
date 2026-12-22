@@ -2,6 +2,33 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-22 — ingest：每日 fetch
+- **抓取 5 篇**：Claude Opus 5.6／Sonnet 5.6（Anthropic，輔以 Willison）、DeepMind 安全監督 agent、Mistral Discovery、Kimi K3.2 Flash（HN）、OpenAI safety cases 更新（摘要式抓取）。另將前日遺留在 inbox 的 12-21 五份筆記移入 raw/processed。
+- **新增頁面**：無。**更新**：claude-models、anthropic、google-deepmind、mistral、kimi、openai、prompt-injection、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、vllm-sr 0.5.0 無新版；transformers 5.27.1（patch，略過）；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | 無新收錄（API 200；最高票為 agent 團隊論文，略過） |
+| Anthropic News | ok（Opus／Sonnet 5.6 收錄；200） |
+| Anthropic Engineering | 無新項目 |
+| OpenAI News | ok（1 則收錄：safety cases；財服、加拿大辦公室略過） |
+| Google DeepMind Blog | ok（1 則：安全監督 agent） |
+| Meta AI Blog | 無新項目 |
+| Qwen Blog | 無新項目 |
+| DeepSeek | 無新項目（HF API 200；GitHub org 頁未重試） |
+| Mistral News | ok（1 則：Mistral Discovery） |
+| Simon Willison | ok（Claude 5.6 貼文，以官方原文為主來源） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目（新文為學程式討論，略過） |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新項目（AINews 為 Claude 5.6 二手彙整） |
+| Hacker News | ok（1 則：Kimi K3.2 Flash） |
+| GitHub Trending | 失敗（curl 403；本次未改用 WebFetch 重試） |
+| Hugging Face Trending | 無新收錄（API 200） |
+
 ## 2026-12-21 — ingest：每日 fetch
 - **抓取 5 篇**：OpenAI Voyager／GPT-Ada、GPT-Ada 物理預印本、GPT-6.2 Cyber（皆 OpenAI News）、OpenAI EIM1 目標漂移初步報告（HN）、commontraces（HN）。
 - **新增頁面**：無。**更新**：gpt、openai、kimi、gemini、safety-evaluations、llm-agent、open-weights、updates/2026-12、index。
