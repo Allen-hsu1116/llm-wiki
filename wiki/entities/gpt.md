@@ -3,7 +3,7 @@ title: GPT（OpenAI 模型系列）
 type: entity
 tags: [openai, model-family, gpt]
 prerequisites: [pretraining, reasoning-models]
-sources: [raw/processed/2026-12/2026-12-21-openai-voyager-gpt-ada.md, raw/processed/2026-12/2026-12-21-gpt-ada-physics.md, raw/processed/2026-12/2026-12-21-gpt-6-2-cyber.md, raw/processed/2026-12/2026-12-18-gpt-live-1-2.md, raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-11-gpt-6-3-astra.md, https://openai.com/index/introducing-gpt-6-3-astra, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md, raw/processed/2026-11/2026-11-28-adversarial-distillation.md, raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html]
+sources: [raw/processed/2026-12/2026-12-23-openai-animating-worlds.md, raw/processed/2026-12/2026-12-21-openai-voyager-gpt-ada.md, raw/processed/2026-12/2026-12-21-gpt-ada-physics.md, raw/processed/2026-12/2026-12-21-gpt-6-2-cyber.md, raw/processed/2026-12/2026-12-18-gpt-live-1-2.md, raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-11-gpt-6-3-astra.md, https://openai.com/index/introducing-gpt-6-3-astra, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://openai.com/index/openai-api/, https://openai.com/index/gpt-4-research/, raw/processed/2026-11/2026-11-28-gpt-6-protein-design.md, raw/processed/2026-11/2026-11-28-adversarial-distillation.md, raw/processed/2026-11/2026-11-28-gpt-6-2-astra-history.md, raw/processed/2026-11/2026-11-28-llm-inflection-points.md, https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html]
 updated: 2026-12-21
 ---
 
@@ -18,6 +18,7 @@ GPT（Generative Pre-trained Transformer）是 [[openai]] 的大型語言模型�
 - 在 Willison 的分類中屬於「Fable class」之一（GPT-6 Astra），見 [[llm-capability-inflection-points]]。
 
 ## 時間軸
+- 2026-12-23 — OpenAI〈Animating worlds〉：Voyager 計畫中 GPT-Ada 以寫程式碼＋操作 3D 工具產出可逐元素編輯的動畫（模擬如 900 萬格水流、1,200 萬光線路徑），僅限選定夥伴的研究預覽。
 - 2026-12-21 — **GPT-Ada（OpenAI Voyager 計畫首個模型）**：Voyager 是讓企業與研究機構提前使用下一代能力的計畫（需申請）。自報：從零設計 64 位元亂序 RISC-V CPU 核心，最大推理強度下 90% 設計通過全部標準、估計吞吐平均為參考核心 5.0 倍（GPT-6.3 Astra 2.1 倍、6.2 Astra 1.6 倍）；SemiAnalysis GDPx 晶片設計 37.1 vs Claude Fable 5.2 的 15.6；agent 團隊讓 GPT-6.3 Astra 在 Codex 的吞吐 +30% 以上；機器人、3D／遊戲示範。另協助兩篇物理預印本（M-theory 加速膨脹模型、標準模型連續時間晶格模擬）。見 [[llm-agent]]、[[inference]]。
 - 2026-12-21 — **GPT-6.2 Cyber**：資安專用模型，ExploitBench Plus（Chrome renderer 任意程式碼執行）82.7%（Gemini Titanium 63.5%、Mythos 5.2 36.5%），擅長直接分析與修補二進位／韌體；Daybreak Red 客戶可用（含 Bedrock），GPT-6.3 Astra 對 Red 客戶減少拒答。廠商自報。見 [[safety-evaluations]]。
 - 2026-12-18 — **GPT-Live-1.2**：語音模型新增原生全雙工視訊（同時處理語音與鏡頭／螢幕畫面，自行決定何時開口、何時把複雜推理交給前沿模型），為 ChatGPT 付費方案預設語音模型（Free／Go 用 Quip 版），API 同步開放（新參數 `speech_eagerness`）；ChatGPT 聲音增至 41 種、API 40 種；自報 4／5 項視訊與語音基準領先；已知限制：漏看快速動作、誤認步驟完成。Advanced Voice 本月稍早退役。見 [[multimodal]]。

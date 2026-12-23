@@ -309,3 +309,13 @@
 2026-12-22 | skipped | https://arxiv.org/abs/2612.34628
 2026-12-22 | skipped | https://openrouter.ai/blog/announcements/verified-zdr/
 2026-12-22 | skipped | https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42
+2026-12-23 | taken | https://huggingface.co/zai-org/GLM-5.4
+2026-12-23 | taken | https://openai.com/index/animating-worlds
+2026-12-23 | taken | https://arxiv.org/abs/2612.37744
+2026-12-23 | taken | https://arxiv.org/abs/2612.36998
+2026-12-23 | skipped | https://github.com/erfanzar/inferrex
+2026-12-23 | skipped | https://github.com/NVIDIA/NOCA
+2026-12-23 | skipped | https://arxiv.org/abs/2612.36899
+2026-12-23 | skipped | https://arxiv.org/abs/2612.35593
+2026-12-23 | skipped | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/
+2026-12-23 | skipped | https://plicara.ai/essays/bitter-lesson-still-upon-us/

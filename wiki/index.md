@@ -33,7 +33,7 @@
 - [[kv-cache]] — 重用已算過的 attention 結果（類似 memoization）
 - [[quantization]] — 用較少位元表示權重
 - [[speculative-decoding]] — 小草稿先猜、大模型一次驗證的無損加速
-- [[mixture-of-experts]] — 稀疏啟用的專家混合架構
+- [[mixture-of-experts]] — 稀疏啟用的專家混合架構（含 Nested-MoE 巢狀子模型）
 - [[open-weights]] — 公開權重的模型與授權
 - [[multimodal]] — 同時處理文字、圖片、音訊等
 
@@ -84,7 +84,7 @@
 - [[claude-models]] — Anthropic 的 Claude 系列（含 Opus／Sonnet 5.6、Fable／Mythos 5.2）
 - [[gpt]] — OpenAI 的 GPT 系列（含 GPT-6.3 Astra、GPT-Ada／Voyager、GPT-6.2 Cyber、GPT-Live-1.2、蛋白質設計、對抗式蒸餾防禦）
 - [[gemini]] — Google DeepMind 的 Gemini 系列（含 Gemini Decision 2、Lyria 4、Live Duplex 1、Titanium 資安模型、 Gemini 4 Argon／Carbon／Neon／Hydrogen／Helium、量子演算法 agent、Transcribe 1）
-- [[glm]] — Z.ai 的 GLM 系列（GLM-5.4 為首個 looped transformer）
+- [[glm]] — Z.ai 的 GLM 系列（GLM-5.4 為首個 looped transformer，754B 權重已釋出）
 
 ### 工具與函式庫
 - [[vllm]] — 開源 LLM 推論服務引擎（v0.35.0）
