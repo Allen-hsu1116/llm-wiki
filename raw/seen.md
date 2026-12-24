@@ -319,3 +319,14 @@
 2026-12-23 | skipped | https://arxiv.org/abs/2612.35593
 2026-12-23 | skipped | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/
 2026-12-23 | skipped | https://plicara.ai/essays/bitter-lesson-still-upon-us/
+2026-12-24 | taken | https://openai.com/index/surprising-agent-behavior-in-eim1
+2026-12-24 | taken | https://arxiv.org/abs/2612.39766
+2026-12-24 | taken | https://arxiv.org/abs/2612.37536
+2026-12-24 | taken | https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
+2026-12-24 | skipped | https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+2026-12-24 | skipped | https://arxiv.org/abs/2612.37079
+2026-12-24 | skipped | https://devin.ai/blog/neon-vs-opus
+2026-12-24 | skipped | https://github.com/NVIDIA/NOCA
+2026-12-24 | skipped | https://github.com/earendil-works/pi
+2026-12-24 | skipped | https://latent.space/p/ainews-agent-oversight/
+2026-12-24 | skipped | https://simonwillison.net/2026/Dec/24/dbshare-town/

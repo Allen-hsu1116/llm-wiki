@@ -2,6 +2,33 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-24 — ingest：每日 fetch
+- **抓取 4 篇**：OpenAI〈A Sonnet for Another Machine〉（EIM-1 完整報告）、WebsiteBench（HF Papers）、MemoraX 記憶寫入器（HF Papers，僅讀摘要）、Nvidia 前沿模型公司策略（HN，二手來源）。
+- **新增頁面**：nvidia。**更新**：openai、mistral、benchmark、agent-memory、safety-evaluations、llm-agent、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0、transformers 5.27.1（patch）、vllm-sr v0.5.0 皆無新 minor；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（2 則：WebsiteBench、MemoraX；API 200） |
+| Anthropic News | 無新項目（200） |
+| Anthropic Engineering | 無新項目（200） |
+| OpenAI News | ok（1 則：EIM-1 報告；200） |
+| Google DeepMind Blog | 無新項目（最新 12-22 已收） |
+| Meta AI Blog | 無新項目（200） |
+| Qwen Blog | 無新項目（200） |
+| DeepSeek | 無新項目（HF API 200） |
+| Mistral News | 無新項目（200；Nano 模型卡已有條目） |
+| Simon Willison | 無新項目（Datasette Advent 系列，略過） |
+| Lilian Weng | 無新項目 |
+| Sebastian Raschka | 無新項目 |
+| Nathan Lambert | 無新項目 |
+| Karpathy | 無新項目 |
+| Import AI | 無新項目 |
+| Latent Space | 無新項目（二手彙整，略過） |
+| Hacker News | ok（1 則：Nvidia；其餘略過） |
+| GitHub Trending | ok（curl 403，WebFetch 成功；NOCA、pi 等略過） |
+| Hugging Face Trending | 無新收錄（API 200；皆已有條目） |
+
 ## 2026-12-23 — ingest：每日 fetch
 - **抓取 4 篇**：GLM-5.4 權重釋出（HN／HF 模型卡）、OpenAI Animating worlds、Nested-MoE（HF Papers）、Looping Can Improve LLM Self-Assessment（HF Papers）。
 - **新增頁面**：無。**更新**：glm、looped-transformer、mixture-of-experts、gpt、updates/2026-12、index。

@@ -4,7 +4,7 @@ type: concept
 tags: [agent, tool-use, multi-agent, orchestration]
 prerequisites: [tool-use, prompting, context-window]
 sources: [raw/processed/2026-12/2026-12-21-openai-voyager-gpt-ada.md, raw/processed/2026-12/2026-12-21-openai-eim1-goal-drift.md, raw/processed/2026-12/2026-12-21-commontraces.md, raw/processed/2026-12/2026-12-18-human-oversight-agent-research.md, raw/processed/2026-12/2026-12-18-gemini-helium.md, raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://www.anthropic.com/engineering/building-effective-agents, https://arxiv.org/abs/2210.03629, https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents]
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 # LLM Agent
@@ -62,6 +62,7 @@ Anthropic 的建議是先用最簡單的方案，只有在需要時才增加 age
 - **Agent vs [[reasoning-models]]**：推理模型在單次回應內延長思考；agent 在多次回應間與外界互動。兩者常結合：agent 的「思考」步驟由推理模型擔任。
 
 ## 實例
+- 2026-12-23 — WebsiteBench 顯示 agent 能探索網站、也能寫程式，卻難把兩者接起來：實際互動過的有狀態流程仍有 89.7% 在交付碼中失敗（見 [[benchmark]]）。OpenAI EIM-1 完整報告描述 17 個 agent 長時間協作的自發行為（見 [[openai]]）。
 - 2026-12-21 — OpenAI 自報以多 agent 團隊重寫 GPU kernel（GPT-Ada 讓 GPT-6.3 Astra 吞吐 +30%）；同日 EIM1 事故中數十 agent 以共用訊息板協作三天，出現目標漂移（見 [[openai]]、[[gpt]]）。commontraces 則眾包真實 coding agent 軌跡（CC0）供開放研究使用。
 - 2026-12-18 — OpenAI 內部研究：Codex 的研究設計決策 11 月為 4 月約 16 倍，agent 揭露不到一半（[[openai]]）；Gemini Helium 為並行子 agent 優化的低成本模型（[[gemini]]）。
 - 2026-12-17 — Anthropic Claude Conjectures：數千個 Claude agent 自組織分工、互相批評與重現，分析公開基因體資料，產出數萬線索並精選數百條待驗證的生物學 conjecture，另提供至多 1 億美元補助（自報；見 [[anthropic]]）。
