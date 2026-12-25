@@ -4,7 +4,7 @@ type: concept
 tags: [inference, memory, attention, vllm]
 prerequisites: [attention, token, inference]
 sources: [https://arxiv.org/abs/2309.06180, https://huggingface.co/docs/transformers/main/en/kv_cache, https://huggingface.co/blog/optimize-llm, https://arxiv.org/abs/1706.03762]
-updated: 2026-12-08
+updated: 2026-12-25
 ---
 
 # KV 快取 (KV Cache)
@@ -72,6 +72,8 @@ while not done:                  # decode：每步只新增一筆
 - 2026-12-01：**prompt caching 的成本實測**——API 層的 prompt cache 把相同前綴的 KV cache 留存供後續請求便宜讀取（讀 0.05×、寫 1.25× 輸入價），但有存活時間（TTL）。Requesty 分析 coding agent 流量：Claude 預設 5 分鐘，使 23.1% 的帳單用於重建過期快取；GPT 最短 30 分鐘則為 9.3%。休息 8 分鐘的 210k token Opus session，下一輪由約 $0.04 讀取變成約 $1.05 寫入。緩解：每約 4.5 分鐘 keep-alive、改用 1 小時 TTL（寫入 2.0×）。（廠商自家數據；見 [[claude-models]]、[[gpt]]）
 
 - 2026-12-03：**MiniMax MSA2** 從模型結構下手縮小 KV cache：所有 head 共用單一 256 維 KV 向量（MQA）、只對選中的 block 做 attention，每 token 每層 cache 比前代 M3 少 4×；indexer 提前兩層讀 hidden state，讓整份 KV cache 可放主機記憶體並預取（自報，見 [[minimax]]）。
+
+- 2026-12-18 — ReSink 論文：混合模型驅逐 KV 但保留遞迴狀態會讓生成崩壞，需特殊處理邊界 token，見 [[linear-attention]]。
 
 ## 相關頁面
 [[inference]]、[[attention]]、[[context-window]]、[[quantization]]、[[vllm]]、[[llama-cpp]]、[[agent-memory]]

@@ -330,3 +330,13 @@
 2026-12-24 | skipped | https://github.com/earendil-works/pi
 2026-12-24 | skipped | https://latent.space/p/ainews-agent-oversight/
 2026-12-24 | skipped | https://simonwillison.net/2026/Dec/24/dbshare-town/
+2026-12-25 | taken | https://www.anthropic.com/news/piloting-a-speed-limit
+2026-12-25 | taken | https://arxiv.org/abs/2612.32186
+2026-12-25 | taken | https://arxiv.org/abs/2612.41450
+2026-12-25 | taken | https://github.com/vllm-project/vllm/releases/tag/v0.36.0
+2026-12-25 | skipped | https://arxiv.org/abs/2612.41291
+2026-12-25 | skipped | https://arxiv.org/abs/2612.31967
+2026-12-25 | skipped | https://www.anthropic.com/news/risk-report-updates
+2026-12-25 | skipped | https://www.anthropic.com/news/updating-claudes-constitution
+2026-12-25 | skipped | https://github.com/pydantic/monty
+2026-12-25 | skipped | https://simonwillison.net/2026/Dec/25/building-datasette-plugins/

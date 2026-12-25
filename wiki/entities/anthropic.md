@@ -3,8 +3,8 @@ title: Anthropic
 type: entity
 tags: [company, anthropic, claude, safety]
 prerequisites: [llm-agent]
-sources: [raw/processed/2026-12/2026-12-22-claude-opus-sonnet-5-6.md, raw/processed/2026-12/2026-12-20-dumpclaude-campaign.md, anthropic-expanding-safeguards-ai-research.md, raw/processed/2026-12/2026-12-19-interconnects-anthropic-guardrails-open-science.md, raw/processed/2026-12/2026-12-17-claude-conjectures.md, raw/processed/2026-12/2026-12-17-model-hardware-standard-arm.md, raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, raw/processed/2026-12/2026-12-05-ai-ecc-nsa-speculation.md, https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
-updated: 2026-12-22
+sources: [raw/processed/2026-12/2026-12-25-anthropic-speed-limit-pilot.md, raw/processed/2026-12/2026-12-22-claude-opus-sonnet-5-6.md, raw/processed/2026-12/2026-12-20-dumpclaude-campaign.md, anthropic-expanding-safeguards-ai-research.md, raw/processed/2026-12/2026-12-19-interconnects-anthropic-guardrails-open-science.md, raw/processed/2026-12/2026-12-17-claude-conjectures.md, raw/processed/2026-12/2026-12-17-model-hardware-standard-arm.md, raw/processed/2026-12/2026-12-05-joint-statement-cryptography.md, raw/processed/2026-12/2026-12-05-ai-ecc-nsa-speculation.md, https://en.wikipedia.org/wiki/Anthropic, https://www.anthropic.com/news/model-context-protocol, https://www.anthropic.com/news/introducing-claude, https://platform.claude.com/docs/en/about-claude/models/overview]
+updated: 2026-12-25
 ---
 
 # Anthropic
@@ -19,6 +19,7 @@ Anthropic 是總部在舊金山的 AI 公司（公益公司 PBC 結構），2021
 - **研究**：agent 記憶（[[agent-memory]]）、可解釋性（transformer circuits 系列，見 [[hidden-state]]）。
 
 ## 時間軸
+- 2026-12-24 — 發表〈Piloting a speed limit on AI self-improvement〉：新模型 Model 8（12-03 訓練完成）完成 14 天等待期試辦——期間只可用於安全工作，不可用於能力研究（算力乘數、加速訓練／kernel、能力用 RL 環境與資料、指揮其他模型做這些）。自報用於能力工作的算力占比 0.3%（前代 Model 7 同期約 12%，降幅約 98%）；違規多為輕微非故意；主要成本是研究者兩週沒有新模型可用。難點：允許的數學／科學成果日後可能流入訓練、難以追蹤。Anthropic 稱為概念驗證，已公開遮蔽版內部政策，並對「立法要求等待期可行」保持謹慎樂觀。見 [[safety-evaluations]]、[[llm-agent]]。
 - 2026-12-21 — 發布 **Claude Opus 5.6／Sonnet 5.6**（價格同 5.5；Opus 5.6 起實際啟用 LLM 預訓練研究分類器，被擋時改派 Opus 5.5；Sonnet 5.6 成免費版預設），細節見 [[claude-models]]。同日 HN 有「Anthropic is speedrunning the trust problem」等批評討論（僅見標題）。
 - 2026-12-19 — 研究防護政策引發社群反彈：倡議網站 dumpclaude.com（HN 約 275 分）呼籲取消訂閱，內容含盜版書訴訟、閉源與「內部模型不受限」等主張（網站自述，未查證）；Yann LeCun 同日發文呼應（僅見標題）。
 - 2026-12-18 — 發表〈Expanding our safeguards on AI research〉：自下一個 Opus 起，對所有尺寸的 LLM 預訓練（資料、tokenizer、架構、優化器、scaling）相關研究設封鎖，被擋時自動退回較早的 Claude；並自 Fable 5.2 起調整公開模型訓練，使其在 LLM 研發上進步較慢；理由是「算力乘數」（讓同樣能力少用算力的演算法改進）一旦外流無法收回。內部研究模型不受限；自承 6 月的一項防護曾未告知使用者就削弱回答。內部評測稱誠實度與幻覺在雜訊內不受影響（自報）。Nathan Lambert 12-19 發文批評其傷害開放科學且內外標準不一（作者意見）。見 [[pretraining]]、[[open-weights]]、[[safety-evaluations]]。

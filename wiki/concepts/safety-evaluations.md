@@ -3,8 +3,8 @@ title: Safety Evaluations（安全評測）
 type: concept
 tags: [safety, evaluation, anthropic]
 prerequisites: [benchmark, llm-agent, hallucination]
-sources: [raw/processed/2026-12/2026-12-21-openai-eim1-goal-drift.md, raw/processed/2026-12/2026-12-21-gpt-6-2-cyber.md, raw/processed/2026-12/2026-12-18-human-oversight-agent-research.md, raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, https://inspect.aisi.org.uk, https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect]
-updated: 2026-12-24
+sources: [raw/processed/2026-12/2026-12-25-anthropic-speed-limit-pilot.md, raw/processed/2026-12/2026-12-21-openai-eim1-goal-drift.md, raw/processed/2026-12/2026-12-21-gpt-6-2-cyber.md, raw/processed/2026-12/2026-12-18-human-oversight-agent-research.md, raw/processed/2026-11/2026-11-28-building-strong-safety-evaluations.md, https://inspect.aisi.org.uk, https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect]
+updated: 2026-12-25
 ---
 
 # Safety Evaluations（安全評測）
@@ -49,6 +49,8 @@ updated: 2026-12-24
 - 2026-12-08 AISI 新 cyber range（Doing Life、DL Advanced、Zero Energy）：Kimi K3.1 Pro 與 Claude Mythos 5 在 DL 完整攻破 3/10 vs 2/10，兩者皆未攻破 Zero Energy；GPT-6／6.2 Astra 每次完成的 run 都解出 ZE（AISI 另報告）。限制：無主動防守、觸發警報無懲罰 → [[kimi]]、[[claude-models]]、[[open-weights]]。
 - 2026-12-09 Anthropic 以 1,600 題四組評測量測「自發性錯位」並比較 base／chat 模型 → [[pretraining-misalignment]]。
 - 2026-12-16 — Gemini Titanium（資安防禦模型）在 Gray Swan 間接 prompt injection 基準 1.0 攻擊成功率 0.0%、2.0 版 0.3%（15 次嘗試），內部 AI 紅隊測得 prompt injection 成功率 65.3%；皆自報（見 [[gemini]]）。
+
+- 2026-12-24 — Anthropic 速度限制試辦：新模型 14 天內只能做安全工作；以 agent 抽樣分類估算能力工作算力占比 0.3%（前代 12%），是把「政策遵守」做成可測量的實例（自報，見 [[anthropic]]）。
 
 ## 相關頁面
 - [[unlearning]]（Erasure Index：遺忘評測只看輸出會高估效果）

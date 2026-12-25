@@ -3,8 +3,8 @@ title: 基準測試 (Benchmark)
 type: concept
 tags: [evaluation, benchmark, contamination]
 prerequisites: [pretraining, llm-agent]
-sources: [raw/processed/2026-12/2026-12-18-lies-damned-lies-ai-benchmarks.md, raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://arxiv.org/abs/2501.14249, https://arxiv.org/abs/2310.06770, https://arxiv.org/abs/2404.07972, https://arxiv.org/abs/2502.14425, https://arxiv.org/abs/2406.04244, https://epoch.ai/blog/what-does-osworld-tell-us-about-ais-ability-to-use-computers]
-updated: 2026-12-24
+sources: [raw/processed/2026-12/2026-12-25-rsibench.md, raw/processed/2026-12/2026-12-18-lies-damned-lies-ai-benchmarks.md, raw/processed/2026-12/2026-12-12-search-engine-bench.md, raw/processed/2026-12/2026-12-05-mmm-bench.md, https://arxiv.org/abs/2501.14249, https://arxiv.org/abs/2310.06770, https://arxiv.org/abs/2404.07972, https://arxiv.org/abs/2502.14425, https://arxiv.org/abs/2406.04244, https://epoch.ai/blog/what-does-osworld-tell-us-about-ais-ability-to-use-computers]
+updated: 2026-12-25
 ---
 
 # 基準測試 (Benchmark)
@@ -59,6 +59,7 @@ score = passed_count / total
 - **Benchmark vs 自家評測 (evals)**：針對你自己應用情境寫的測試集，通常比公開 benchmark 更能預測上線表現。
 
 ## 實例
+- 2026-12-23 — RSIBench（arXiv:2612.41450）：測 agent 能否在權重凍結下改寫自己的 harness。100 題四領域（Terminal／Environment Learning／SWE／Science），訓練與 held-out 各半；五輪、通過閘門才接受修改。七個模型 held-out 都正向（+0.55 到 +8.33 pp，平均 +3.75），但單一搜尋、held-out 僅 8–15 題、基線波動大，作者強調須用 held-out 評估（自報）。見 [[agent-harness]]。
 - 2026-12-23 — WebsiteBench（論文）：70 個全端網站、46,916 個隱藏測試，要求 agent 僅經瀏覽器探索後重建可離線執行的網站；最佳 Claude Opus 5.5 通過 26.1%，Browser 層（有狀態流程）僅 21.8%，顯示探索與實作脫節（廠商外研究，作者自報）。見 [[llm-agent]]。
 - 2026-12-18 — Hamel Husain〈Lies, Damned Lies, and AI Benchmarks〉：彙整稽核，指 Terminal-Bench 4 補上未寫明規則後某模型 63%→89%、LiveMCPBench 同設定重跑分數 58–77%、Epoch AI 評 19 個基準中 12 個 Flawed；評分器漏洞、重複文件、agent 抄答案；基準作者常販售資料給被排名的實驗室。建議讀 agent trace 並自建評測（第三方彙整，數據未逐一核對）。
 - 2026-12-10 — Search-Engine Bench（arXiv:2612.16984）：47 個容器化任務測 coding agent 能否建出搜尋引擎；兩階段評測（公開驗證集開發、私有查詢＋合規稽核計分），14 組合中 Fable 5.2＋Claude Code 52.7 最高、開放權重皆 <30；四瓶頸含「對公開驗證集過擬合」，正是基準設計要防的問題（自報；見 [[claude-models]]、[[kimi]]）。

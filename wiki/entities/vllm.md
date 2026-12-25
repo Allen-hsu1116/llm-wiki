@@ -3,10 +3,10 @@ title: vLLM
 type: entity
 tags: [inference, serving, open-source, tool]
 prerequisites: [inference, kv-cache]
-sources: [https://github.com/vllm-project/vllm/releases/tag/v0.35.0, raw/processed/2026-11/2026-11-28-vllm-v0-34-0.md, https://arxiv.org/abs/2309.06180, https://github.com/vllm-project/vllm]
+sources: [https://github.com/vllm-project/vllm/releases/tag/v0.36.0, https://github.com/vllm-project/vllm/releases/tag/v0.35.0, raw/processed/2026-11/2026-11-28-vllm-v0-34-0.md, https://arxiv.org/abs/2309.06180, https://github.com/vllm-project/vllm]
 watch: https://pypi.org/pypi/vllm/json
-version: v0.35.0
-updated: 2026-12-08
+version: v0.36.0
+updated: 2026-12-25
 ---
 
 # vLLM
@@ -20,6 +20,12 @@ vLLM 是開源的 LLM 推論（[[inference]]，即「用訓練好的模型產生
 - 支援多種 [[quantization]] 格式與大量模型架構（新架構常與 [[transformers-library]] 同步支援），包含 [[mixture-of-experts]] 模型。
 
 ## 時間軸
+- 2026-12-25 — **v0.36.0**（1,055 commits、427 位貢獻者）：
+  - 新模型：Qwen4 MoE（NVIDIA／AMD ROCm／Intel XPU）、Molmo3、Cohere Transcribe 2.0、SigLIP2 NaFlex embedding、Nemotron 3 Nano Omni（CPU）。
+  - 注意力與 [[kv-cache]]：Hopper 上以 FlashAttention 4 支援 FP8 KV、NVFP4 KV cache、新增 `--attention-backend CAKE`。
+  - 效能：GLM-5.3-Flash decode 與 Humming WNA16 線性 kernel 提升（自報端到端 1.1–3.4 倍）；ROCm 10.1 映像升 PyTorch 2.14。
+  - API：Rust frontend 支援 Anthropic `/v1/messages`、beam search、gRPC KV cache 事件串流；wheel 改 `cp311-abi3`。
+  - 破壞性：`LLM(chat_template=...)` 棄用改 `ChatTemplateConfig`；舊 `gptq_gemm`／`ExllamaLinearKernel` 由 Humming 取代；EPLB 與 LoRA 同用於啟動時報錯。
 - 2026-12-08 — **v0.35.0**（1,709 commits、571 位貢獻者）：
   - 新模型：Kimi K3.1 Pro、Tencent HY4／HY4 Flash、Thinking Machines Inkling 2 Small／Mini、NVIDIA Nemotron Shortcut、Liquid AI LFM3-Omni、MiniCPM5 等；DeepSeek-V4.1 支援 A100／H100。
   - 預設環境：Docker 映像改 Python 3.14、CUDA 13.2.1、ROCm 10.1。

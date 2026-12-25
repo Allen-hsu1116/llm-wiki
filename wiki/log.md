@@ -2,6 +2,33 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-25 — ingest：每日 fetch
+- **抓取 3 篇**：Anthropic〈Piloting a speed limit on AI self-improvement〉、ReSink（HF Papers，混合模型 attention sink）、RSIBench（HF Papers，agent 自改 harness；兩篇論文僅讀全文前約 100K 字元）。
+- **新增頁面**：無。**更新**：anthropic、linear-attention、kv-cache、benchmark、agent-harness、safety-evaluations、vllm、updates/2026-12、index。
+- **Watchlist**：vLLM 0.35.0 → **0.36.0**（已更新）；transformers 5.27.1（patch）無新 minor；vllm-sr 未檢查到新版；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（2 則：ReSink、RSIBench；API 200） |
+| Anthropic News | ok（1 則：speed limit；200；其餘已見或略過） |
+| Anthropic Engineering | 無新項目（200） |
+| OpenAI News | 無新項目（200；最新 12-23 已收） |
+| Google DeepMind Blog | 無新項目（200；最新 12-22 已收） |
+| Meta AI Blog | 無新項目（200） |
+| Qwen Blog | 無新項目（200） |
+| DeepSeek | 無新項目（HF API 200） |
+| Mistral News | 無新項目（200） |
+| Simon Willison | 無新項目（Datasette Advent／pelican，略過） |
+| Lilian Weng | 無新項目（200） |
+| Sebastian Raschka | 無新項目（200） |
+| Nathan Lambert | 無新項目（200） |
+| Karpathy | 無新項目（200） |
+| Import AI | 無新項目（200） |
+| Latent Space | 無新項目（200；二手彙整略過） |
+| Hacker News | 無新項目（200；近 2 天項目皆已見） |
+| GitHub Trending | ok（curl 403，WebFetch 成功；無新收錄） |
+| Hugging Face Trending | 無新收錄（API 200） |
+
 ## 2026-12-24 — ingest：每日 fetch
 - **抓取 4 篇**：OpenAI〈A Sonnet for Another Machine〉（EIM-1 完整報告）、WebsiteBench（HF Papers）、MemoraX 記憶寫入器（HF Papers，僅讀摘要）、Nvidia 前沿模型公司策略（HN，二手來源）。
 - **新增頁面**：nvidia。**更新**：openai、mistral、benchmark、agent-memory、safety-evaluations、llm-agent、updates/2026-12、index。
