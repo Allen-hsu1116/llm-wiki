@@ -4,7 +4,7 @@ type: concept
 tags: [unlearning, safety, evaluation, fine-tuning]
 prerequisites: [fine-tuning, lora, parameters]
 sources: [raw/processed/2026-12/2026-12-10-erasure-index.md, https://arxiv.org/abs/2612.05870]
-updated: 2026-12-10
+updated: 2026-12-26
 ---
 
 # Unlearning（遺忘）
@@ -39,6 +39,7 @@ Unlearning 是在模型訓練完後，想辦法讓它「忘掉」特定資料或
 Erasure Index（EI）把這個差別量化：用 rank 4 的 [[lora]] 把被忘事實救回 50% 召回所需步數，除以學一組虛構新事實同樣門檻的步數；EI≈1 為抹除，明顯小於 1 為壓抑。
 
 ## 實例
+- 2026-12-24 — 論文 Did Your LLM Really Forget?（arXiv:2612.38888）：量測「後訓練是否讓模型忘記事實」時，單一事實的回憶在檢查點間大幅波動，但多數「忘了又想起來」可由取樣雜訊解釋；二元遺忘標籤在抽樣預算加倍時有 27.3% 會翻轉。作者提出以 Clopper–Pearson 區間計算的遺忘下界（單位 bit），1,024 次 rollout 下可認證部分事實的真實損失。測 Olmo-3-7B、SmolLM3-3B、K2-Horizon-7B（僅讀全文前段，自報）。
 - 2026-12-05 — 論文 The Erasure Index（arXiv:2612.05870）：測 Llama-3.1 8B、Qwen-2.5 7B、Gemma-3 4B 與 9 種遺忘方法；24 個乾淨遺忘的設定中 15 個全種子皆為壓抑，沒有任何設定達到抹除；一個純提示的重複攻擊讓 RMU 檢查點的遺忘召回從 0.08 升到 0.78。限制：僅測事實問答與 4–8B 開放權重模型（自報）。
 
 ## 相關頁面
@@ -47,3 +48,5 @@ Erasure Index（EI）把這個差別量化：用 rank 4 的 [[lora]] 把被忘�
 ## 來源
 - raw/processed/2026-12/2026-12-10-erasure-index.md
 - https://arxiv.org/abs/2612.05870
+- raw/processed/2026-12/2026-12-26-did-your-llm-really-forget.md
+- https://arxiv.org/abs/2612.38888

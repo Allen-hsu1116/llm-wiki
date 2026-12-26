@@ -340,3 +340,13 @@
 2026-12-25 | skipped | https://www.anthropic.com/news/updating-claudes-constitution
 2026-12-25 | skipped | https://github.com/pydantic/monty
 2026-12-25 | skipped | https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
+2026-12-26 | taken | https://epoch.ai/data-insights/laptop-open-models-eci-gap
+2026-12-26 | taken | https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
+2026-12-26 | taken | https://arxiv.org/abs/2612.38888
+2026-12-26 | skipped | https://arxiv.org/abs/2612.35524
+2026-12-26 | skipped | https://arxiv.org/abs/2612.39353
+2026-12-26 | skipped | https://arxiv.org/abs/2612.41368
+2026-12-26 | skipped | https://arxiv.org/abs/2612.38897
+2026-12-26 | skipped | https://www.science.org/doi/10.1126/science.ael6556
+2026-12-26 | skipped | https://typesafe.ai/blog/jev-1-16
+2026-12-26 | skipped | https://huggingface.co/FermionResearch/Neutrino-2

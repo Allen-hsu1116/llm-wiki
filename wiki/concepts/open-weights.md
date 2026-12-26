@@ -4,7 +4,7 @@ type: concept
 tags: [licensing, ecosystem, open-source]
 prerequisites: [parameters, pretraining]
 sources: [raw/processed/2026-12/2026-12-21-commontraces.md, raw/processed/2026-12/2026-12-19-raschka-roundup-looped-qwen4.md, raw/processed/2026-12/2026-12-19-meta-muse-glimmer-1-5.md, raw/processed/2026-12/2026-12-19-interconnects-anthropic-guardrails-open-science.md, raw/processed/2026-12/2026-12-15-interconnects-hf-downloads.md, raw/processed/2026-12/2026-12-12-trace-act-open-weights.md, https://opensource.org/ai/open-source-ai-definition, https://arxiv.org/abs/2302.13971, https://arxiv.org/abs/2307.09288, https://ai.meta.com/llama/license/, https://huggingface.co/deepseek-ai/DeepSeek-R1, https://huggingface.co/Qwen/Qwen2.5-7B-Instruct, https://arxiv.org/abs/2508.06471]
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # 開放權重 (Open Weights)
@@ -59,6 +59,7 @@ updated: 2026-12-21
 - 「權重待公開」：廠商有時先以 API 發表、之後再釋出權重，或始終不釋出。
 
 ## 實例
+- 2026-12-22 — Epoch AI 以 ECI 估算：<40B 的最佳開放模型平均晚前沿約 11.2 個月（90% CI 9.8–12.2），但落後逐年拉大（6.3→16.2 個月）；agentic coding／STEM 只差約 5–7 個月，離線事實記憶（SimpleQA Verified）差約 28 個月，主要取決於參數量。48GB MacBook Pro 上 Muse Glimmer 1.5、Inkling 2 Mini、Qwen4-35B-A3B 皆能在一小時內跑完 coding agent 任務（Epoch 自測；見 [[meta-muse]]、[[qwen]]、[[quantization]]）。
 - 2026-12-21 — commontraces：眾包真實 coding agent 軌跡（CC0），目標是補上開放權重社群缺少的真實使用資料（見 [[llm-agent]]）。
 - 2026-12-19 — Raschka 以 Artificial Analysis Progress Index 量測開放權重落後專有模型的天數：Llama 3.1 405B 71 天、DeepSeek-R1 130、Kimi K3 95、Amazon Ergo 175；至 12-16 最佳開放模型落後 106 天，中美領先者約差三個月（見 [[qwen]]、[[kimi]]、[[deepseek]]）。同日 Lambert 批評 Anthropic 的 AI 研究封鎖會傷害開放科學（作者意見，見 [[anthropic]]）。
 - 2026-12-18 — Meta Muse Glimmer 1.5：30B dense、Apache 2.0 的多模態 agent 模型，可在本機 GPU／Mac 執行（自報基準，見 [[meta-muse]]）。
@@ -85,6 +86,8 @@ updated: 2026-12-21
 [[parameters]]、[[fine-tuning]]、[[quantization]]、[[distillation]]、[[inference]]、[[llama-cpp]]、[[vllm]]、[[glm]]、[[claude-models]]、[[gpt]]
 
 ## 來源
+- raw/processed/2026-12/2026-12-26-epoch-laptop-open-models.md
+- https://epoch.ai/data-insights/laptop-open-models-eci-gap
 - https://opensource.org/ai/open-source-ai-definition （OSI Open Source AI Definition 1.0）
 - https://arxiv.org/abs/2302.13971
 - https://arxiv.org/abs/2307.09288

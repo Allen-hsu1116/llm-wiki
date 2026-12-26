@@ -34,7 +34,7 @@
 - [[quantization]] — 用較少位元表示權重
 - [[speculative-decoding]] — 小草稿先猜、大模型一次驗證的無損加速
 - [[mixture-of-experts]] — 稀疏啟用的專家混合架構（含 Nested-MoE 巢狀子模型）
-- [[open-weights]] — 公開權重的模型與授權
+- [[open-weights]] — 公開權重的模型與授權（含 Epoch 筆電級落後前沿約 11 個月估算）
 - [[multimodal]] — 同時處理文字、圖片、音訊等
 
 ### 基礎：使用與評估
@@ -64,7 +64,7 @@
 - [[agent-harness]] — harness 與 context 自管理：Freehand、Self-Context
 - [[honeytoken]] — 誘餌資料兼拒絕字串：偵測並中止越界的 AI agent
 - [[llm-as-judge]] — 用另一個 LLM 依 rubric 評分開放式輸出
-- [[unlearning]] — 讓訓練完的模型忘掉特定知識；壓抑 vs 抹除與 Erasure Index
+- [[unlearning]] — 讓訓練完的模型忘掉特定知識；壓抑 vs 抹除、Erasure Index、後訓練「遺忘」量測的取樣雜訊
 - [[weight-space-models]] — 以神經網路權重當資料的模型（Theta）
 - [[pretraining-misalignment]] — 預訓練資料造成的自發性錯位與資料過濾（Anthropic）
 - [[latent-knowledge]] — 模型學過但取不到／用不上的知識：probe 與干預的證據強弱

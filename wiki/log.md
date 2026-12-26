@@ -2,6 +2,33 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-26 — ingest：每日 fetch
+- **抓取 3 篇**：Epoch AI〈筆電級開放模型落後前沿約 11 個月〉（HN）、LessWrong〈Evil Attractor States in LLMs〉（HN）、Did Your LLM Really Forget?（HF Papers，僅讀全文前約 100K 字元）。
+- **新增頁面**：無。**更新**：open-weights、safety-evaluations、unlearning、meta-muse、updates/2026-12、index。
+- **Watchlist**：vLLM 0.36.0、transformers 5.27.1（patch）、vllm-sr v0.5.0 皆無新 minor；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則：Forget 論文；API 200） |
+| Anthropic News | 無新項目（200；IPO 相關為 11 月舊聞） |
+| Anthropic Engineering | 無新項目（200） |
+| OpenAI News | 無新項目（200；最新 12-23 已收） |
+| Google DeepMind Blog | 無新項目（200） |
+| Meta AI Blog | 無新項目（200） |
+| Qwen Blog | 無新項目（200） |
+| DeepSeek | 無新項目（HF API 200） |
+| Mistral News | 無新項目（200） |
+| Simon Willison | 無新項目（Advent／pelican／引言，略過） |
+| Lilian Weng | 無新項目（200） |
+| Sebastian Raschka | 無新項目（200） |
+| Nathan Lambert | 無新項目（200） |
+| Karpathy | 無新項目（200） |
+| Import AI | 無新項目（200） |
+| Latent Space | 無新項目（200） |
+| Hacker News | ok（2 則：Epoch、Evil Attractor；200） |
+| GitHub Trending | 失敗（curl 403；WebFetch 未再嘗試，無新收錄） |
+| Hugging Face Trending | 無新收錄（API 200） |
+
 ## 2026-12-25 — ingest：每日 fetch
 - **抓取 3 篇**：Anthropic〈Piloting a speed limit on AI self-improvement〉、ReSink（HF Papers，混合模型 attention sink）、RSIBench（HF Papers，agent 自改 harness；兩篇論文僅讀全文前約 100K 字元）。
 - **新增頁面**：無。**更新**：anthropic、linear-attention、kv-cache、benchmark、agent-harness、safety-evaluations、vllm、updates/2026-12、index。
