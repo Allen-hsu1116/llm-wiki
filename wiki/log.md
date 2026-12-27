@@ -2,6 +2,14 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-27 — lint：每週檢查
+- **檢查**：85 頁的 `[[連結]]`、孤立頁面、frontmatter、index 一致性、必要段落（concept／entity／topic 結構）皆通過，無斷鏈、無孤立頁、無缺漏；未發現誤開成頁面的新聞事件，也未發現新的矛盾陳述。
+- **過期檢查**：4 個 watch entity 的 `updated` 皆在 30 天內。transformers 5.27.1（patch）、vllm 0.36.0、vllm-sr 0.5.0 無新 minor。
+- **llama.cpp 週整理**：`version` b13526 → b13725，時間軸補一筆（Vulkan GATED_DELTA_NET／Kimi-Linear、OpenCL Adreno、SYCL XMX）。
+- **seen.md**：刪除 2026-09-28 之前的紀錄。
+- **深度補強**：本週無頁面缺必要段落，未補強。內容較短的 entity（microsoft-mai、z-ai、minimind、thinking-machines-lab）列為待觀察，有新資料時再擴充。
+- **待處理**：無阻塞項目。
+
 ## 2026-12-26 — ingest：每日 fetch
 - **抓取 3 篇**：Epoch AI〈筆電級開放模型落後前沿約 11 個月〉（HN）、LessWrong〈Evil Attractor States in LLMs〉（HN）、Did Your LLM Really Forget?（HF Papers，僅讀全文前約 100K 字元）。
 - **新增頁面**：無。**更新**：open-weights、safety-evaluations、unlearning、meta-muse、updates/2026-12、index。

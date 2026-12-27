@@ -5,8 +5,8 @@ tags: [inference, local, open-source, tool, gguf]
 prerequisites: [inference, quantization]
 sources: [https://github.com/ggml-org/llama.cpp, https://en.wikipedia.org/wiki/Llama.cpp, https://github.com/ggml-org/llama.cpp/releases.atom]
 watch: https://github.com/ggml-org/llama.cpp/releases
-version: b13526
-updated: 2026-12-20
+version: b13725
+updated: 2026-12-27
 ---
 
 # llama.cpp
@@ -21,6 +21,7 @@ llama.cpp 是以純 C/C++ 寫成、幾乎無外部依賴的開源 LLM 推論（[
 - 常搭配 [[open-weights]] 模型使用。
 
 ## 時間軸
+- 2026-12-27 — 週整理：最新 b13725（12-27）。近一週無新模型架構；b13723 Vulkan 讓 GATED_DELTA_NET 每 token 只做一次 subgroup 歸約，加速 Kimi-Linear 的 KDA prefill（見 [[linear-attention]]）；b13714 OpenCL 針對 Adreno GPU 優化 Qwen4 的 prefill 與小批次矩陣乘法（[[qwen]]）；b13716–b13724 為 SYCL（Intel GPU）XMX／DPAS 一系列優化；b13725 修正 `--moe-cache-fit` 過早放棄。b13527–b13712 之間未逐一細讀。
 - 2026-12-20 — 週整理：最新 b13526（約 12-19）。近兩週重點：b13075 Metal 後端對 F8_E4M3 的 [[kv-cache]] 啟用稀疏 flash attention 路徑（[[flash-attention]]）；b13065 Command-R／Cohere2 支援獨立 lm_head；b13071 SYCL 支援權重縮放；b13521–b13522 Vulkan 加入 command buffer 重用與 MoE 專家融合 kernel（[[mixture-of-experts]]）；b13524 CUDA/HIP 載入時把 Q2_K 重新量化為 Q8_0 以走 MMQ 路徑；b13526 CUDA flash attention 改進（Turing 以上）。b13171–b13526 之間的中段版本未逐一細讀。
 - 2026-12-06 — 週整理：最新 b13023。b13004／b13005 修正 Qwen4 的 MTP（多 token 預測）投影與正規化；b13007 CUDA 支援 F8_E4M3 權重的少列矩陣乘；b13017 Vulkan 加速 AMD RDNA3/4 的視覺編碼器；b13018 ARM SVE 加速 Q5_K；b13023 Hexagon NPU 的 Gated Delta Net prefill 最佳化（見 [[linear-attention]]）。
 - 2026-12-04 — 最新 b13000；release v1.1.1 加入 Qwen4-35B-A3B（[[qwen]]）、Amazon Ergo、MiniCPM5 MoE 等模型支援，server 內建 shell 工具支援背景任務，ggml 升 v1.2.0。
