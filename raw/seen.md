@@ -350,3 +350,12 @@
 2026-12-26 | skipped | https://www.science.org/doi/10.1126/science.ael6556
 2026-12-26 | skipped | https://typesafe.ai/blog/jev-1-16
 2026-12-26 | skipped | https://huggingface.co/FermionResearch/Neutrino-2
+2026-12-27 | taken | https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+2026-12-27 | taken | https://latent.space/p/goodfire-2/
+2026-12-27 | skipped | https://www.science.org/doi/10.1126/science.ael6556
+2026-12-27 | skipped | https://epoch.ai/data-insights/nvidia-euv-capacity-share
+2026-12-27 | skipped | https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes
+2026-12-27 | skipped | https://github.com/thom-heinrich/piratecontextprotocol
+2026-12-27 | skipped | https://simonwillison.net/2026/Dec/27/git-repos-static/
+2026-12-27 | skipped | https://latent.space/p/greptile/
+2026-12-27 | skipped | https://huggingface.co/inclusionAI/Ling-3.3-flash

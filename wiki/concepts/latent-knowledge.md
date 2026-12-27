@@ -3,8 +3,8 @@ title: 潛在知識（Latent Knowledge）
 type: concept
 tags: [interpretability, probing, evaluation]
 prerequisites: [hidden-state, hallucination, prompting]
-sources: [raw/processed/2026-12/2026-12-11-latent-knowledge-review.md, https://arxiv.org/abs/2612.17246]
-updated: 2026-12-11
+sources: [raw/processed/2026-12/2026-12-27-goodfire-models-know-when-cheating.md, https://latent.space/p/goodfire-2/, raw/processed/2026-12/2026-12-11-latent-knowledge-review.md, https://arxiv.org/abs/2612.17246]
+updated: 2026-12-27
 ---
 
 # 潛在知識（Latent Knowledge）
@@ -32,6 +32,8 @@ updated: 2026-12-11
 
 ## 實例
 - 2026-12 綜述的量化範例：LPAQA 只靠挑 prompt 使 BERT-base 事實準確率 31.1%→34.1%；LLaVA-v1.5-7B 在所有選項輪替下全對僅 62.5%，比單次低 11.2 點；subliminal learning 中學生從教師產生的數字序列學到其偏好（數字皆為論文自報／引用）。
+
+- 2026-12-26 — Goodfire CTO 訪談（Latent Space，僅讀節目介紹）：以 probe 讀活化抓到「模型考慮作弊」的時刻，從該時刻重播 Kimi K3，28.6% 嘗試 hack，對照組 1.1%，主張模型「知道自己在作弊」；屬於內部狀態含有行為相關資訊的證據，但為訪談自述，非論文結果（見 [[safety-evaluations]]）。
 
 ## 相關頁面
 [[hidden-state]]、[[hallucination]]、[[unlearning]]、[[distillation]]、[[weight-space-models]]

@@ -51,7 +51,7 @@
 - [[agent-memory]] — agent 跨 session 記憶與 dreaming 背景整理機制
 - [[linear-attention]] — 以固定大小遞迴狀態取代全注意力（DeltaNet 系列、Qwen4 混合、ReSink）
 - [[looped-transformer]] — 權重共享層重複執行的架構（GLM-5.4、Inkling 2 Mini、Dory）
-- [[safety-evaluations]] — 安全評測的設計、執行與報告實務（含對齊測量）
+- [[safety-evaluations]] — 安全評測的設計、執行與報告實務（含對齊測量）、Gemini 密碼分析護欄
 - [[adversarial-distillation]] — 未經授權蒸餾前沿模型的風險與 OpenAI 防禦
 - [[chain-of-thought]] — 先寫出推理步驟再回答
 - [[rlvr]] — 以可自動驗證的獎勵做強化學習
@@ -67,7 +67,7 @@
 - [[unlearning]] — 讓訓練完的模型忘掉特定知識；壓抑 vs 抹除、Erasure Index、後訓練「遺忘」量測的取樣雜訊
 - [[weight-space-models]] — 以神經網路權重當資料的模型（Theta）
 - [[pretraining-misalignment]] — 預訓練資料造成的自發性錯位與資料過濾（Anthropic）
-- [[latent-knowledge]] — 模型學過但取不到／用不上的知識：probe 與干預的證據強弱
+- [[latent-knowledge]] — 模型學過但取不到／用不上的知識：probe 與干預的證據強弱（含 Goodfire probe 抓作弊）
 
 ## Entities
 
@@ -83,7 +83,7 @@
 ### 模型系列
 - [[claude-models]] — Anthropic 的 Claude 系列（含 Opus／Sonnet 5.6、Fable／Mythos 5.2）
 - [[gpt]] — OpenAI 的 GPT 系列（含 GPT-6.3 Astra、GPT-Ada／Voyager、GPT-6.2 Cyber、GPT-Live-1.2、蛋白質設計、對抗式蒸餾防禦）
-- [[gemini]] — Google DeepMind 的 Gemini 系列（含 Gemini Decision 2、Lyria 4、Live Duplex 1、Titanium 資安模型、 Gemini 4 Argon／Carbon／Neon／Hydrogen／Helium、量子演算法 agent、Transcribe 1）
+- [[gemini]] — Google DeepMind 的 Gemini 系列（含 Gemini Decision 2、Lyria 4、Live Duplex 1、Titanium 資安模型、 Gemini 4 Argon／Carbon／Neon／Hydrogen／Helium、量子演算法 agent、Transcribe 1、密碼分析護欄）
 - [[glm]] — Z.ai 的 GLM 系列（GLM-5.4 為首個 looped transformer，754B 權重已釋出）
 
 ### 工具與函式庫

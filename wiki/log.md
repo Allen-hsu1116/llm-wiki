@@ -2,6 +2,34 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-27 — ingest：每日 fetch
+- **抓取 2 篇**：Google DeepMind〈Gemini 密碼分析防護〉（全文）、Latent Space〈Goodfire CTO：模型知道自己在作弊嗎〉（僅讀節目介紹頁，未讀逐字稿，筆記已註明）。
+- **新增頁面**：無。**更新**：gemini、safety-evaluations、latent-knowledge、updates/2026-12、index。
+- **Watchlist**：vLLM 0.36.0、transformers 5.27.1（patch）、vllm-sr 0.5.0 皆無新 minor；llama.cpp 留待週 Lint。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | 無新項目（API 200；高票者皆已收或略過） |
+| Anthropic News | 無新項目（200；列表中新連結皆為 10 月舊文） |
+| Anthropic Engineering | 無新項目（200） |
+| OpenAI News | 無新項目（200；最新 12-23 已收） |
+| Google DeepMind Blog | ok（1 則：密碼分析防護；RSS 200，需 --compressed） |
+| Meta AI Blog | 無新項目（200） |
+| Qwen Blog | 無新項目（200） |
+| DeepSeek | 無新項目（HF API 200；GitHub 組織頁 403） |
+| Mistral News | 無新項目（200） |
+| Simon Willison | 無新項目（Git repos 靜態網站、年末感想等，與 AI 無關或略過） |
+| Lilian Weng | 無新項目（200） |
+| Sebastian Raschka | 無新項目（200） |
+| Nathan Lambert | 無新項目（200） |
+| Karpathy | 無新項目（200，帶 UA） |
+| Import AI | 無新項目（200） |
+| Latent Space | ok（1 則：Goodfire） |
+| Hacker News | 無新項目（200；新出現者與 AI/LLM 無關或略過） |
+| GitHub Trending（daily／python） | 失敗（HTTP 403） |
+| Hugging Face Trending | 無新項目（模型／Spaces API 200；Ling-3.3-flash 等略過） |
+| vLLM／transformers／vllm-sr（PyPI） | 無新 minor |
+
 ## 2026-12-27 — lint：每週檢查
 - **檢查**：85 頁的 `[[連結]]`、孤立頁面、frontmatter、index 一致性、必要段落（concept／entity／topic 結構）皆通過，無斷鏈、無孤立頁、無缺漏；未發現誤開成頁面的新聞事件，也未發現新的矛盾陳述。
 - **過期檢查**：4 個 watch entity 的 `updated` 皆在 30 天內。transformers 5.27.1（patch）、vllm 0.36.0、vllm-sr 0.5.0 無新 minor。
