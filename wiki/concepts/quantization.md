@@ -4,7 +4,7 @@ type: concept
 tags: [inference, compression, gguf, llama-cpp]
 prerequisites: [parameters, inference]
 sources: [https://huggingface.co/docs/transformers/main/en/quantization/overview, https://huggingface.co/docs/hub/gguf, https://arxiv.org/abs/2208.07339, https://arxiv.org/abs/2210.17323, https://arxiv.org/abs/2305.14314]
-updated: 2026-12-01
+updated: 2026-12-28
 ---
 
 # 量化 (Quantization)
@@ -57,6 +57,7 @@ w_approx = q * scale               # 使用時還原（反量化）
 - 剪枝（pruning）：移除不重要的權重，與量化正交。
 
 ## 實例
+- 2026-12-24 — KVBits：把 [[kv-cache]]（不是權重）量化成 int4，並跨層共用單一 2 KB 編碼；實驗指出 int4 是甜蜜點（int2 太差、int8 沒更好），且要用 KL 蒸餾訓練 codec 才不會在長文複製時漂移。
 - 2022-08：LLM.int8() 讓大模型能以 8-bit 推論。
 - 2022-10：GPTQ 提出 3–4 bit 的 PTQ。
 - 2023-05：QLoRA 以 4-bit 底模型微調，開啟消費級 GPU 微調時代。

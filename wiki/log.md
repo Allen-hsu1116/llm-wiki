@@ -2,6 +2,35 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-28 — ingest：每日 fetch
+- **抓取 2 篇**：Fred Gao 轉譯〈Inside the Mind of a DeepSeek Engineer〉（HN，全文）、〈The 2KB Token〉KVBits（HF Papers，arXiv HTML 全文）。
+- **新增頁面**：無。**更新**：kv-cache、quantization、deepseek、open-weights、updates/2026-12、index。
+- **Watchlist**：vLLM 0.36.0、transformers 5.27.1（patch）、vllm-sr 0.5.0 皆無新 minor；llama.cpp 留待週 Lint（GitHub releases 頁 403）。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則：2KB Token；API 200） |
+| Anthropic News | 無新項目（200） |
+| Anthropic Engineering | 無新項目（200） |
+| OpenAI News | 無新項目（200；最新 12-23 已收） |
+| Google DeepMind Blog | 無新項目（200；最新 12-27 已收） |
+| Meta AI Blog | 無新項目（200） |
+| Qwen Blog | 無新項目（200） |
+| DeepSeek | 無新項目（HF API 200；GitHub 組織頁 403） |
+| Mistral News | 無新項目（200） |
+| Simon Willison | 無新項目（200；與 AI 無關或略過） |
+| Lilian Weng | 無新項目（200） |
+| Sebastian Raschka | 無新項目（200） |
+| Nathan Lambert | 無新項目（200） |
+| Karpathy | 無新項目（200，帶 UA） |
+| Import AI | 無新項目（200） |
+| Latent Space | 無新項目（200；12-28 AI Media 為娛樂產業綜述，略過） |
+| Hacker News | ok（1 則：DeepSeek 工程師文；Hinton 禁開放權重報導略過） |
+| GitHub Trending（daily／python） | 失敗（HTTP 403） |
+| Hugging Face Trending | 無新項目（模型／Spaces API 200） |
+| vLLM／transformers／vllm-sr（PyPI） | 無新 minor |
+| llama.cpp releases（HTML） | 失敗（HTTP 403；留待週 Lint） |
+
 ## 2026-12-27 — ingest：每日 fetch
 - **抓取 2 篇**：Google DeepMind〈Gemini 密碼分析防護〉（全文）、Latent Space〈Goodfire CTO：模型知道自己在作弊嗎〉（僅讀節目介紹頁，未讀逐字稿，筆記已註明）。
 - **新增頁面**：無。**更新**：gemini、safety-evaluations、latent-knowledge、updates/2026-12、index。

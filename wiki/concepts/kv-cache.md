@@ -4,7 +4,7 @@ type: concept
 tags: [inference, memory, attention, vllm]
 prerequisites: [attention, token, inference]
 sources: [https://arxiv.org/abs/2309.06180, https://huggingface.co/docs/transformers/main/en/kv_cache, https://huggingface.co/blog/optimize-llm, https://arxiv.org/abs/1706.03762]
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # KV 快取 (KV Cache)
@@ -73,6 +73,7 @@ while not done:                  # decode：每步只新增一筆
 
 - 2026-12-03：**MiniMax MSA2** 從模型結構下手縮小 KV cache：所有 head 共用單一 256 維 KV 向量（MQA）、只對選中的 block 做 attention，每 token 每層 cache 比前代 M3 少 4×；indexer 提前兩層讀 hidden state，讓整份 KV cache 可放主機記憶體並預取（自報，見 [[minimax]]）。
 
+- 2026-12-24 — **KVBits（The 2KB Token）**：把一個 token 所有層的 K/V 壓成單一共用的 2 KB int4 編碼（Qwen3-4B 約 72 倍壓縮），attention 直接對編碼運算、不還原成 bf16；每層只讀寫其中 3/8（環狀區段），使 24 GB GPU 上的解碼比 bf16 FlashDecoding 還快 1.05–1.13 倍，批次可放大 21–32 倍；LongBench 保有 98.8–99.3%（作者自報，僅測 4B–8B；見 [[quantization]]）。
 - 2026-12-18 — ReSink 論文：混合模型驅逐 KV 但保留遞迴狀態會讓生成崩壞，需特殊處理邊界 token，見 [[linear-attention]]。
 
 ## 相關頁面
@@ -86,3 +87,4 @@ while not done:                  # decode：每步只新增一筆
 - raw/processed/2026-11/2026-11-28-vllm-v0-34-0.md
 - raw/processed/2026-11/2026-11-28-transformers-v5-24-0.md
 - https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+- raw/processed/2026-12/2026-12-24-2kb-token-kvbits.md

@@ -30,7 +30,7 @@
 
 ### 基礎：執行與部署
 - [[inference]] — 生成回答的過程，與訓練的差別
-- [[kv-cache]] — 重用已算過的 attention 結果（類似 memoization）
+- [[kv-cache]] — 重用已算過的 attention 結果（類似 memoization；含 KVBits 跨層 2 KB 壓縮）
 - [[quantization]] — 用較少位元表示權重
 - [[speculative-decoding]] — 小草稿先猜、大模型一次驗證的無損加速
 - [[mixture-of-experts]] — 稀疏啟用的專家混合架構（含 Nested-MoE 巢狀子模型）
@@ -91,7 +91,7 @@
 - [[llama-cpp]] — 純 C/C++ 的本機推論函式庫與 GGUF 格式
 - [[transformers-library]] — Hugging Face Transformers（v5.27.0；5.27.1 為 patch）
 - [[qwen]] — 阿里 Qwen 系列（Qwen4-35B-A3B：線性＋稀疏注意力混合 MoE；Qwen-SVG 以程式碼統一生成）
-- [[deepseek]] — DeepSeek：V4.1-Flash-1214（MIT、平行工具呼叫、KV cache 壓縮）
+- [[deepseek]] — DeepSeek：V4.1-Flash-1214（MIT、平行工具呼叫、KV cache 壓縮）、工程師年終觀點
 - [[nvidia]] — Nvidia 的 Nemotron 與「前沿模型公司」開放模型策略（2026-12）
 - [[ergo]] — Amazon 首個開放權重模型（1.1T MoE，2026-12）
 - [[context-mode]] — coding agent 外掛：大量工具輸出留本機沙箱、省 context（GitHub Trending）

@@ -359,3 +359,10 @@
 2026-12-27 | skipped | https://simonwillison.net/2026/Dec/27/git-repos-static/
 2026-12-27 | skipped | https://latent.space/p/greptile/
 2026-12-27 | skipped | https://huggingface.co/inclusionAI/Ling-3.3-flash
+2026-12-28 | taken | https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
+2026-12-28 | taken | https://arxiv.org/abs/2612.40502
+2026-12-28 | skipped | https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban
+2026-12-28 | skipped | https://arxiv.org/abs/2612.34357
+2026-12-28 | skipped | https://arxiv.org/abs/2612.41456
+2026-12-28 | skipped | https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes
+2026-12-28 | skipped | https://latent.space/p/ai-media-2026/
