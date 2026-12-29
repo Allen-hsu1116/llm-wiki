@@ -97,6 +97,7 @@
 - [[context-mode]] — coding agent 外掛：大量工具輸出留本機沙箱、省 context（GitHub Trending）
 - [[minimind]] — 從零訓練 64M 參數 LLM 的教學專案（GitHub Trending）
 - [[ds4]] — antirez 的本機推論引擎（DeepSeek V4／GLM／Qwen4 專用、低位元量化；GitHub Trending）
+- [[llada]] — 螞蟻 inclusionAI 的 LLaDA 系列（LLaDA3.0-Live 全雙工語音模型）
 - [[vllm-semantic-router]] — vLLM 生態的智慧路由層與 Decision 3.0 決策模型（v0.5.0）
 
 - [[meta-muse]] — Meta 的 Muse 系列（Muse Ember 1.1 小型 agent 模型；Glimmer 1.5 為 30B 本機開放權重）

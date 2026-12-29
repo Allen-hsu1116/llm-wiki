@@ -366,3 +366,14 @@
 2026-12-28 | skipped | https://arxiv.org/abs/2612.41456
 2026-12-28 | skipped | https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes
 2026-12-28 | skipped | https://latent.space/p/ai-media-2026/
+2026-12-29 | taken | https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+2026-12-29 | taken | https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+2026-12-29 | taken | https://arxiv.org/abs/2612.44721
+2026-12-29 | skipped | https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
+2026-12-29 | skipped | https://latent.space/p/ainews-declaude/
+2026-12-29 | skipped | https://arxiv.org/abs/2612.45387
+2026-12-29 | skipped | https://arxiv.org/abs/2612.42213
+2026-12-29 | skipped | https://arxiv.org/abs/2612.37610
+2026-12-29 | skipped | https://www.interconnects.ai/p/2026-interconnects-year-in-review
+2026-12-29 | skipped | https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/
+2026-12-29 | skipped | https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html

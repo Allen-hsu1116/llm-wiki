@@ -41,9 +41,12 @@ while 未結束:
 - 2026-12-08 — [[vllm]] v0.35.0 新增推測式解碼方法 DSpine 與可設定的非同步排程深度。
 - 2026-12-15 — ilogs（Voyage AI）把推測式解碼用於無損壓縮的「解壓」：重複指令出現時預先草擬最多 8 個 token，GPU 一次驗證（見 [[llm-compression]]）。
 
+- 2026-12-28 — LLaDA3.0-Live：不用額外草稿模型，同一骨幹同時訓練自回歸與區塊擴散目標；擴散路徑一次平行草擬一塊 token，自回歸路徑驗證並接受最長一致前綴（自報，見 [[llada]]）。
+
 ## 相關頁面
 - [[inference]]、[[kv-cache]]、[[looped-transformer]]、[[vllm]]
 
 ## 來源
+- raw/processed/2026-12/2026-12-29-llada3-live.md
 - raw/processed/2026-12/2026-12-08-loopmax.md
 - https://arxiv.org/abs/2612.11533

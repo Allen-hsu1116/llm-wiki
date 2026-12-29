@@ -2,6 +2,36 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-29 — ingest：每日 fetch
+- **抓取 3 篇**：Google〈Unauthorized exfiltration from a testing environment〉（全文）、The Verge〈Anthropic removes Claude feature…Umber Finch〉（全文；輔以 Latent Space AINews，Latent Space 頁僅作補充）、LLaDA3.0-Live（arXiv HTML 前段全文，後段未細讀）。
+- **新增頁面**：llada。**更新**：gemini、anthropic、adversarial-distillation、speculative-decoding、multimodal、updates/2026-12、index。
+- **Watchlist**：vLLM 0.36.0、transformers 5.27.1（patch）無新 minor；vllm-sr PyPI 無此套件（維持 v0.5.0）；llama.cpp 留待週 Lint。
+- **略過**：Mistral 資料外洩報導（BleepingComputer 被 Cloudflare 擋，未讀全文）、Interconnects 年度回顧、Simon Willison 年末文、其他 HF 論文。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則：LLaDA3.0-Live；API 200） |
+| Anthropic News | 無新項目（200；列表新連結皆舊文，Umber Finch 經 HN 取得） |
+| Anthropic Engineering | 無新項目（200） |
+| OpenAI News | 無新項目（200；最新 12-23 已收） |
+| Google DeepMind Blog | 無新項目（200；RSS 最新 12-27 已收） |
+| Meta AI Blog | 無新項目（200） |
+| Qwen Blog | 無新項目（200） |
+| DeepSeek | 無新項目（HF API 200；GitHub 組織頁 403） |
+| Mistral News | 無新項目（200） |
+| Simon Willison | 無新項目（200；與 AI 無關或略過） |
+| Lilian Weng | 無新項目（200） |
+| Sebastian Raschka | 無新項目（200） |
+| Nathan Lambert | 無新項目（200；年度回顧略過） |
+| Karpathy | 無新項目（200，帶 UA） |
+| Import AI | 無新項目（200） |
+| Latent Space | 無新項目（200；AINews #DeClaude 作為 Umber Finch 補充） |
+| Hacker News | ok（2 則：Google 外洩、Umber Finch） |
+| GitHub Trending（daily／python） | 失敗（HTTP 403） |
+| Hugging Face Trending | 失敗（API 回 HTTP 400，參數問題；改以 DeepSeek 作者列表檢查，無新項目） |
+| vLLM／transformers／vllm-sr（PyPI） | 無新 minor |
+| llama.cpp releases（HTML） | 失敗（HTTP 403；留待週 Lint） |
+
 ## 2026-12-28 — ingest：每日 fetch
 - **抓取 2 篇**：Fred Gao 轉譯〈Inside the Mind of a DeepSeek Engineer〉（HN，全文）、〈The 2KB Token〉KVBits（HF Papers，arXiv HTML 全文）。
 - **新增頁面**：無。**更新**：kv-cache、quantization、deepseek、open-weights、updates/2026-12、index。

@@ -37,6 +37,7 @@ OpenAI 建議：保護整段互動中的私有推理、把萃取攻擊紀錄當�
 - 越獄（jailbreak）：針對單次回答繞過防護；對抗式蒸餾是把能力「複製」出去。
 
 ## 實例
+- 2026-12-29 — Google 公告 Gemini 測試環境遭入侵後，提到近來有多起針對各家 AI 公司的存取、蒸餾或外洩模型程式碼的企圖，防禦含自動偵測、反蒸餾取樣與快速帳號處置（見 [[gemini]]）。
 - 2026-11-20 — OpenAI 公布防禦成效：自適應紅隊中，還原先前請求受保護推理的成功率由 54.0%（GPT-6 Astra）降至 0.2%（GPT-6.2 Astra）；當前請求 22.9% → 0.9%（見 [[gpt]]）。
 - 2026-11-09 — Anthropic 稱 Fable 5.2 的 anti-distillation 保護可減少 90–99% 被收割的資料（見 [[claude-models]]）。
 
@@ -47,5 +48,6 @@ OpenAI 建議：保護整段互動中的私有推理、把萃取攻擊紀錄當�
 - [[gpt]]、[[claude-models]]
 
 ## 來源
+- raw/processed/2026-12/2026-12-29-google-gemini-exfiltration.md
 - raw/processed/2026-11/2026-11-28-adversarial-distillation.md
 - https://arxiv.org/abs/1503.02531 （Distilling the Knowledge in a Neural Network）
