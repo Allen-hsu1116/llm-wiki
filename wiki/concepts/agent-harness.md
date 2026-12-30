@@ -39,6 +39,7 @@ Harness 是包住模型的那層程式：把 context 送給模型、執行它要
 - 2026-12 [[context-mode]]：把大量工具輸出留在本機 SQLite 與沙箱的外掛，自報中位 99.4% 輸出不佔 context。
 
 ## 相關頁面
+- [[weight-space-programming]]（agent 改權重而非 harness）
 - [[context-mode]]、[[llm-agent]]、[[agent-memory]]、[[context-window]]、[[tool-use]]、[[prompting]]
 
 ## 來源

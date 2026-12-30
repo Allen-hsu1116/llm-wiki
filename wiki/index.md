@@ -66,6 +66,7 @@
 - [[llm-as-judge]] — 用另一個 LLM 依 rubric 評分開放式輸出
 - [[unlearning]] — 讓訓練完的模型忘掉特定知識；壓抑 vs 抹除、Erasure Index、後訓練「遺忘」量測的取樣雜訊
 - [[weight-space-models]] — 以神經網路權重當資料的模型（Theta）
+- [[weight-space-programming]] — 讓 agent 直接編輯權重（不靠梯度）：行為控制、檢查點修復
 - [[pretraining-misalignment]] — 預訓練資料造成的自發性錯位與資料過濾（Anthropic）
 - [[latent-knowledge]] — 模型學過但取不到／用不上的知識：probe 與干預的證據強弱（含 Goodfire probe 抓作弊）
 

@@ -2,6 +2,36 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-30 — ingest：每日 fetch
+- **抓取 1 篇**：《When Agents Can Rewrite Model Weights》（arXiv HTML 全文）。
+- **新增頁面**：weight-space-programming。**更新**：gpt、qwen、weight-space-models、agent-harness、updates/2026-12、index。
+- **Watchlist**：vLLM 0.36.0、transformers 5.27.1（patch）皆無新 minor；vllm-sr PyPI 無此套件（維持 v0.5.0）；llama.cpp 頁 403，留待週 Lint。
+- **略過**：NYT「SpaceX used Anthropic AI to train Grok」（NYT 403、搜尋無法證實）、「How LLMs work」視覺導讀、Trapman 等。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則；API 200） |
+| Anthropic News | 無新項目（200） |
+| Anthropic Engineering | 無新項目（200） |
+| OpenAI News | 無新項目（200；最新 12-23） |
+| Google DeepMind Blog | 無新項目（200） |
+| Meta AI Blog | 無新項目（200） |
+| Qwen Blog | 無新項目（200） |
+| DeepSeek | 無新項目（HF API 200） |
+| Mistral News | 無新項目（200） |
+| Simon Willison | 無新項目（200；非重點） |
+| Lilian Weng | 無新項目（200） |
+| Sebastian Raschka | 無新項目（200） |
+| Nathan Lambert | 無新項目（200） |
+| Karpathy | 無新項目（200） |
+| Import AI | 無新項目（200） |
+| Latent Space | 無新項目（200） |
+| Hacker News | 無新項目（200；NYT 文章 403 略過） |
+| GitHub Trending（daily／python） | 失敗（HTTP 403） |
+| Hugging Face Trending | 無新項目（API 200） |
+| vLLM／transformers／vllm-sr（PyPI） | 無新 minor |
+| llama.cpp releases（HTML） | 失敗（HTTP 403；留待週 Lint） |
+
 ## 2026-12-29 — ingest：每日 fetch
 - **抓取 3 篇**：Google〈Unauthorized exfiltration from a testing environment〉（全文）、The Verge〈Anthropic removes Claude feature…Umber Finch〉（全文；輔以 Latent Space AINews，Latent Space 頁僅作補充）、LLaDA3.0-Live（arXiv HTML 前段全文，後段未細讀）。
 - **新增頁面**：llada。**更新**：gemini、anthropic、adversarial-distillation、speculative-decoding、multimodal、updates/2026-12、index。

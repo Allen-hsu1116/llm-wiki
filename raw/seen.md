@@ -377,3 +377,8 @@
 2026-12-29 | skipped | https://www.interconnects.ai/p/2026-interconnects-year-in-review
 2026-12-29 | skipped | https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/
 2026-12-29 | skipped | https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html
+2026-12-30 | taken | https://arxiv.org/abs/2612.44245
+2026-12-30 | skipped | https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
+2026-12-30 | skipped | https://www.jonathanlhuang.com/llms/
+2026-12-30 | skipped | https://github.com/colombo-77/trapman
+2026-12-30 | skipped | https://arxiv.org/abs/2612.45408

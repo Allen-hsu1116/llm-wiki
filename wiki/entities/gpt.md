@@ -18,6 +18,7 @@ GPT（Generative Pre-trained Transformer）是 [[openai]] 的大型語言模型�
 - 在 Willison 的分類中屬於「Fable class」之一（GPT-6 Astra），見 [[llm-capability-inflection-points]]。
 
 ## 時間軸
+- 2026-12-27 — 第三方論文《When Agents Can Rewrite Model Weights》以 GPT-5.6／GPT-6／GPT-6.3 當「權重編輯者」：修復訓練事故的平均恢復率 18.8%→46.2%→78.2%，GPT-6.3 編輯後規則遵守 95.6%（自報、小樣本）。見 [[weight-space-programming]]。
 - 2026-12-23 — OpenAI〈Animating worlds〉：Voyager 計畫中 GPT-Ada 以寫程式碼＋操作 3D 工具產出可逐元素編輯的動畫（模擬如 900 萬格水流、1,200 萬光線路徑），僅限選定夥伴的研究預覽。
 - 2026-12-21 — **GPT-Ada（OpenAI Voyager 計畫首個模型）**：Voyager 是讓企業與研究機構提前使用下一代能力的計畫（需申請）。自報：從零設計 64 位元亂序 RISC-V CPU 核心，最大推理強度下 90% 設計通過全部標準、估計吞吐平均為參考核心 5.0 倍（GPT-6.3 Astra 2.1 倍、6.2 Astra 1.6 倍）；SemiAnalysis GDPx 晶片設計 37.1 vs Claude Fable 5.2 的 15.6；agent 團隊讓 GPT-6.3 Astra 在 Codex 的吞吐 +30% 以上；機器人、3D／遊戲示範。另協助兩篇物理預印本（M-theory 加速膨脹模型、標準模型連續時間晶格模擬）。見 [[llm-agent]]、[[inference]]。
 - 2026-12-21 — **GPT-6.2 Cyber**：資安專用模型，ExploitBench Plus（Chrome renderer 任意程式碼執行）82.7%（Gemini Titanium 63.5%、Mythos 5.2 36.5%），擅長直接分析與修補二進位／韌體；Daybreak Red 客戶可用（含 Bedrock），GPT-6.3 Astra 對 Red 客戶減少拒答。廠商自報。見 [[safety-evaluations]]。

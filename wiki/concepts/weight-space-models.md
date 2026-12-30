@@ -35,6 +35,7 @@ updated: 2026-12-09
 - 2026-12-08 Theta（Weight Space Labs 與聖加侖大學）：200M／1B／3B 三種大小，以 5 萬個 Hugging Face 模型（約 1,700 億權重 token）訓練；自報結果，測試多為小模型。作者「訓練可能變得不必要」的說法屬推測。
 
 ## 相關頁面
+- [[weight-space-programming]]（讓 agent 直接改權重）
 - [[parameters]]、[[embedding]]、[[lora]]、[[updates/2026-12]]
 
 ## 來源
