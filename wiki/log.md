@@ -2,6 +2,36 @@
 
 > 最新紀錄在最上面。
 
+## 2026-12-31 — ingest：每日 fetch
+- **抓取 3 篇**：論文《Does Looping Really Reduce CoT Length?》（arXiv HTML 全文）、Raschka〈The State of LLMs 2026〉（前半細讀，後段僅掃標題）、Latent Space AINews 的 Qwen-Image-3.5／Audio-4（二手彙整，未讀 Qwen 原文）。
+- **新增頁面**：無。**更新**：looped-transformer、open-weights、mixture-of-experts、linear-attention、kv-cache、qwen、kimi、updates/2026-12、index。
+- **Watchlist**：vLLM 0.36.0、transformers 5.27.1 無新 minor；vllm-sr 維持 v0.5.0；llama.cpp 頁 403，留待週 Lint。
+- **略過**：其他 HF 論文（WoRV-0、Omni Agents' Last Exam 等）、Latent Space 年度回顧、Inferrax。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則；API 200） |
+| Anthropic News | 無新項目（200） |
+| Anthropic Engineering | 無新項目（200） |
+| OpenAI News | 無新項目（200；最新 12-23） |
+| Google DeepMind Blog | 無新項目（200） |
+| Meta AI Blog | 無新項目（200） |
+| Qwen Blog | 無新項目（200；以 Latent Space 彙整收錄） |
+| DeepSeek | 無新項目（HF API 200） |
+| Mistral News | 無新項目（200） |
+| Simon Willison | 無新項目（200） |
+| Lilian Weng | 無新項目（200） |
+| Sebastian Raschka | ok（1 則） |
+| Nathan Lambert | 無新項目（200） |
+| Karpathy | 無新項目（200） |
+| Import AI | 無新項目（200） |
+| Latent Space | ok（1 則） |
+| Hacker News | 無新項目（200） |
+| GitHub Trending（daily／python） | 失敗（HTTP 403） |
+| Hugging Face Trending | 無新項目（API 200） |
+| vLLM／transformers（PyPI） | 無新 minor |
+| llama.cpp releases（HTML） | 失敗（HTTP 403；留待週 Lint） |
+
 ## 2026-12-30 — ingest：每日 fetch
 - **抓取 1 篇**：《When Agents Can Rewrite Model Weights》（arXiv HTML 全文）。
 - **新增頁面**：weight-space-programming。**更新**：gpt、qwen、weight-space-models、agent-harness、updates/2026-12、index。

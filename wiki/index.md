@@ -34,7 +34,7 @@
 - [[quantization]] — 用較少位元表示權重
 - [[speculative-decoding]] — 小草稿先猜、大模型一次驗證的無損加速
 - [[mixture-of-experts]] — 稀疏啟用的專家混合架構（含 Nested-MoE 巢狀子模型）
-- [[open-weights]] — 公開權重的模型與授權（含 Epoch 筆電級落後前沿約 11 個月估算）
+- [[open-weights]] — 公開權重的模型與授權（含 Raschka 2026 回顧：落後 3–6 個月；含 Epoch 筆電級落後前沿約 11 個月估算）
 - [[multimodal]] — 同時處理文字、圖片、音訊等
 
 ### 基礎：使用與評估
@@ -50,7 +50,7 @@
 ### 進階
 - [[agent-memory]] — agent 跨 session 記憶與 dreaming 背景整理機制
 - [[linear-attention]] — 以固定大小遞迴狀態取代全注意力（DeltaNet 系列、Qwen4 混合、ReSink）
-- [[looped-transformer]] — 權重共享層重複執行的架構（GLM-5.4、Inkling 2 Mini、Dory）
+- [[looped-transformer]] — 權重共享層重複執行的架構（GLM-5.4、Inkling 2 Mini、Dory；等計算量對照：增益來自算力非共享）
 - [[safety-evaluations]] — 安全評測的設計、執行與報告實務（含對齊測量）、Gemini 密碼分析護欄
 - [[adversarial-distillation]] — 未經授權蒸餾前沿模型的風險與 OpenAI 防禦
 - [[chain-of-thought]] — 先寫出推理步驟再回答
@@ -91,7 +91,7 @@
 - [[vllm]] — 開源 LLM 推論服務引擎（v0.36.0）
 - [[llama-cpp]] — 純 C/C++ 的本機推論函式庫與 GGUF 格式
 - [[transformers-library]] — Hugging Face Transformers（v5.27.0；5.27.1 為 patch）
-- [[qwen]] — 阿里 Qwen 系列（Qwen4-35B-A3B：線性＋稀疏注意力混合 MoE；Qwen-SVG 以程式碼統一生成）
+- [[qwen]] — 阿里 Qwen 系列（Qwen-Image-3.5／Audio-4 不開權重；Qwen4-35B-A3B：線性＋稀疏注意力混合 MoE；Qwen-SVG 以程式碼統一生成）
 - [[deepseek]] — DeepSeek：V4.1-Flash-1214（MIT、平行工具呼叫、KV cache 壓縮）、工程師年終觀點
 - [[nvidia]] — Nvidia 的 Nemotron 與「前沿模型公司」開放模型策略（2026-12）
 - [[ergo]] — Amazon 首個開放權重模型（1.1T MoE，2026-12）

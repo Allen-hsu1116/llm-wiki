@@ -382,3 +382,11 @@
 2026-12-30 | skipped | https://www.jonathanlhuang.com/llms/
 2026-12-30 | skipped | https://github.com/colombo-77/trapman
 2026-12-30 | skipped | https://arxiv.org/abs/2612.45408
+2026-12-31 | taken | https://arxiv.org/abs/2612.45939
+2026-12-31 | taken | https://magazine.sebastianraschka.com/p/the-state-of-llms-2026
+2026-12-31 | taken | https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/
+2026-12-31 | skipped | https://arxiv.org/abs/2612.47164
+2026-12-31 | skipped | https://arxiv.org/abs/2612.48994
+2026-12-31 | skipped | https://arxiv.org/abs/2612.45391
+2026-12-31 | skipped | https://latent.space/p/2026-recap/
+2026-12-31 | skipped | https://github.com/erfanzar/inferrex
