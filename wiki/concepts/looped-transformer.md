@@ -4,7 +4,7 @@ type: concept
 tags: [architecture, transformer, recurrence]
 prerequisites: [transformer, parameters, hidden-state, inference]
 sources: [raw/processed/2026-12/2026-12-31-looping-cot-length.md, raw/processed/2026-12/2026-12-31-raschka-state-of-llms-2026.md, raw/processed/2026-12/2026-12-23-looping-self-assessment.md, raw/processed/2026-12/2026-12-19-raschka-roundup-looped-qwen4.md, raw/processed/2026-12/2026-12-08-loopmax.md, raw/processed/2026-11/2026-11-28-glm-5-4.md, raw/processed/2026-11/2026-11-28-transformers-v5-24-0.md, https://arxiv.org/abs/2409.15647, https://arxiv.org/abs/1807.03819]
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # Looped Transformer（迴圈式 Transformer）
@@ -41,6 +41,7 @@ out = head(h)
 - 對比 [[reasoning-models]]：推理模型靠輸出更多文字 token（[[prompting]] 式的思維鏈）來多想；looped 是在內部向量空間多算幾輪，不產生額外文字。
 
 ## 實例
+- 2026-12-31 — Grok 5 據稱為 1.8T 參數 looped 基礎模型（公司／第三方報導，未獨立驗證），另有 3.6T looped 模型預訓練中 → [[grok]]
 - 2026-12-31 — 論文〈Does Looping Really Reduce CoT Length?〉在六個開放權重基底、相同長 CoT SFT 下做等計算量（iso-FLOPs）對照：權重不共享的版本在 7/7 配對準確率都高於共享版，回答也更短。結論是「準確率提高、CoT 變短」來自每 token 算力放大，權重共享本身只省記憶體（新增參數 <0.5% 即可把有效深度拉到 1.5–2 倍）；長度縮短有 61.8–91.9% 來自「冗長答錯變成較短答對」。限制：僅 SFT 後評估、未測 RL（[[chain-of-thought]]；論文自報）。
 - 2026-12-31 — Raschka 年度回顧：2026 年 gallery 內 5 個 looped 模型全在下半年；Thinking Machines 實驗顯示重複中間 12 層優於重複最後 12 層（27/28 項評測）；他在 MATH-500 以 Inkling 變數迴圈檢查點實測，迴圈越多思考 token 越少、準確率越高（單人自測），並預測 2027 下半年 30–50% 開放權重發布會採用。
 - 2026-12-23 — GLM-5.4 權重公開（754B，[[glm]]）；論文〈Looping Can Improve LLM Self-Assessment〉以 Inkling 2 Mini 變體 VarLoop 顯示：遞迴深度 1→5，GPQA 準確率 58.6→75.3 而信心僅 +1.1、ECE（信心與實際正確率的落差）22.0→7.5，比提高顯式推理強度更省成本（自報，單一研究模型）。

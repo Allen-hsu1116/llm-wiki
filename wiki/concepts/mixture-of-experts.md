@@ -4,7 +4,7 @@ type: concept
 tags: [architecture, moe, efficiency]
 prerequisites: [transformer, parameters, inference]
 sources: [raw/processed/2026-12/2026-12-31-raschka-state-of-llms-2026.md, raw/processed/2026-12/2026-12-23-nested-moe.md, https://arxiv.org/abs/1701.06538, https://arxiv.org/abs/2101.03961, https://arxiv.org/abs/2401.04088, https://huggingface.co/blog/moe, https://arxiv.org/abs/2412.19437]
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # 混合專家模型 (Mixture of Experts, MoE)
@@ -61,6 +61,7 @@ y = sum(scores[i] * expert[i](x) for i in top)
 - [[looped-transformer]]：另一條路，反覆重用同一組參數增加運算深度，而非增加參數。
 
 ## 實例
+- 2026-12-31 — River-1-Base：2.66T 總參數、52.8B 啟用、1,536 路由專家選 16 個（稀疏比約 50×），自報以約 $750 萬訓練 → [[river]]
 - 2026-12-31 — Raschka 統計 2026 年 110 個架構條目中 82 個（74.5%）為 MoE，上下半年占比幾乎不變；變化在 Latent MoE（專家運算前先把輸入向量降維，如 Nemotron 3 Super 4096→1024，專家間傳輸量減為四分之一）占 15.9%，他預期會增加（個人預測）。
 - 2026-12-22 — Nested-MoE 論文：事後把一個 MoE 切成可依記憶體預算保留前 b 個專家的巢狀家族；半容量保留教師 93.0–98.4% 分數，Qwen3.5-35B-A3B 權重記憶體 65.4→35.4 GiB（自報，作者自訂評測）。解決「專家雖稀疏啟用卻必須全放記憶體」的問題。
 - 2026-12-17 — Mistral 5：Nano（約 95B 總參數、7B 啟用，單張 Hopper GPU 可跑）與 Flash（約 422B 總參數、24B 啟用）兩個開放權重 MoE 預覽版（自報；見 [[mistral]]）。

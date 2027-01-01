@@ -2,6 +2,36 @@
 
 > 最新紀錄在最上面。
 
+## 2027-01-01 — ingest：每日 fetch
+- **抓取 4 篇**：Grok 5（Willison＋Latent Space 二手整理，未讀官方公告）、River-1-Base（river.ai 全文）、論文 webProgramBench（arXiv HTML，僅讀前 100K 字元）、Codex Desktop diff 遙測 issue（GitHub issue 全文；OpenAI 回應僅見社群轉述）。
+- **新增頁面**：grok、river。**更新**：looped-transformer、mixture-of-experts、open-weights、benchmark、adversarial-distillation、openai、updates/2026-12、index。
+- **Watchlist**：vLLM 0.36.0、transformers 5.27.1（patch）、vllm-sr 0.5.0 無新 minor；llama.cpp 透過 WebFetch 可讀，最新 b13895（page 版本維持 b13725，留待週 Lint 更新）。
+- **略過**：DreamOne 等其他 HF 論文、mooth.ai ChatGPT Desktop 文（與 Codex 議題重疊）、政治／評論類 HN 文章。
+- **來源狀態**：
+| 來源 | 狀態 |
+|---|---|
+| HF Daily Papers | ok（1 則；API 200） |
+| Anthropic News | 無新項目（200） |
+| Anthropic Engineering | 無新項目（200） |
+| OpenAI News | 無新項目（200；最新 12-23） |
+| Google DeepMind Blog | 無新項目（200） |
+| Meta AI Blog | 無新項目（200） |
+| Qwen Blog | 無新項目（200） |
+| DeepSeek | 無新項目（HF API 200） |
+| Mistral News | 無新項目（200） |
+| Simon Willison | ok（1 則） |
+| Lilian Weng | 無新項目（200） |
+| Sebastian Raschka | 無新項目（200） |
+| Nathan Lambert | 無新項目（200） |
+| Karpathy | 無新項目（200） |
+| Import AI | 無新項目（200） |
+| Latent Space | ok（Grok 5 彙整，列為 skipped 但作為 Grok 5 補充） |
+| Hacker News | ok（2 則：River-1-Base、Codex issue） |
+| GitHub Trending（daily／python） | 失敗（HTTP 403） |
+| Hugging Face Trending | 部分失敗（模型 API 429；Spaces 200，無新項目） |
+| vLLM／transformers／vllm-sr（PyPI） | 無新 minor |
+| llama.cpp releases | ok（WebFetch；b13895，週 Lint 更新） |
+
 ## 2026-12-31 — ingest：每日 fetch
 - **抓取 3 篇**：論文《Does Looping Really Reduce CoT Length?》（arXiv HTML 全文）、Raschka〈The State of LLMs 2026〉（前半細讀，後段僅掃標題）、Latent Space AINews 的 Qwen-Image-3.5／Audio-4（二手彙整，未讀 Qwen 原文）。
 - **新增頁面**：無。**更新**：looped-transformer、open-weights、mixture-of-experts、linear-attention、kv-cache、qwen、kimi、updates/2026-12、index。

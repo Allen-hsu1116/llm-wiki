@@ -390,3 +390,11 @@
 2026-12-31 | skipped | https://arxiv.org/abs/2612.45391
 2026-12-31 | skipped | https://latent.space/p/2026-recap/
 2026-12-31 | skipped | https://github.com/erfanzar/inferrex
+2027-01-01 | taken | https://simonwillison.net/2026/Dec/31/grok-5-river-1/
+2027-01-01 | taken | https://river.ai/river-1-base
+2027-01-01 | taken | https://arxiv.org/abs/2612.44359
+2027-01-01 | taken | https://github.com/openai/codex/issues/71902
+2027-01-01 | skipped | https://latent.space/p/ainews-grok-5/
+2027-01-01 | skipped | https://arxiv.org/abs/2612.51192
+2027-01-01 | skipped | https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
+2027-01-01 | skipped | https://www.natesilver.net/p/nobody-asked-for-this-ai-future
